@@ -1,0 +1,31 @@
+REMARK   b  Protein-only push (P): end
+REMARK   coordinates in A, Mg at origin (minimum image); pocket subset only
+HETATM    1 CA   SER A  17       3.649  -0.349  -2.117  1.00  0.00           C
+HETATM    2 CB   SER A  17       2.725  -1.399  -1.324  1.00  0.00           C
+HETATM    3 OG   SER A  17       1.945  -0.805  -0.260  1.00  0.00           O
+HETATM    4 HG1  SER A  17       2.636  -0.323   0.200  1.00  0.00           H
+HETATM    5 CA   THR A  35      -3.626   1.001   3.250  1.00  0.00           C
+HETATM    6 CB   THR A  35      -4.275   2.303   2.773  1.00  0.00           C
+HETATM    7 OG1  THR A  35      -3.346   3.216   2.245  1.00  0.00           O
+HETATM    8 HG1  THR A  35      -3.134   2.871   1.375  1.00  0.00           H
+HETATM    9 CG2  THR A  35      -5.154   3.096   3.779  1.00  0.00           C
+HETATM   10 MG   MG  A 168       0.000   0.000   0.000  1.00  0.00          MG
+HETATM   11 O5'  GDP A 167      -1.709  -0.435  -3.940  1.00  0.00           O
+HETATM   12 PA   GDP A 167      -1.844  -0.208  -2.410  1.00  0.00           P
+HETATM   13 O1A  GDP A 167      -0.470  -0.544  -1.748  1.00  0.00           O
+HETATM   14 O2A  GDP A 167      -3.002  -0.917  -1.867  1.00  0.00           O
+HETATM   15 O3A  GDP A 167      -2.086   1.285  -2.324  1.00  0.00           O
+HETATM   16 PB   GDP A 167      -1.965   2.058  -0.904  1.00  0.00           P
+HETATM   17 O1B  GDP A 167      -1.319   1.211   0.199  1.00  0.00           O
+HETATM   18 O2B  GDP A 167      -3.421   2.421  -0.604  1.00  0.00           O
+HETATM   19 O3B  GDP A 167      -1.130   3.273  -1.103  1.00  0.00           O
+HETATM   20 OH2  TIP3A   1       0.998   1.731  -0.588  1.00  0.00           O
+HETATM   21 H1   TIP3A   1       0.276   2.343  -0.733  1.00  0.00           H
+HETATM   22 H2   TIP3A   1       1.536   2.150   0.084  1.00  0.00           H
+HETATM   23 OH2  TIP3A   8      -0.676  -1.599   0.763  1.00  0.00           O
+HETATM   24 H1   TIP3A   8      -0.122  -2.224   1.231  1.00  0.00           H
+HETATM   25 H2   TIP3A   8      -1.533  -2.023   0.719  1.00  0.00           H
+HETATM   26 OH2  TIP3A3008       0.712   0.225   1.859  1.00  0.00           O
+HETATM   27 H1   TIP3A3008       0.478  -0.002   2.759  1.00  0.00           H
+HETATM   28 H2   TIP3A3008       1.407   0.876   1.949  1.00  0.00           H
+END

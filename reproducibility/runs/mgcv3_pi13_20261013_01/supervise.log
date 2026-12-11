@@ -1,0 +1,21 @@
+2026-10-13 21:24:43 supervisor start
+2026-10-13 21:24:43 expert demos: attempt 1
+2026-10-14 11:51:46 expert demos: exit code 0
+2026-10-14 11:52:06 expert demos: complete
+2026-10-14 11:52:06 assemble demos: attempt 1
+2026-10-14 11:52:28 assemble demos: exit code 0
+2026-10-14 11:52:48 assemble demos: complete
+2026-10-14 11:52:48 BC training: attempt 1
+2026-10-14 11:53:49 BC training: exit code 0
+2026-10-14 11:54:09 BC training: complete
+2026-10-14 11:54:09 BC eval: attempt 1
+2026-10-16 17:32:22 supervisor start
+2026-10-16 17:32:22 expert demos: complete
+2026-10-16 17:32:22 assemble demos: complete
+2026-10-16 17:32:22 BC training: complete
+2026-10-16 17:32:22 BC eval: attempt 1
+2026-10-17 01:13:52 BC eval: exit code 1
+2026-10-17 01:14:12 BC eval: attempt 2
+2026-10-17 16:37:50 BC eval: exit code 0
+2026-10-17 16:38:10 BC eval: complete
+2026-10-17 16:38:10 ALL DONE

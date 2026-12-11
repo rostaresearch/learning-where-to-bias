@@ -1,0 +1,11 @@
+{
+  "supporting_folders": [],
+  "archive_members": [
+    {
+      "path": "shared_and_support/scratch/arash_review/rl_model_bundle.tar.gz",
+      "n_members": 23,
+      "matching_primary_files": []
+    }
+  ],
+  "scope": "Exact trajectory suffixes and production_md.py name; not proof that remotely stored or renamed artifacts do not exist."
+}

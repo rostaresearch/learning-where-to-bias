@@ -1,0 +1,13 @@
+run,arm,start,seed,status,formation_full,formation_local,off_full_fraction,off_local_fraction,off_composition_fraction,persistence_full,persistence_local,final_full,final_waters,final_MgP_A,final_Mg_disp_A,final_GDP_RMSD_A,late_signature,late_signature_share,max_bias_force,max_total_force,water_list_violation,resumed,force_check_rel
+B0_learned_0_s1,B0,learned_0,1,completed,False,False,0.0,0.0,0.0,False,False,False,3,9.76,0.92,1.12,"GDP167:O1A,SER17:OG,THR35:OG1,W,W,W",1.0,165.5,6864.2,0,False,0.0
+B0_learned_0_s2,B0,learned_0,2,completed,False,False,0.0,0.0,0.0,False,False,False,3,11.8,1.53,1.22,"GDP167:O1A,SER17:OG,THR35:OG1,W,W,W",1.0,250.6,7353.8,0,False,
+EW_endpoint_100ns_s1,EW,endpoint_100ns,1,completed,False,False,0.0,0.0,0.0,False,False,False,3,10.42,0.94,1.16,"GDP167:O1A,GDP167:O1B,SER17:OG,W,W,W",1.0,1079.2,7412.4,0,False,6.508447241167121e-07
+EW_learned_0_s1,EW,learned_0,1,completed,False,False,0.0,0.0,0.0,False,False,False,3,11.95,0.76,0.48,"GDP167:O1B,SER17:OG,THR35:OG1,W,W,W",1.0,1041.7,7077.3,0,False,4.388899615945182e-06
+EW_learned_0_s2,EW,learned_0,2,completed,True,True,1.0,1.0,1.0,True,True,True,4,9.36,0.55,0.43,"GDP167:O1B,SER17:OG,W,W,W,W",1.0,0,6869.3,n/a,True,4.388899615945182e-06
+EW_learned_1_s1,EW,learned_1,1,completed,False,False,0.0,0.0,0.0,False,False,False,3,9.59,0.44,1.08,"GDP167:O1B,SER17:OG,THR35:OG1,W,W,W",1.0,878.0,7785.4,0,False,3.2695493901997405e-06
+P_learned_0_s1,P,learned_0,1,completed,False,False,0.0,0.0,0.0,False,False,False,3,11.29,1.1,1.45,"GDP167:O1A,GDP167:O1B,SER17:OG,W,W,W",1.0,639.6,7655.3,0,False,2.2789812024226331e-07
+P_learned_0_s2,P,learned_0,2,completed,False,False,0.0,0.0,0.0,False,False,False,3,9.25,0.83,1.28,"GDP167:O1A,GDP167:O1B,SER17:OG,W,W,W",1.0,666.2,7225.0,0,False,2.2789812024226331e-07
+PG_endpoint_100ns_s1,PG,endpoint_100ns,1,completed,False,True,0.038,1.0,1.0,False,True,False,4,10.31,1.17,0.94,"GDP167:O1B,SER17:OG,W,W,W,W",1.0,832.4,7275.1,0,False,1.5736538570125815e-06
+PG_learned_0_s1,PG,learned_0,1,completed,True,True,0.956,0.958,0.958,True,True,True,4,8.16,0.17,0.46,"GDP167:O1B,SER17:OG,W,W,W,W",1.0,696.9,7088.9,0,False,1.6442039732052121e-06
+PG_learned_0_s2,PG,learned_0,2,completed,False,True,0.208,0.996,1.0,False,True,True,4,10.63,0.62,0.33,"GDP167:O1B,SER17:OG,W,W,W,W",1.0,678.3,7284.9,0,False,1.6442039732052121e-06
+PG_learned_1_s1,PG,learned_1,1,completed,True,True,0.054,1.0,1.0,False,True,False,4,10.12,0.55,1.01,"GDP167:O1B,SER17:OG,W,W,W,W",1.0,666.2,7140.8,0,False,2.579553549466188e-06

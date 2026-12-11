@@ -1,0 +1,11 @@
+[env] OpenMM platform: CUDA
+[env] backbone-restraint atoms: 1398  (loop free: 60)
+[env] running one-time energy minimization...
+[env] initial CV1 (post-min) = 3.30 A
+[pathway] CV1-ONLY ablation: CV2 hill amplitude forced to 0
+[pathway] checkpoints/transformer_mgcv_bc.pt n=6 cols=['cv1_MgP', 'cv2_MgO3B', 'cn_water', 'd_MgThr35', 'd_MgO2B', 'd_MgSer17']
+  ep 0 seed 40000: reached=False T=61 cv1=10.56 cv2=1.83 cn=1.95 thr35=1.97
+  ep 1 seed 40001: reached=False T=61 cv1=10.50 cv2=1.84 cn=1.94 thr35=3.94
+  ep 2 seed 40002: reached=False T=61 cv1=13.92 cv2=1.87 cn=1.96 thr35=2.19
+  ep 3 seed 40003: reached=False T=61 cv1=10.11 cv2=3.40 cn=1.97 thr35=2.20
+  ep 4 seed 40004: reached=True T=27 cv1=7.46 cv2=3.66 cn=2.94 thr35=2.52

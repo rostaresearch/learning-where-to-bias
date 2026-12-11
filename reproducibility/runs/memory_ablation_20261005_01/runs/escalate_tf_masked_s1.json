@@ -1,0 +1,1 @@
+{"arch": "tf_masked", "expert": "escalate", "seed": 1, "success": 0.85, "amp_rmse": 0.3369542956352234, "expert_demo_success": 0.875, "n_params": 103177, "wall_s": 2047.7365047931671}

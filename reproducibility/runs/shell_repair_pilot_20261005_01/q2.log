@@ -1,0 +1,110 @@
+>> resume_off.py EW_learned_0_s2
+EW_learned_0_s2: rebuilt 463 records to 924 ps
+EW_learned_0_s2 resumed 1024ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP323008:OH2']
+EW_learned_0_s2 resumed 1124ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP323008:OH2']
+EW_learned_0_s2 completed
+>> run_pilot.py q2
+P_learned_0_s1 50ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+P_learned_0_s1 100ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+P_learned_0_s1 150ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+P_learned_0_s1 200ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+P_learned_0_s1 off 200ps W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+P_learned_0_s1 completed
+P_learned_0_s2 50ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+P_learned_0_s2 100ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+P_learned_0_s2 150ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+P_learned_0_s2 200ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+P_learned_0_s2 off 200ps W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+P_learned_0_s2 completed
+PG_learned_0_s1 50ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+PG_learned_0_s1 100ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP323008:OH2']
+PG_learned_0_s1 150ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP323008:OH2']
+PG_learned_0_s1 200ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP323008:OH2']
+PG_learned_0_s1 off 200ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP323008:OH2']
+PG_learned_0_s1 off 400ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP323008:OH2']
+PG_learned_0_s1 off 600ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP323008:OH2']
+PG_learned_0_s1 off 800ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP323008:OH2']
+PG_learned_0_s1 off 1000ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP323008:OH2']
+PG_learned_0_s1 completed
+PG_learned_0_s2 50ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP32398:OH2']
+PG_learned_0_s2 100ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP32398:OH2']
+PG_learned_0_s2 150ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP32398:OH2']
+PG_learned_0_s2 200ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP32398:OH2']
+PG_learned_0_s2 off 200ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP32398:OH2']
+PG_learned_0_s2 off 400ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP32398:OH2']
+PG_learned_0_s2 off 600ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP32398:OH2']
+PG_learned_0_s2 off 800ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP32398:OH2']
+PG_learned_0_s2 off 1000ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP36:OH2', 'TIP32398:OH2']
+PG_learned_0_s2 completed
+EW_learned_1_s1 50ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2']
+EW_learned_1_s1 100ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2']
+EW_learned_1_s1 150ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2']
+EW_learned_1_s1 200ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2']
+EW_learned_1_s1 off 200ps W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2']
+EW_learned_1_s1 completed
+EW_endpoint_100ns_s1 50ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'GDP167:O2B', 'TIP31:OH2', 'TIP38:OH2', 'TIP319838:OH2']
+EW_endpoint_100ns_s1 100ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP319838:OH2']
+EW_endpoint_100ns_s1 150ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP319838:OH2']
+EW_endpoint_100ns_s1 200ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP319838:OH2']
+EW_endpoint_100ns_s1 off 200ps W=3 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP319838:OH2']
+EW_endpoint_100ns_s1 completed
+>> analyze_pilot.py runs
+{'run': 'EW_endpoint_100ns_s1', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 10.42, 'late_signature': 'GDP167:O1A,GDP167:O1B,SER17:OG,W,W,W'}
+{'run': 'EW_learned_0_s1', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 11.95, 'late_signature': 'GDP167:O1B,SER17:OG,THR35:OG1,W,W,W'}
+{'run': 'EW_learned_0_s2', 'status': 'completed', 'formation_full': True, 'formation_local': True, 'off_full_fraction': np.float64(1.0), 'off_local_fraction': np.float64(1.0), 'final_waters': 4, 'final_MgP_A': 9.36, 'late_signature': 'GDP167:O1B,SER17:OG,W,W,W,W'}
+{'run': 'EW_learned_1_s1', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 9.59, 'late_signature': 'GDP167:O1B,SER17:OG,THR35:OG1,W,W,W'}
+{'run': 'P_learned_0_s1', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 11.29, 'late_signature': 'GDP167:O1A,GDP167:O1B,SER17:OG,W,W,W'}
+{'run': 'P_learned_0_s2', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 9.25, 'late_signature': 'GDP167:O1A,GDP167:O1B,SER17:OG,W,W,W'}
+{'run': 'PG_learned_0_s1', 'status': 'completed', 'formation_full': True, 'formation_local': True, 'off_full_fraction': np.float64(0.956), 'off_local_fraction': np.float64(0.958), 'final_waters': 4, 'final_MgP_A': 8.16, 'late_signature': 'GDP167:O1B,SER17:OG,W,W,W,W'}
+{'run': 'PG_learned_0_s2', 'status': 'completed', 'formation_full': False, 'formation_local': True, 'off_full_fraction': np.float64(0.208), 'off_local_fraction': np.float64(0.996), 'final_waters': 4, 'final_MgP_A': 10.63, 'late_signature': 'GDP167:O1B,SER17:OG,W,W,W,W'}
+conditional runs: [('B0', 'learned_0', 2), ('B0', 'learned_0', 1), ('PG', 'learned_1', 1), ('PG', 'endpoint_100ns', 1)]
+>> run_pilot.py job B0 learned_0 2
+B0_learned_0_s2 50ps s=1.00 W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1A', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+B0_learned_0_s2 100ps s=1.00 W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1A', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+B0_learned_0_s2 150ps s=1.00 W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1A', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+B0_learned_0_s2 200ps s=1.00 W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1A', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+B0_learned_0_s2 off 200ps W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1A', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+B0_learned_0_s2 completed
+>> run_pilot.py job B0 learned_0 1
+B0_learned_0_s1 50ps s=1.00 W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1A', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+B0_learned_0_s1 100ps s=1.00 W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1A', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+B0_learned_0_s1 150ps s=1.00 W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1A', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+B0_learned_0_s1 200ps s=1.00 W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1A', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+B0_learned_0_s1 off 200ps W=3 sig=['SER17:OG', 'THR35:OG1', 'GDP167:O1A', 'TIP31:OH2', 'TIP38:OH2', 'TIP323008:OH2']
+B0_learned_0_s1 completed
+>> run_pilot.py job PG learned_1 1
+PG_learned_1_s1 50ps s=1.00 W=2 sig=['SER17:OG', 'GDP167:O1A', 'GDP167:O1B', 'TIP38:OH2', 'TIP317840:OH2']
+PG_learned_1_s1 100ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2', 'TIP330056:OH2']
+PG_learned_1_s1 150ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2', 'TIP330056:OH2']
+PG_learned_1_s1 200ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2', 'TIP330056:OH2']
+PG_learned_1_s1 off 200ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2', 'TIP330056:OH2']
+PG_learned_1_s1 off 400ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2', 'TIP330056:OH2']
+PG_learned_1_s1 off 600ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2', 'TIP330056:OH2']
+PG_learned_1_s1 off 800ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2', 'TIP330056:OH2']
+PG_learned_1_s1 off 1000ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP317840:OH2', 'TIP330056:OH2']
+PG_learned_1_s1 completed
+>> run_pilot.py job PG endpoint_100ns 1
+PG_endpoint_100ns_s1 50ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'GDP167:O2B', 'TIP31:OH2', 'TIP38:OH2', 'TIP324063:OH2']
+PG_endpoint_100ns_s1 100ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'GDP167:O2B', 'TIP31:OH2', 'TIP38:OH2', 'TIP324063:OH2']
+PG_endpoint_100ns_s1 150ps s=1.00 W=3 sig=['SER17:OG', 'GDP167:O1B', 'GDP167:O2B', 'TIP31:OH2', 'TIP38:OH2', 'TIP324063:OH2']
+PG_endpoint_100ns_s1 200ps s=1.00 W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP37654:OH2', 'TIP324063:OH2']
+PG_endpoint_100ns_s1 off 200ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP37654:OH2', 'TIP324063:OH2']
+PG_endpoint_100ns_s1 off 400ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP37654:OH2', 'TIP324063:OH2']
+PG_endpoint_100ns_s1 off 600ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP37654:OH2', 'TIP324063:OH2']
+PG_endpoint_100ns_s1 off 800ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP37654:OH2', 'TIP324063:OH2']
+PG_endpoint_100ns_s1 off 1000ps W=4 sig=['SER17:OG', 'GDP167:O1B', 'TIP31:OH2', 'TIP38:OH2', 'TIP37654:OH2', 'TIP324063:OH2']
+PG_endpoint_100ns_s1 completed
+>> analyze_pilot.py runs
+{'run': 'B0_learned_0_s1', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 9.76, 'late_signature': 'GDP167:O1A,SER17:OG,THR35:OG1,W,W,W'}
+{'run': 'B0_learned_0_s2', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 11.8, 'late_signature': 'GDP167:O1A,SER17:OG,THR35:OG1,W,W,W'}
+{'run': 'EW_endpoint_100ns_s1', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 10.42, 'late_signature': 'GDP167:O1A,GDP167:O1B,SER17:OG,W,W,W'}
+{'run': 'EW_learned_0_s1', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 11.95, 'late_signature': 'GDP167:O1B,SER17:OG,THR35:OG1,W,W,W'}
+{'run': 'EW_learned_0_s2', 'status': 'completed', 'formation_full': True, 'formation_local': True, 'off_full_fraction': np.float64(1.0), 'off_local_fraction': np.float64(1.0), 'final_waters': 4, 'final_MgP_A': 9.36, 'late_signature': 'GDP167:O1B,SER17:OG,W,W,W,W'}
+{'run': 'EW_learned_1_s1', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 9.59, 'late_signature': 'GDP167:O1B,SER17:OG,THR35:OG1,W,W,W'}
+{'run': 'P_learned_0_s1', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 11.29, 'late_signature': 'GDP167:O1A,GDP167:O1B,SER17:OG,W,W,W'}
+{'run': 'P_learned_0_s2', 'status': 'completed', 'formation_full': False, 'formation_local': False, 'off_full_fraction': np.float64(0.0), 'off_local_fraction': np.float64(0.0), 'final_waters': 3, 'final_MgP_A': 9.25, 'late_signature': 'GDP167:O1A,GDP167:O1B,SER17:OG,W,W,W'}
+{'run': 'PG_endpoint_100ns_s1', 'status': 'completed', 'formation_full': False, 'formation_local': True, 'off_full_fraction': np.float64(0.038), 'off_local_fraction': np.float64(1.0), 'final_waters': 4, 'final_MgP_A': 10.31, 'late_signature': 'GDP167:O1B,SER17:OG,W,W,W,W'}
+{'run': 'PG_learned_0_s1', 'status': 'completed', 'formation_full': True, 'formation_local': True, 'off_full_fraction': np.float64(0.956), 'off_local_fraction': np.float64(0.958), 'final_waters': 4, 'final_MgP_A': 8.16, 'late_signature': 'GDP167:O1B,SER17:OG,W,W,W,W'}
+{'run': 'PG_learned_0_s2', 'status': 'completed', 'formation_full': False, 'formation_local': True, 'off_full_fraction': np.float64(0.208), 'off_local_fraction': np.float64(0.996), 'final_waters': 4, 'final_MgP_A': 10.63, 'late_signature': 'GDP167:O1B,SER17:OG,W,W,W,W'}
+{'run': 'PG_learned_1_s1', 'status': 'completed', 'formation_full': True, 'formation_local': True, 'off_full_fraction': np.float64(0.054), 'off_local_fraction': np.float64(1.0), 'final_waters': 4, 'final_MgP_A': 10.12, 'late_signature': 'GDP167:O1B,SER17:OG,W,W,W,W'}
+QUEUE_Q2_DONE

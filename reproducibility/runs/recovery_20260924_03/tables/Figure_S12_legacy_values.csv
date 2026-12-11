@@ -1,0 +1,148 @@
+protocol,source,deposit_index,time_ps,MgP_A,quantity
+A,long_run.log,1,10.0,3.26,logged post-action value
+A,long_run.log,2,20.0,3.35,logged post-action value
+A,long_run.log,3,30.0,3.28,logged post-action value
+A,long_run.log,4,40.0,3.31,logged post-action value
+A,long_run.log,5,50.0,3.38,logged post-action value
+A,long_run.log,6,60.0,3.4,logged post-action value
+A,long_run.log,7,70.0,3.42,logged post-action value
+C,long_run_matched.log,1,2.0,3.37,logged post-action value
+C,long_run_matched.log,2,4.0,3.3,logged post-action value
+C,long_run_matched.log,3,6.0,3.31,logged post-action value
+C,long_run_matched.log,4,8.0,3.38,logged post-action value
+C,long_run_matched.log,5,10.0,3.34,logged post-action value
+C,long_run_matched.log,6,12.0,3.3,logged post-action value
+C,long_run_matched.log,7,14.0,3.58,logged post-action value
+C,long_run_matched.log,8,16.0,3.47,logged post-action value
+C,long_run_matched.log,9,18.0,3.46,logged post-action value
+C,long_run_matched.log,10,20.0,3.38,logged post-action value
+C,long_run_matched.log,11,22.0,3.45,logged post-action value
+C,long_run_matched.log,12,24.0,3.52,logged post-action value
+C,long_run_matched.log,13,26.0,3.7,logged post-action value
+C,long_run_matched.log,14,28.0,3.75,logged post-action value
+C,long_run_matched.log,15,30.0,4.17,logged post-action value
+C,long_run_matched.log,16,32.0,4.02,logged post-action value
+C,long_run_matched.log,17,34.0,4.06,logged post-action value
+C,long_run_matched.log,18,36.0,4.86,logged post-action value
+C,long_run_matched.log,19,38.0,5.12,logged post-action value
+C,long_run_matched.log,20,40.0,5.08,logged post-action value
+C,long_run_matched.log,21,42.0,5.14,logged post-action value
+C,long_run_matched.log,22,44.0,5.0,logged post-action value
+C,long_run_matched.log,23,46.0,5.39,logged post-action value
+C,long_run_matched.log,24,48.0,5.52,logged post-action value
+C,long_run_matched.log,25,50.0,5.29,logged post-action value
+C,long_run_matched.log,26,52.0,5.41,logged post-action value
+C,long_run_matched.log,27,54.0,5.59,logged post-action value
+C,long_run_matched.log,28,56.0,5.69,logged post-action value
+C,long_run_matched.log,29,58.0,5.7,logged post-action value
+C,long_run_matched.log,30,60.0,5.98,logged post-action value
+C,long_run_matched.log,31,62.0,5.86,logged post-action value
+C,long_run_matched.log,32,64.0,6.51,logged post-action value
+C,long_run_matched.log,33,66.0,6.38,logged post-action value
+C,long_run_matched.log,34,68.0,6.54,logged post-action value
+C,long_run_matched.log,35,70.0,6.72,logged post-action value
+C,long_run_matched.log,36,72.0,6.8,logged post-action value
+C,long_run_matched.log,37,74.0,7.08,logged post-action value
+C,long_run_matched.log,38,76.0,7.19,logged post-action value
+C,long_run_matched.log,39,78.0,7.24,logged post-action value
+C,long_run_matched.log,40,80.0,7.68,logged post-action value
+C,long_run_matched.log,41,82.0,7.51,logged post-action value
+C,long_run_matched.log,42,84.0,7.54,logged post-action value
+C,long_run_matched.log,43,86.0,7.95,logged post-action value
+C,long_run_matched.log,44,88.0,8.36,logged post-action value
+C,long_run_matched.log,45,90.0,8.17,logged post-action value
+C,long_run_matched.log,46,92.0,8.29,logged post-action value
+C,long_run_matched.log,47,94.0,8.44,logged post-action value
+C,long_run_matched.log,48,96.0,8.35,logged post-action value
+C,long_run_matched.log,49,98.0,8.55,logged post-action value
+C,long_run_matched.log,50,100.0,8.66,logged post-action value
+C,long_run_matched.log,51,102.0,8.81,logged post-action value
+C,long_run_matched.log,52,104.0,9.2,logged post-action value
+C,long_run_matched.log,53,106.0,9.03,logged post-action value
+C,long_run_matched.log,54,108.0,9.14,logged post-action value
+C,long_run_matched.log,55,110.0,9.52,logged post-action value
+C,long_run_matched.log,56,112.0,9.56,logged post-action value
+C,long_run_matched.log,57,114.0,9.56,logged post-action value
+C,long_run_matched.log,58,116.0,10.16,logged post-action value
+C,long_run_matched.log,59,118.0,10.33,logged post-action value
+C,long_run_matched.log,60,120.0,10.65,logged post-action value
+B0,protein_trajs_clipped.npz,1,2.0,3.3075150962542623,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,2,4.0,3.337730727855214,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,3,6.0,3.326259374302233,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,4,8.0,3.339212069749466,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,5,10.0,3.3605472886963015,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,6,12.0,3.3745602651451136,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,7,14.0,3.3945333009025775,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,8,16.0,3.412277707926273,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,9,18.0,3.489225453468765,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,10,20.0,3.4890290019257946,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,11,22.0,3.5585993452065643,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,12,24.0,3.6021886228493676,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,13,26.0,3.7388676435615467,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,14,28.0,3.7701459829314437,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,15,30.0,3.8782249421554686,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,16,32.0,4.016610294161329,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,17,34.0,4.235666429855267,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,18,36.0,4.30811108615862,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,19,38.0,4.439769522049291,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,20,40.0,4.475811284109592,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,21,42.0,4.578752450148391,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,22,44.0,4.709365821922454,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,23,46.0,4.943367516035753,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,24,48.0,5.299055648257352,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,25,50.0,5.362545458355346,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,26,52.0,5.368062537485403,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,27,54.0,5.461038509645126,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,28,56.0,5.506563335193899,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,29,58.0,5.514586835101742,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,30,60.0,5.602435833518874,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,31,62.0,5.712621437318572,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,32,64.0,5.72887507406321,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,33,66.0,5.813788418581101,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,34,68.0,5.9050382607186265,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,35,70.0,5.9474947078925515,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,36,72.0,5.973587595504709,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,37,74.0,6.024415802266824,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,38,76.0,6.083133545569602,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,39,78.0,6.155433260385161,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B0,protein_trajs_clipped.npz,40,80.0,6.282657148616022,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,1,2.0,3.2966465502047946,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,2,4.0,3.306593541157761,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,3,6.0,3.3304326550969754,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,4,8.0,3.338532149886394,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,5,10.0,3.3642330607583966,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,6,12.0,3.4030595059450492,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,7,14.0,3.4182315795787446,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,8,16.0,3.46385812018132,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,9,18.0,3.459012376176659,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,10,20.0,3.469926957391112,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,11,22.0,3.5246261621601507,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,12,24.0,3.6634554166133,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,13,26.0,3.6725671720217052,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,14,28.0,3.8862892184583373,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,15,30.0,4.14710500998501,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,16,32.0,4.460692232163895,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,17,34.0,4.726611731491764,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,18,36.0,4.8501379119678765,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,19,38.0,4.949638461836317,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,20,40.0,5.047625048509787,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,21,42.0,5.277037431602307,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,22,44.0,5.318270009375501,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,23,46.0,5.37427652808651,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,24,48.0,5.442446757989091,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,25,50.0,5.53682203881287,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,26,52.0,5.622413620647744,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,27,54.0,5.710020365795396,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,28,56.0,5.7430976131515905,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,29,58.0,5.85350225077877,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,30,60.0,5.912460538501577,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,31,62.0,5.995906398033332,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,32,64.0,6.15460470177088,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,33,66.0,6.234604734687634,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,34,68.0,6.368812055133597,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,35,70.0,6.450822591423316,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,36,72.0,6.708897915770611,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,37,74.0,6.920346666985263,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,38,76.0,7.0806512371569355,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,39,78.0,7.125575387502226,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"
+B1,protein_trajs_clipped.npz,40,80.0,7.280064816115396,"20-frame mean; 2 ps/deposit from archived plot assumption, not independently bound runtime config"

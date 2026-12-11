@@ -1,0 +1,13 @@
+{
+  "tag": "1d_gentle_h120",
+  "seed_demos": 60,
+  "bc_epochs": 80,
+  "eval_seeds": 20,
+  "lr": 0.001,
+  "seed": 0,
+  "out_dir": "results",
+  "AMP_CEILING": 8.0,
+  "EXPERT_AMP": 6.0,
+  "MAX_ACTIONS": 120,
+  "MD_STEPS_PER_ACTION": 400
+}

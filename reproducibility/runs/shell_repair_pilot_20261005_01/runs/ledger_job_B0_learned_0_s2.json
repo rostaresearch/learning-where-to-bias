@@ -1,0 +1,42 @@
+[
+  {
+    "arm": "B0",
+    "biased_water_candidates": 125,
+    "elapsed_s": 3915.115511900003,
+    "force_check": "see seed 1",
+    "frame": {
+      "anchor_RMS_A": 0.3191093319439226,
+      "segment_lattice_translations_A": {
+        "PROA": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "PROB": [
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "whole_system_translation_A": [
+        -0.01145378581116507,
+        0.009957982346180639,
+        -0.004671562783929184
+      ]
+    },
+    "frames": 211,
+    "local_shell_formed_during_drive": false,
+    "off_ps_planned": 200.0,
+    "off_thermostat_seed": 20261252,
+    "seed": 2,
+    "source": {
+      "sha256": "0c599be6924c3fceaffd91c6a6bb75418eb9be7db25843aa03a1e6cf74b02e26",
+      "source": "reproducibility\\runs\\reference_endpoints_20261003_01\\learned_0_input.npz"
+    },
+    "start": "learned_0",
+    "status": "completed",
+    "thermostat_seed": 20261052,
+    "velocity_seed": 20261152,
+    "water_list_violation": []
+  }
+]

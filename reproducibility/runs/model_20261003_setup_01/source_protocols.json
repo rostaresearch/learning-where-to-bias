@@ -1,0 +1,376 @@
+[
+  {
+    "path": "src/env_protein.py",
+    "sha256": "df89507f94ddb5511b95dac320077b4273f0d88c9f03c0668b163c1673827e6a",
+    "constants": [
+      {
+        "line": 46,
+        "expression": "_HERE = os.path.dirname(__file__)"
+      },
+      {
+        "line": 47,
+        "expression": "_INPUT_ROOT = os.environ.get(\n    \"PROTEIN_INPUT_ROOT\",\n    os.path.join(_HERE, \"arash_protein_src\")\n    if os.path.isdir(os.path.join(_HERE, \"arash_protein_src\")) else _HERE)"
+      },
+      {
+        "line": 51,
+        "expression": "PSF_FILE  = os.path.join(_INPUT_ROOT, \"step3_input.psf\")"
+      },
+      {
+        "line": 52,
+        "expression": "PDB_FILE  = os.path.join(_INPUT_ROOT, \"traj_0.restart.pdb\")"
+      },
+      {
+        "line": 53,
+        "expression": "TOPPAR    = os.path.join(_INPUT_ROOT, \"toppar.str\")"
+      },
+      {
+        "line": 55,
+        "expression": "ATOM1_INDEX = 7799"
+      },
+      {
+        "line": 56,
+        "expression": "ATOM2_INDEX = 7840"
+      },
+      {
+        "line": 58,
+        "expression": "START_CV1_A = 3.32"
+      },
+      {
+        "line": 59,
+        "expression": "TARGET_A    = 12.00"
+      },
+      {
+        "line": 62,
+        "expression": "TARGET_RADIUS_A = 0.60"
+      },
+      {
+        "line": 63,
+        "expression": "MAX_ACTIONS_PER_EPISODE = 80"
+      },
+      {
+        "line": 66,
+        "expression": "PROPAGATION_STEPS = 5000"
+      },
+      {
+        "line": 67,
+        "expression": "DCDFREQ           = 40"
+      },
+      {
+        "line": 68,
+        "expression": "STEPSIZE          = 0.002 * unit.picoseconds"
+      },
+      {
+        "line": 69,
+        "expression": "T_KELVIN          = 300.0"
+      },
+      {
+        "line": 70,
+        "expression": "FRIC              = 1.0 / unit.picoseconds"
+      },
+      {
+        "line": 71,
+        "expression": "NONBONDED_CUTOFF  = 1.0 * unit.nanometer"
+      },
+      {
+        "line": 72,
+        "expression": "SWITCH_DISTANCE   = 0.9 * unit.nanometer"
+      },
+      {
+        "line": 76,
+        "expression": "BOX_EDGE_NM       = 10.1"
+      },
+      {
+        "line": 79,
+        "expression": "BACKBONE_K        = 100.0"
+      },
+      {
+        "line": 81,
+        "expression": "LOOP_RESIDUES_TO_FREE = list(range(12, 21)) + list(range(33, 38)) + list(range(60, 66))"
+      },
+      {
+        "line": 84,
+        "expression": "STATE_DIM  = 6"
+      },
+      {
+        "line": 85,
+        "expression": "ACTION_DIM = 3"
+      },
+      {
+        "line": 86,
+        "expression": "ACTION_LOW  = np.array([1.0, 0.3, -1.5], dtype=np.float32)"
+      },
+      {
+        "line": 87,
+        "expression": "ACTION_HIGH = np.array([6.0, 1.0,  1.5], dtype=np.float32)"
+      }
+    ],
+    "CLI_arguments": []
+  },
+  {
+    "path": "src/env_protein_mgcv.py",
+    "sha256": "404fe982b8c504cb069f7c46d4cd7c242e09cf59de0f7af1811ce84c93ac519a",
+    "constants": [
+      {
+        "line": 47,
+        "expression": "MG_INDEX = ATOM1_INDEX"
+      },
+      {
+        "line": 48,
+        "expression": "P_INDEX  = ATOM2_INDEX"
+      },
+      {
+        "line": 49,
+        "expression": "GDP_O3B  = 7839"
+      },
+      {
+        "line": 52,
+        "expression": "START_CV1_A, TARGET_CV1_A = 3.32, 8.00"
+      },
+      {
+        "line": 53,
+        "expression": "TARGET_CV1_RADIUS_A = 0.60"
+      },
+      {
+        "line": 57,
+        "expression": "START_CV2_A, TARGET_CV2_A = 3.49, 4.00"
+      },
+      {
+        "line": 58,
+        "expression": "CV2_COLLAPSE_A = 1.86"
+      },
+      {
+        "line": 59,
+        "expression": "TARGET_CV2_RADIUS_A = 0.30"
+      },
+      {
+        "line": 61,
+        "expression": "TARGET_CN = 2.80"
+      },
+      {
+        "line": 64,
+        "expression": "CN_R0_A = 2.6"
+      },
+      {
+        "line": 65,
+        "expression": "CN_N    = 16"
+      },
+      {
+        "line": 67,
+        "expression": "MAX_ACTIONS_PER_EPISODE = int(os.environ.get(\"MGCV_MAX_ACTIONS\", \"60\"))"
+      },
+      {
+        "line": 69,
+        "expression": "STATE_DIM  = 8"
+      },
+      {
+        "line": 70,
+        "expression": "ACTION_DIM = 6"
+      },
+      {
+        "line": 72,
+        "expression": "ACTION_LOW  = np.array([1.0, 0.3, -1.5, 1.0, 0.2, -1.0], dtype=np.float32)"
+      },
+      {
+        "line": 73,
+        "expression": "ACTION_HIGH = np.array([8.0, 1.0,  1.5, 12.0, 0.8, 1.0], dtype=np.float32)"
+      },
+      {
+        "line": 77,
+        "expression": "_SPAN1 = TARGET_CV1_A - START_CV1_A"
+      },
+      {
+        "line": 78,
+        "expression": "_SPAN2 = TARGET_CV2_A - CV2_COLLAPSE_A"
+      }
+    ],
+    "CLI_arguments": []
+  },
+  {
+    "path": "src/extend_unbiased.py",
+    "sha256": "837668f58114dc2964524362522a9ea5fe551d64823804aac2a4d8c28b03ddb2",
+    "constants": [
+      {
+        "line": 43,
+        "expression": "_MAXA = \"120\""
+      },
+      {
+        "line": 56,
+        "expression": "MG_THR35 = 526"
+      },
+      {
+        "line": 57,
+        "expression": "MG_O2B   = 7838"
+      },
+      {
+        "line": 58,
+        "expression": "MG_SER17 = 241"
+      }
+    ],
+    "CLI_arguments": [
+      {
+        "line": 77,
+        "expression": "ap.add_argument(\"--cv2\", type=int, choices=[0, 1], required=True,\n                    help=\"1 = full 2-CV (Mg-P + Mg-shell); 0 = Mg-P only (the 1D control)\")"
+      },
+      {
+        "line": 79,
+        "expression": "ap.add_argument(\"--tag\", required=True, help=\"label, e.g. cv1only or 2cv\")"
+      },
+      {
+        "line": 80,
+        "expression": "ap.add_argument(\"--max-actions\", type=int, default=120,\n                    help=\"hard ceiling on biased deposits; also sizes the env hill-slot arrays\")"
+      },
+      {
+        "line": 82,
+        "expression": "ap.add_argument(\"--release-cv1\", type=float, default=12.5,\n                    help=\"drive CV1 to THIS depth (A) before removing the bias -- the agreed \"\n                         \"12-13 A protocol, applied identically to both arms. NOT the env's \"\n                         \"8 A training target.\")"
+      },
+      {
+        "line": 86,
+        "expression": "ap.add_argument(\"--propagation-steps\", type=int, default=1000)"
+      },
+      {
+        "line": 87,
+        "expression": "ap.add_argument(\"--dcdfreq\", type=int, default=50)"
+      },
+      {
+        "line": 88,
+        "expression": "ap.add_argument(\"--unbiased-ps\", type=float, default=100.0,\n                    help=\"length of the bias-off extension in picoseconds\")"
+      },
+      {
+        "line": 90,
+        "expression": "ap.add_argument(\"--unbiased-log-ps\", type=float, default=2.0,\n                    help=\"log CV1/CV2/CN every this many ps in the unbiased phase\")"
+      },
+      {
+        "line": 92,
+        "expression": "ap.add_argument(\"--seed\", type=int, default=1)"
+      },
+      {
+        "line": 93,
+        "expression": "ap.add_argument(\"--out-dir\", default=\"results_protein_mcv\")"
+      }
+    ]
+  },
+  {
+    "path": "src/extend_ras_unbiased_sw.py",
+    "sha256": "ac4980d3856c8eda94076d1da59a46e5be8579713a230a6ebb8c1c14e95835dd",
+    "constants": [
+      {
+        "line": 25,
+        "expression": "DEVICE = torch.device(\"cuda\" if torch.cuda.is_available() else \"cpu\")"
+      },
+      {
+        "line": 26,
+        "expression": "REF_4Q21 = os.path.expanduser(\"~/rl_workspace/ras_g2g_src/4q21.pdb\")"
+      },
+      {
+        "line": 28,
+        "expression": "SW1_RES = list(range(30, 41))"
+      },
+      {
+        "line": 29,
+        "expression": "SW2_RES = list(range(60, 76))"
+      }
+    ],
+    "CLI_arguments": [
+      {
+        "line": 93,
+        "expression": "ap.add_argument(\"--checkpoint\", default=\"results_ras/transformer_bigwin_v2/agent.pt\")"
+      },
+      {
+        "line": 94,
+        "expression": "ap.add_argument(\"--ns\",         type=float, default=3.0)"
+      },
+      {
+        "line": 95,
+        "expression": "ap.add_argument(\"--log-ps\",     type=float, default=5.0,\n                    help=\"log per-frame data every this many ps of unbiased MD\")"
+      },
+      {
+        "line": 97,
+        "expression": "ap.add_argument(\"--out\",        default=\"ras_unbiased_v2_3ns.json\")"
+      }
+    ]
+  },
+  {
+    "path": "src/collect_release_features.py",
+    "sha256": "ca9825595c7c9e1bb56da8a27bc5bb15a44ff03d05925e56d468c94f3c9bd614",
+    "constants": [
+      {
+        "line": 32,
+        "expression": "FEATURE_PAIRS = [\n    (\"Mg_P\",     MG_INDEX, P_INDEX),   # CV1, the release coordinate\n    (\"Mg_O3B\",   MG_INDEX, GDP_O3B),   # CV2, the usurper beta-oxygen\n    (\"Mg_O2B\",   MG_INDEX, 7838),      # native beta-oxygen (monodentate in GDP shell)\n    (\"Mg_O1A\",   MG_INDEX, 7833),      # GDP alpha-oxygen (joins in the over-chelated artifact)\n    (\"Mg_Ser17\", MG_INDEX, 241),       # P-loop anchor (stays bound in both states)\n    (\"Mg_Thr35\", MG_INDEX, 526),       # switch I; disengages on GTP->GDP (Edina's ground truth)\n]"
+      }
+    ],
+    "CLI_arguments": [
+      {
+        "line": 105,
+        "expression": "ap.add_argument(\"--episodes\", type=int, default=5, help=\"RL release episodes\")"
+      },
+      {
+        "line": 106,
+        "expression": "ap.add_argument(\"--max-actions\", type=int, default=60)"
+      },
+      {
+        "line": 107,
+        "expression": "ap.add_argument(\"--propagation-steps\", type=int, default=1000)"
+      },
+      {
+        "line": 108,
+        "expression": "ap.add_argument(\"--dcdfreq\", type=int, default=50)"
+      },
+      {
+        "line": 109,
+        "expression": "ap.add_argument(\"--unbiased-ps\", type=float, default=60.0, help=\"unbiased reference length\")"
+      },
+      {
+        "line": 110,
+        "expression": "ap.add_argument(\"--unbiased-log-ps\", type=float, default=2.0)"
+      },
+      {
+        "line": 111,
+        "expression": "ap.add_argument(\"--out\", default=\"results_protein_mcv/release_features.npz\")"
+      }
+    ]
+  },
+  {
+    "path": "shared_and_support/scratch/ras_pathway_conservation/pathway_collect.py",
+    "sha256": "167428d7e04b17b23fe790973392486f8d6ff2c0889e9fe3d28161d23a7bc552",
+    "constants": [
+      {
+        "line": 27,
+        "expression": "MG, P, O3B, O2B, THR35, SER17 = 7799, 7840, 7839, 7838, 526, 241"
+      },
+      {
+        "line": 28,
+        "expression": "COLUMNS = [\"cv1_MgP\", \"cv2_MgO3B\", \"cn_water\", \"d_MgThr35\", \"d_MgO2B\", \"d_MgSer17\"]"
+      }
+    ],
+    "CLI_arguments": [
+      {
+        "line": 62,
+        "expression": "ap.add_argument(\"--checkpoint\", required=True)"
+      },
+      {
+        "line": 63,
+        "expression": "ap.add_argument(\"--n\", type=int, default=15)"
+      },
+      {
+        "line": 64,
+        "expression": "ap.add_argument(\"--seed0\", type=int, default=40000)"
+      },
+      {
+        "line": 65,
+        "expression": "ap.add_argument(\"--max-actions\", type=int, default=60)"
+      },
+      {
+        "line": 66,
+        "expression": "ap.add_argument(\"--propagation-steps\", type=int, default=1000)"
+      },
+      {
+        "line": 67,
+        "expression": "ap.add_argument(\"--out-dir\", default=\"pathways\")"
+      },
+      {
+        "line": 68,
+        "expression": "ap.add_argument(\"--cv1-only\", action=\"store_true\",\n                    help=\"CV2-bias ablation: same policy, Mg-shell (CV2) hill amplitude forced to 0\")"
+      }
+    ]
+  }
+]

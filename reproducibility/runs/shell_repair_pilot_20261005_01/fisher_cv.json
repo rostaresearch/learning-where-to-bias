@@ -1,0 +1,222 @@
+{
+  "candidate_atoms": 550,
+  "candidate_pairs": 3577,
+  "n_local_frames": 234,
+  "n_target_frames": 276,
+  "pairs": [
+    {
+      "J": 99.71832240206022,
+      "atoms": [
+        309,
+        528
+      ],
+      "labels": [
+        "GLN22:CA",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 14.923538877351803,
+      "sign": 1.0,
+      "target_mean_A": 19.69201560493119
+    },
+    {
+      "J": 95.08940856229779,
+      "atoms": [
+        311,
+        528
+      ],
+      "labels": [
+        "GLN22:CB",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 15.138318873138457,
+      "sign": 1.0,
+      "target_mean_A": 19.736087458569063
+    },
+    {
+      "J": 93.86633205599877,
+      "atoms": [
+        307,
+        528
+      ],
+      "labels": [
+        "GLN22:N",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 13.541387838653332,
+      "sign": 1.0,
+      "target_mean_A": 18.34589819197729
+    },
+    {
+      "J": 93.86115069919137,
+      "atoms": [
+        322,
+        528
+      ],
+      "labels": [
+        "GLN22:C",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 15.624330723627926,
+      "sign": 1.0,
+      "target_mean_A": 20.633379758355066
+    },
+    {
+      "J": 90.38259744436424,
+      "atoms": [
+        314,
+        528
+      ],
+      "labels": [
+        "GLN22:CG",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 16.61162476584576,
+      "sign": 1.0,
+      "target_mean_A": 21.151453185147822
+    },
+    {
+      "J": 88.68283001795722,
+      "atoms": [
+        323,
+        528
+      ],
+      "labels": [
+        "GLN22:O",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 16.744469775382615,
+      "sign": 1.0,
+      "target_mean_A": 21.752370733265344
+    },
+    {
+      "J": 86.80663376453596,
+      "atoms": [
+        317,
+        528
+      ],
+      "labels": [
+        "GLN22:CD",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 17.501397159026084,
+      "sign": 1.0,
+      "target_mean_A": 21.900109274671607
+    },
+    {
+      "J": 85.07472155150495,
+      "atoms": [
+        324,
+        528
+      ],
+      "labels": [
+        "LEU23:N",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 15.07194390172768,
+      "sign": 1.0,
+      "target_mean_A": 20.276045788546412
+    },
+    {
+      "J": 84.07301214592684,
+      "atoms": [
+        254,
+        528
+      ],
+      "labels": [
+        "ALA18:O",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 12.298403725316057,
+      "sign": 1.0,
+      "target_mean_A": 16.635527069971886
+    },
+    {
+      "J": 81.3044374754619,
+      "atoms": [
+        244,
+        528
+      ],
+      "labels": [
+        "SER17:O",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 8.997654552351062,
+      "sign": 1.0,
+      "target_mean_A": 13.587271299879097
+    },
+    {
+      "J": 79.8844360457503,
+      "atoms": [
+        243,
+        528
+      ],
+      "labels": [
+        "SER17:C",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 8.470597738965731,
+      "sign": 1.0,
+      "target_mean_A": 12.82285793079132
+    },
+    {
+      "J": 78.32584700311222,
+      "atoms": [
+        273,
+        528
+      ],
+      "labels": [
+        "LEU19:O",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 12.92155651513391,
+      "sign": 1.0,
+      "target_mean_A": 18.074043338704765
+    },
+    {
+      "J": 76.38141576452453,
+      "atoms": [
+        326,
+        528
+      ],
+      "labels": [
+        "LEU23:CA",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 15.773653464717091,
+      "sign": 1.0,
+      "target_mean_A": 21.161659822398345
+    },
+    {
+      "J": 76.03049946995517,
+      "atoms": [
+        288,
+        528
+      ],
+      "labels": [
+        "ILE21:N",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 10.963632747834176,
+      "sign": 1.0,
+      "target_mean_A": 16.05303664427649
+    },
+    {
+      "J": 74.20308092476098,
+      "atoms": [
+        305,
+        528
+      ],
+      "labels": [
+        "ILE21:C",
+        "THR35:CG2"
+      ],
+      "local_mean_A": 13.199221047781533,
+      "sign": 1.0,
+      "target_mean_A": 18.07664750958263
+    }
+  ],
+  "recipe": "Edina seed-501 style: protein-only heavy-atom distances, Fisher J, signed-sum CV z = sum sign_i d_i",
+  "script_sha256": "917b17cedc3df06a12e3b7dfe279ebd72acec97713aa229f85859bc1dcb9d97f",
+  "z_local_A": 207.7817317068532,
+  "z_target_A": 279.8984036110683
+}

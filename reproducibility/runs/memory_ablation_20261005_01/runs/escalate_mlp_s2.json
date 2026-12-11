@@ -1,0 +1,1 @@
+{"arch": "mlp", "expert": "escalate", "seed": 2, "success": 0.9333333333333333, "amp_rmse": 0.33411353826522827, "expert_demo_success": 0.9125, "n_params": 18057, "wall_s": 830.0284411907196}

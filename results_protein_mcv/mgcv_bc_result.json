@@ -1,0 +1,12 @@
+{
+  "description": "Mg-shell 2-CV env (PME/PBC-corrected base), hand-expert vs BC-cloned Transformer policy. From `train_mgcv_bc.py --demos 16 --eval 8 --bc-epochs 80` (2026-07-27).",
+  "env": "env_protein_mgcv.ProteinMgCVEnv",
+  "propagation_steps": 1000,
+  "success_criterion": "CV1 >= 7.4 A (Pi out) AND CN >= 2.8 (a water entered the Mg shell)",
+  "expert": {"success": 15, "n": 16, "rate": 0.9375},
+  "bc_policy_greedy": {"success": 4, "n": 8, "rate": 0.5},
+  "bc_fidelity": {"n_timesteps": 534, "overall_rmse": 0.0303,
+                  "corr_amp1": 0.993, "corr_amp2": 0.987},
+  "checkpoint": "checkpoints/transformer_mgcv_bc.pt",
+  "note": "Near-perfect on-distribution cloning (RMSE 0.030) but greedy rate 0.50 -> classic BC distributional drift; DAgger is the fix (train_mgcv_dagger.py)."
+}

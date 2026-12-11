@@ -1,0 +1,9 @@
+# Versions used to produce and check the results (Windows 11, Python 3.13.5).
+numpy==2.4.6
+scipy==1.16.0
+matplotlib==3.10.3
+pillow==11.3.0
+torch==2.6.0           # policy training and evaluation, network-load check
+openmm==8.5.2          # MD, and re-measuring saved structures (verify_manuscript_numbers.py without --skip-coords)
+python-docx==1.2.0     # imported by build_revision.py, which holds the plotting code of Figures 3, S1, S4, S7 and S8
+# optional: pymol-open-source, only to re-render the structure images (pymol_render.py)

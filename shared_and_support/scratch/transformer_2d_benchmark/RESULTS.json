@@ -1,0 +1,98 @@
+{
+  "CORRECTIONS_2026_07_17": {
+    "note": "Arash's audit found errors in this file's headline claims. His audited version is authoritative: shared_and_support/scratch/transformer_2d_benchmark/ (figures/README.md).",
+    "gentle_vs_orig_2x_faster": "WRONG (horizon artifact). ~1.29x at like-for-like restart; ratio 1.11x-2.77x depending on T_max.",
+    "omega_J_gap_0.48_vs_0.31": "SURVIVORSHIP BUG (transformer_pareto_2d.py:67 filters if-reached). Counting all seeds: 0.477 vs 0.342, gap 0.135, p=0.005.",
+    "rate_matrix_speedups": "CONFOUNDED. Pearson(log speedup, reaching time)=+0.45 p=0.046 (wrong sign); slow episodes deposit more hills. Do not quote.",
+    "gentle_amp_6": "TRAINING BUG. Deposits amp 7.99 (ceiling 8); EXPERT_AMP=6 never runs at --iters 0. Bug-fixed amp-6: 19/20, 20042+-1602, Omega_J 0.469.",
+    "transformer_faster_architecture": "BC ERROR, not architecture. Hand rule at ceiling 20 beats all learned (9140, 20/20); V2/MLP tie expert on speed (p=0.93/0.85).",
+    "SURVIVING_RESULT": "At matched bias budget the Transformer preserves route better than a memoryless MLP: OLS is_transformer=+0.086, t=3.10, p=0.0025. Route fidelity, not speed."
+  },
+  "title": "Transformer adaptive-biasing on the 2D analytical benchmark: honest reaching time + pathway faithfulness",
+  "generated": "2026-07-15",
+  "_status": "SEE CORRECTIONS_2026_07_17 above — several fields below are superseded by Arash's audit.",
+  "benchmark": {
+    "surface": "surface.py 9-well 2D FES",
+    "start": [5.0, 4.0],
+    "target": [1.1, 1.4],
+    "target_radius": 0.3,
+    "kBT_kJ_per_mol": 2.494,
+    "md_steps_per_action": 400,
+    "dt_ps": 0.002,
+    "horizon_actions": 120,
+    "note": "horizon set deliberately long (120 actions = 48000 MD steps) so policies run to completion and reaching time is NOT survivorship-truncated"
+  },
+  "rate_matrix_model": {
+    "grid_N": 40,
+    "unbiased_mfpt_time_units": 6.223e11,
+    "comment": "MFPT / Omega_J / D_edge / rho_committor computed on the discretised rate matrix K built from the same FES (pareto_distortion_2d.py). speedup = MFPT_unbiased / MFPT_bias in these time units. Empirical reaching times below are the DIRECT env-rollout measurement in MD steps and are the honest apples-to-apples reach metric."
+  },
+  "policies": {
+    "transformer_gentle_h120": {
+      "description": "BC-clone of a gentle expert; amplitude ceiling capped at 8 kJ/mol and expert amp 6 (bias-economy / pathway-preservation knobs). THE RECOMMENDED POLICY.",
+      "train": "MAX_ACTIONS=120 AMP_CEILING=8 EXPERT_AMP=6, BC-only (iters=0), 60 demos, 80 epochs",
+      "reach_rate": 1.0,
+      "n_reached": 20,
+      "n_total": 20,
+      "honest_mfpt_md_steps": 12640,
+      "honest_mfpt_sem": 836,
+      "reaching_md_steps_median": 12200,
+      "reaching_md_steps_range": [6800, 21200],
+      "censored_episodes": 0,
+      "mfpt_method": "mean over ALL seeds (no censoring: every seed reached)",
+      "pareto_speedup_median": 1.71e5,
+      "pareto_speedup_geomean": 3.06e5,
+      "omega_J_mean": 0.477,
+      "omega_J_std": 0.118,
+      "d_edge_mean": 0.558,
+      "d_edge_std": 0.068,
+      "rho_committor_mean": 0.854,
+      "rho_committor_std": 0.090
+    },
+    "transformer_orig_h120": {
+      "description": "BC-clone of the original aggressive expert; amplitude ceiling 20 kJ/mol, expert amp 12. Over-shoves ~1/5 of episodes into a wrong basin.",
+      "train": "MAX_ACTIONS=120 (default AMP_CEILING=20 EXPERT_AMP=12), BC-only (iters=0), 60 demos, 80 epochs",
+      "reach_rate": 0.80,
+      "n_reached": 16,
+      "n_total": 20,
+      "restart_mfpt_md_steps": 23050,
+      "mean_reached_md_steps": 11050,
+      "reaching_md_steps_median": 9800,
+      "reaching_md_steps_range": [5200, 21200],
+      "censored_episodes": 4,
+      "t_max_md_steps": 48000,
+      "mfpt_method": "restart-MFPT = t_reached + (1-p)/p * T_max, p=0.80 (4 seeds wandered to final_d~7-8.6 and never recovered)",
+      "pareto_speedup_median": 7.93e4,
+      "pareto_speedup_geomean": 3.44e5,
+      "omega_J_mean": 0.308,
+      "omega_J_std": 0.158,
+      "d_edge_mean": 0.624,
+      "d_edge_std": 0.132,
+      "rho_committor_mean": 0.807,
+      "rho_committor_std": 0.100
+    }
+  },
+  "reference_methods": {
+    "mfpt_optimal_JCTC": {
+      "description": "MFPT-optimal bias from the EDMD/DHAM manuscript (the method we compare against)",
+      "omega_J": 0.67,
+      "d_edge": 0.35,
+      "speedup": 2.4e4
+    },
+    "metadynamics_converged": {
+      "description": "converged metaD, V = -c * F, c = fraction of FES filled",
+      "c_0.25": {"speedup": 846,    "omega_J": 0.915, "d_edge": 0.173, "rho_q": 0.995},
+      "c_0.50": {"speedup": 5.78e5, "omega_J": 0.796, "d_edge": 0.347, "rho_q": 0.974},
+      "c_0.75": {"speedup": 1.37e8, "omega_J": 0.596, "d_edge": 0.520, "rho_q": 0.930},
+      "c_1.00": {"speedup": 3.74e8, "omega_J": 0.318, "d_edge": 0.693, "rho_q": 0.891}
+    }
+  },
+  "headline_findings": [
+    "Honest measurement (run to completion, ALL seeds counted) REVERSES the earlier survivorship-biased conclusion: the gentle / amplitude-capped policy is better on EVERY axis than the aggressive one.",
+    "Reliability: gentle reaches 20/20 (100%) vs orig 16/20 (80%). The 4 orig failures over-shove into a wrong basin and never recover.",
+    "Honest reaching time: gentle 12,640 MD steps vs orig restart-MFPT 23,050 -- ~2x faster BECAUSE it does not wander.",
+    "Pathway faithfulness: gentle Omega_J 0.48 vs orig 0.31; committor rank correlation 0.85 vs 0.81.",
+    "vs the MFPT-optimal method: the gentle Transformer reaches faster (empirically) but is still less route-faithful (Omega_J 0.48 vs 0.67). The amplitude cap narrowed the gap (0.31 -> 0.48) but did not close it; a learned bias-economy (PPO with the BIAS_ECONOMY reward term) is the proposed route to reach MFPT-opt-level faithfulness while keeping speed and 100% reliability.",
+    "Building in pathway preservation (amplitude cap + bias-economy reward) did NOT cost speed -- honestly measured it improved speed, reliability AND faithfulness together."
+  ]
+}

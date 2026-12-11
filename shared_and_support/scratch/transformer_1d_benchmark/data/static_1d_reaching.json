@@ -1,0 +1,38 @@
+[
+  {
+    "label": "unbiased",
+    "c": 0.0,
+    "reach_rate": 0.075,
+    "n_reached": 3,
+    "mean_reached": 16882.0,
+    "median_reached": 2496.0,
+    "restart_mfpt": 37016882.0
+  },
+  {
+    "label": "metaD.5",
+    "c": 0.5,
+    "reach_rate": 0.85,
+    "n_reached": 34,
+    "mean_reached": 839803.5294117647,
+    "median_reached": 688207.5,
+    "restart_mfpt": 1369215.2941176472
+  },
+  {
+    "label": "metaD.75",
+    "c": 0.75,
+    "reach_rate": 1.0,
+    "n_reached": 40,
+    "mean_reached": 93553.375,
+    "median_reached": 50836.0,
+    "restart_mfpt": 93553.375
+  },
+  {
+    "label": "MFPT-opt",
+    "c": 1.0,
+    "reach_rate": 1.0,
+    "n_reached": 40,
+    "mean_reached": 32087.025,
+    "median_reached": 19428.0,
+    "restart_mfpt": 32087.025
+  }
+]

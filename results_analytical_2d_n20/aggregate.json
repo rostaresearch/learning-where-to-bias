@@ -1,0 +1,6790 @@
+{
+  "args": {
+    "seeds": 20,
+    "seed_start": 0,
+    "methods": [
+      "mlp",
+      "tf_v1",
+      "tf_v2"
+    ],
+    "iters": 8,
+    "seed_demos": 80,
+    "seed_bc_epochs": 80,
+    "episodes_per_iter": 20,
+    "retrain_epochs": 15,
+    "eval_episodes": 60,
+    "action_jitter": 0.05,
+    "lr": 0.001,
+    "out_dir": "results_analytical_2d_n20"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "runs": [
+    {
+      "method": "mlp",
+      "seed": 0,
+      "wall_s": 724.2714359760284,
+      "final_success": 0.75,
+      "final_d": 0.788790811273818,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1790,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6652292153663473,
+          "mean_reward": 211.1000697053374,
+          "mean_T": 21.466666666666665,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2310,
+          "rollout_success": 0.5,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.49998521706404003,
+          "mean_reward": 211.14915535969328,
+          "mean_T": 22.35,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2776,
+          "rollout_success": 0.7,
+          "success_rate": 0.85,
+          "mean_final_d": 0.36646246259189325,
+          "mean_reward": 224.4089262704633,
+          "mean_T": 21.816666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3239,
+          "rollout_success": 0.85,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5756005353859952,
+          "mean_reward": 209.17770643187666,
+          "mean_T": 21.9,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3734,
+          "rollout_success": 0.75,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5216066518856527,
+          "mean_reward": 214.93579361998775,
+          "mean_T": 21.9,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4224,
+          "rollout_success": 0.65,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5077958981218587,
+          "mean_reward": 208.74194085623864,
+          "mean_T": 22.85,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4686,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 0.8083799230076234,
+          "mean_reward": 196.93408236117375,
+          "mean_T": 23.083333333333332,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5134,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6788843317615255,
+          "mean_reward": 209.50295444228686,
+          "mean_T": 23.15,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5599,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 0.788790811273818,
+          "mean_reward": 200.32550081745998,
+          "mean_T": 22.683333333333334,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 1,
+      "wall_s": 730.0093207359314,
+      "final_success": 0.9,
+      "final_d": 0.48059244075136587,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1921,
+          "success_rate": 0.6666666666666666,
+          "mean_final_d": 0.6646693689150122,
+          "mean_reward": 183.4508321014406,
+          "mean_T": 23.333333333333332,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2405,
+          "rollout_success": 0.7,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5945623614917694,
+          "mean_reward": 208.56074801010752,
+          "mean_T": 22.5,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2914,
+          "rollout_success": 0.65,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.676990404209676,
+          "mean_reward": 211.15933206926718,
+          "mean_T": 22.8,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3409,
+          "rollout_success": 0.7,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5740553146129099,
+          "mean_reward": 221.16917339230685,
+          "mean_T": 21.566666666666666,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3924,
+          "rollout_success": 0.7,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5102557400832116,
+          "mean_reward": 221.3437514700767,
+          "mean_T": 21.833333333333332,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4442,
+          "rollout_success": 0.6,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.8103138528955074,
+          "mean_reward": 206.16267432335565,
+          "mean_T": 22.35,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4901,
+          "rollout_success": 0.75,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.82450337433253,
+          "mean_reward": 202.05632926193888,
+          "mean_T": 23.35,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5375,
+          "rollout_success": 0.85,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6348148248499892,
+          "mean_reward": 214.9881344752691,
+          "mean_T": 21.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5822,
+          "rollout_success": 0.75,
+          "success_rate": 0.9,
+          "mean_final_d": 0.48059244075136587,
+          "mean_reward": 233.4129972964708,
+          "mean_T": 22.35,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 2,
+      "wall_s": 741.8068656921387,
+      "final_success": 0.8,
+      "final_d": 0.6137166228547849,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1735,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7378829000561171,
+          "mean_reward": 207.15966903159182,
+          "mean_T": 23.8,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2264,
+          "rollout_success": 0.5,
+          "success_rate": 0.8,
+          "mean_final_d": 0.7134287122049513,
+          "mean_reward": 207.59509583799442,
+          "mean_T": 23.1,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2762,
+          "rollout_success": 0.65,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6847490748742273,
+          "mean_reward": 206.86360752629173,
+          "mean_T": 22.183333333333334,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3269,
+          "rollout_success": 0.65,
+          "success_rate": 0.9,
+          "mean_final_d": 0.3430143410260282,
+          "mean_reward": 235.2553574094208,
+          "mean_T": 22.15,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3755,
+          "rollout_success": 0.75,
+          "success_rate": 0.85,
+          "mean_final_d": 0.6209076789058195,
+          "mean_reward": 220.45677755546595,
+          "mean_T": 22.433333333333334,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4254,
+          "rollout_success": 0.7,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.5490671533758821,
+          "mean_reward": 225.5604553806713,
+          "mean_T": 22.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4677,
+          "rollout_success": 0.8,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5822238750911223,
+          "mean_reward": 210.87949365554113,
+          "mean_T": 23.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5202,
+          "rollout_success": 0.55,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.513699324535377,
+          "mean_reward": 205.0862973017574,
+          "mean_T": 23.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5654,
+          "rollout_success": 0.85,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6137166228547849,
+          "mean_reward": 208.4808847953689,
+          "mean_T": 22.45,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 3,
+      "wall_s": 746.7740430831909,
+      "final_success": 0.8833333333333333,
+      "final_d": 0.5531564653876285,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1806,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.8784187274715801,
+          "mean_reward": 205.6781195538129,
+          "mean_T": 23.7,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2298,
+          "rollout_success": 0.7,
+          "success_rate": 0.75,
+          "mean_final_d": 0.6636742529009003,
+          "mean_reward": 197.07443224771532,
+          "mean_T": 22.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2778,
+          "rollout_success": 0.7,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5581966697440668,
+          "mean_reward": 214.31238747039544,
+          "mean_T": 23.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3286,
+          "rollout_success": 0.85,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.55445642236321,
+          "mean_reward": 225.31221380586342,
+          "mean_T": 23.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3837,
+          "rollout_success": 0.5,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7000887004098882,
+          "mean_reward": 200.84962884907392,
+          "mean_T": 22.05,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4340,
+          "rollout_success": 0.6,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6435659273302122,
+          "mean_reward": 203.74607230547463,
+          "mean_T": 23.0,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4864,
+          "rollout_success": 0.5,
+          "success_rate": 0.85,
+          "mean_final_d": 0.3979358209473663,
+          "mean_reward": 221.4461321746422,
+          "mean_T": 21.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5353,
+          "rollout_success": 0.85,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6846216168575988,
+          "mean_reward": 207.63658789228546,
+          "mean_T": 23.45,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5840,
+          "rollout_success": 0.75,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.5531564653876285,
+          "mean_reward": 227.8666284725117,
+          "mean_T": 21.066666666666666,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 4,
+      "wall_s": 734.688401222229,
+      "final_success": 0.7833333333333333,
+      "final_d": 0.563084619099605,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1843,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.472807037987866,
+          "mean_reward": 220.8275502112457,
+          "mean_T": 22.133333333333333,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2323,
+          "rollout_success": 0.85,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.8297740105843835,
+          "mean_reward": 201.3250435179698,
+          "mean_T": 22.716666666666665,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2741,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.7597477050525343,
+          "mean_reward": 208.01252487162827,
+          "mean_T": 23.133333333333333,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3248,
+          "rollout_success": 0.55,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6641607447020913,
+          "mean_reward": 204.15370359937415,
+          "mean_T": 23.35,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3746,
+          "rollout_success": 0.75,
+          "success_rate": 0.85,
+          "mean_final_d": 0.4402577885833134,
+          "mean_reward": 222.49169395301297,
+          "mean_T": 21.9,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4211,
+          "rollout_success": 0.75,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5950415019273138,
+          "mean_reward": 207.22910322466424,
+          "mean_T": 23.083333333333332,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4723,
+          "rollout_success": 0.65,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6653457214480661,
+          "mean_reward": 203.90655474116372,
+          "mean_T": 21.716666666666665,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5213,
+          "rollout_success": 0.6,
+          "success_rate": 0.8,
+          "mean_final_d": 0.7106261850942748,
+          "mean_reward": 209.79401957144086,
+          "mean_T": 23.5,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5705,
+          "rollout_success": 0.8,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.563084619099605,
+          "mean_reward": 208.7710338355606,
+          "mean_T": 23.05,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 5,
+      "wall_s": 723.2224974632263,
+      "final_success": 0.7833333333333333,
+      "final_d": 0.7354034566279046,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1837,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5939568578020145,
+          "mean_reward": 208.874355752549,
+          "mean_T": 23.883333333333333,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2309,
+          "rollout_success": 0.6,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.541734725036076,
+          "mean_reward": 215.530143513451,
+          "mean_T": 22.2,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2815,
+          "rollout_success": 0.6,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5649028632886137,
+          "mean_reward": 217.41829316678647,
+          "mean_T": 20.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3292,
+          "rollout_success": 0.85,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5477994360014282,
+          "mean_reward": 206.6444062772983,
+          "mean_T": 22.85,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3765,
+          "rollout_success": 0.65,
+          "success_rate": 0.85,
+          "mean_final_d": 0.39527017292845096,
+          "mean_reward": 223.5049348432215,
+          "mean_T": 22.416666666666668,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4281,
+          "rollout_success": 0.7,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.40955858976936094,
+          "mean_reward": 226.99694047838565,
+          "mean_T": 22.15,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4776,
+          "rollout_success": 0.65,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5954621262087834,
+          "mean_reward": 209.77554742143425,
+          "mean_T": 22.583333333333332,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5244,
+          "rollout_success": 0.8,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.6357280391028303,
+          "mean_reward": 215.45513627440263,
+          "mean_T": 20.933333333333334,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5732,
+          "rollout_success": 0.75,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7354034566279046,
+          "mean_reward": 205.878256577756,
+          "mean_T": 22.983333333333334,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 6,
+      "wall_s": 729.6223247051239,
+      "final_success": 0.8166666666666667,
+      "final_d": 0.472086284210083,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1829,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7627996404720786,
+          "mean_reward": 202.44695292710003,
+          "mean_T": 22.6,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2334,
+          "rollout_success": 0.6,
+          "success_rate": 0.8,
+          "mean_final_d": 1.0453357588615255,
+          "mean_reward": 206.626937121894,
+          "mean_T": 22.8,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2843,
+          "rollout_success": 0.65,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5034405104941022,
+          "mean_reward": 215.6844728536126,
+          "mean_T": 22.266666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3332,
+          "rollout_success": 0.7,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.7978907185496331,
+          "mean_reward": 191.70238537120392,
+          "mean_T": 23.3,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3866,
+          "rollout_success": 0.6,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.7293695955932961,
+          "mean_reward": 210.56276993894082,
+          "mean_T": 22.566666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4363,
+          "rollout_success": 0.6,
+          "success_rate": 0.8,
+          "mean_final_d": 0.8076772896640153,
+          "mean_reward": 207.66842720797865,
+          "mean_T": 22.95,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4855,
+          "rollout_success": 0.6,
+          "success_rate": 0.8,
+          "mean_final_d": 0.7152676628567609,
+          "mean_reward": 208.76574450338092,
+          "mean_T": 21.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5388,
+          "rollout_success": 0.6,
+          "success_rate": 0.8,
+          "mean_final_d": 0.8913711895488446,
+          "mean_reward": 206.74050262728665,
+          "mean_T": 21.666666666666668,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5881,
+          "rollout_success": 0.7,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.472086284210083,
+          "mean_reward": 214.8271712862521,
+          "mean_T": 21.75,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 7,
+      "wall_s": 727.4807689189911,
+      "final_success": 0.7666666666666667,
+      "final_d": 0.6675780549490838,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1875,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5736808188454211,
+          "mean_reward": 222.66111643500562,
+          "mean_T": 22.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2347,
+          "rollout_success": 0.9,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5907341214407532,
+          "mean_reward": 220.11221933715754,
+          "mean_T": 21.6,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2833,
+          "rollout_success": 0.8,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.45039005442079055,
+          "mean_reward": 226.17431799172118,
+          "mean_T": 21.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3318,
+          "rollout_success": 0.75,
+          "success_rate": 0.9,
+          "mean_final_d": 0.6023708162881405,
+          "mean_reward": 230.74554770620816,
+          "mean_T": 21.483333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3840,
+          "rollout_success": 0.5,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.48878808337265006,
+          "mean_reward": 229.42200677778118,
+          "mean_T": 23.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4347,
+          "rollout_success": 0.7,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.5661305282204793,
+          "mean_reward": 199.50024080677343,
+          "mean_T": 23.583333333333332,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4839,
+          "rollout_success": 0.65,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5848212862914843,
+          "mean_reward": 210.4942850469795,
+          "mean_T": 22.5,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5288,
+          "rollout_success": 0.75,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5623571137652138,
+          "mean_reward": 213.8681420816053,
+          "mean_T": 22.283333333333335,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5784,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6675780549490838,
+          "mean_reward": 202.56594631326334,
+          "mean_T": 22.816666666666666,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 8,
+      "wall_s": 735.9172215461731,
+      "final_success": 0.85,
+      "final_d": 0.5075491796382077,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1819,
+          "success_rate": 0.8,
+          "mean_final_d": 0.752060730667796,
+          "mean_reward": 207.79649834995087,
+          "mean_T": 22.766666666666666,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2339,
+          "rollout_success": 0.6,
+          "success_rate": 0.8,
+          "mean_final_d": 0.7552535247347907,
+          "mean_reward": 209.83508412464238,
+          "mean_T": 22.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2818,
+          "rollout_success": 0.7,
+          "success_rate": 0.6666666666666666,
+          "mean_final_d": 0.8659331192836033,
+          "mean_reward": 180.95171854951573,
+          "mean_T": 24.483333333333334,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3345,
+          "rollout_success": 0.65,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5769294993547616,
+          "mean_reward": 216.06277075151928,
+          "mean_T": 22.25,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3818,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.767366074731834,
+          "mean_reward": 200.61993086194488,
+          "mean_T": 23.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4306,
+          "rollout_success": 0.65,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5235339278483456,
+          "mean_reward": 220.18532860660892,
+          "mean_T": 21.516666666666666,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4793,
+          "rollout_success": 0.75,
+          "success_rate": 0.9,
+          "mean_final_d": 0.46645300959604297,
+          "mean_reward": 231.80008701710256,
+          "mean_T": 22.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5282,
+          "rollout_success": 0.75,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5779612713721917,
+          "mean_reward": 219.25061612118574,
+          "mean_T": 22.416666666666668,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5837,
+          "rollout_success": 0.5,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5075491796382077,
+          "mean_reward": 220.720150911392,
+          "mean_T": 22.366666666666667,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 9,
+      "wall_s": 737.1369137763977,
+      "final_success": 0.8833333333333333,
+      "final_d": 0.4605451075391544,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1822,
+          "success_rate": 0.8,
+          "mean_final_d": 0.760096272039511,
+          "mean_reward": 205.82161385090416,
+          "mean_T": 24.316666666666666,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2313,
+          "rollout_success": 0.7,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.8634232943915984,
+          "mean_reward": 206.50590687848933,
+          "mean_T": 21.366666666666667,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2803,
+          "rollout_success": 0.9,
+          "success_rate": 0.75,
+          "mean_final_d": 0.5681351333025016,
+          "mean_reward": 200.04556541559768,
+          "mean_T": 23.8,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3293,
+          "rollout_success": 0.85,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6371763156996989,
+          "mean_reward": 209.48029071057132,
+          "mean_T": 23.133333333333333,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3774,
+          "rollout_success": 0.8,
+          "success_rate": 0.85,
+          "mean_final_d": 0.552150262622568,
+          "mean_reward": 220.1030134023214,
+          "mean_T": 21.2,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4249,
+          "rollout_success": 0.8,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.756284810837985,
+          "mean_reward": 204.67463437276427,
+          "mean_T": 24.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4729,
+          "rollout_success": 0.8,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.33083148694670794,
+          "mean_reward": 231.99321181685073,
+          "mean_T": 22.25,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5216,
+          "rollout_success": 0.75,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.8941663827575942,
+          "mean_reward": 193.00072636447692,
+          "mean_T": 23.383333333333333,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5681,
+          "rollout_success": 0.75,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.4605451075391544,
+          "mean_reward": 230.72998557813804,
+          "mean_T": 21.833333333333332,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 10,
+      "wall_s": 728.5909962654114,
+      "final_success": 0.7166666666666667,
+      "final_d": 0.9263239478350603,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1800,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.812407153453028,
+          "mean_reward": 200.53835080059667,
+          "mean_T": 22.683333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2289,
+          "rollout_success": 0.6,
+          "success_rate": 0.85,
+          "mean_final_d": 0.6054252492010302,
+          "mean_reward": 222.3561522895121,
+          "mean_T": 22.133333333333333,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2752,
+          "rollout_success": 0.95,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 1.1808800503482846,
+          "mean_reward": 201.23448249257942,
+          "mean_T": 22.85,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3246,
+          "rollout_success": 0.65,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7588305666714297,
+          "mean_reward": 200.4832771692519,
+          "mean_T": 23.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3719,
+          "rollout_success": 0.7,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.47970749122179573,
+          "mean_reward": 218.15050714349627,
+          "mean_T": 22.266666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4176,
+          "rollout_success": 0.9,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.4754696282901692,
+          "mean_reward": 229.6236654385623,
+          "mean_T": 22.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4660,
+          "rollout_success": 0.65,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.6404810518821825,
+          "mean_reward": 224.40548191695055,
+          "mean_T": 22.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5154,
+          "rollout_success": 0.8,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6156803700769875,
+          "mean_reward": 203.4996956482226,
+          "mean_T": 23.183333333333334,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5621,
+          "rollout_success": 0.75,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.9263239478350603,
+          "mean_reward": 188.10637947887201,
+          "mean_T": 23.2,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 11,
+      "wall_s": 747.6568026542664,
+      "final_success": 0.7333333333333333,
+      "final_d": 0.6609069676128192,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1837,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5548984324537193,
+          "mean_reward": 210.74523468486387,
+          "mean_T": 23.483333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2359,
+          "rollout_success": 0.45,
+          "success_rate": 0.85,
+          "mean_final_d": 0.6195107223200139,
+          "mean_reward": 222.93010351366675,
+          "mean_T": 22.583333333333332,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2833,
+          "rollout_success": 0.8,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6291586029096672,
+          "mean_reward": 212.22392993360154,
+          "mean_T": 22.65,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3310,
+          "rollout_success": 0.6,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.8586439408976643,
+          "mean_reward": 200.96606230452042,
+          "mean_T": 23.5,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3778,
+          "rollout_success": 0.75,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.6410080013136589,
+          "mean_reward": 215.57087332609447,
+          "mean_T": 21.666666666666668,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4300,
+          "rollout_success": 0.65,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6047835132837128,
+          "mean_reward": 209.52763871997203,
+          "mean_T": 23.4,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4775,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 0.8120258404768836,
+          "mean_reward": 196.27756787030057,
+          "mean_T": 23.516666666666666,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5259,
+          "rollout_success": 0.8,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5953929418612015,
+          "mean_reward": 215.57039198679982,
+          "mean_T": 23.35,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5771,
+          "rollout_success": 0.8,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.6609069676128192,
+          "mean_reward": 196.24201277631,
+          "mean_T": 22.983333333333334,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 12,
+      "wall_s": 756.6654968261719,
+      "final_success": 0.85,
+      "final_d": 0.5556323595875801,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1883,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.7952098740174446,
+          "mean_reward": 192.72766799133717,
+          "mean_T": 23.066666666666666,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2321,
+          "rollout_success": 0.7,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.9605580123623785,
+          "mean_reward": 201.9174809981963,
+          "mean_T": 23.566666666666666,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2838,
+          "rollout_success": 0.6,
+          "success_rate": 0.75,
+          "mean_final_d": 1.0500932419383875,
+          "mean_reward": 194.0542717787253,
+          "mean_T": 23.85,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3385,
+          "rollout_success": 0.4,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5277858265706173,
+          "mean_reward": 215.5323765195143,
+          "mean_T": 23.4,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3868,
+          "rollout_success": 0.65,
+          "success_rate": 0.75,
+          "mean_final_d": 0.9011418081376542,
+          "mean_reward": 197.89258436664124,
+          "mean_T": 23.333333333333332,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4363,
+          "rollout_success": 0.75,
+          "success_rate": 0.6666666666666666,
+          "mean_final_d": 0.8277797947431026,
+          "mean_reward": 179.76408366013843,
+          "mean_T": 23.433333333333334,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4833,
+          "rollout_success": 0.85,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.684119659628074,
+          "mean_reward": 204.7320329936141,
+          "mean_T": 22.5,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5327,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.671193758766498,
+          "mean_reward": 209.44737565729386,
+          "mean_T": 23.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5790,
+          "rollout_success": 0.8,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5556323595875801,
+          "mean_reward": 222.05725298026474,
+          "mean_T": 22.183333333333334,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 13,
+      "wall_s": 733.6262862682343,
+      "final_success": 0.8333333333333334,
+      "final_d": 0.4991567031629429,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1811,
+          "success_rate": 0.8,
+          "mean_final_d": 0.8236273719089315,
+          "mean_reward": 210.3656002269628,
+          "mean_T": 23.066666666666666,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2358,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.657502147326564,
+          "mean_reward": 211.0194187620588,
+          "mean_T": 22.8,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2813,
+          "rollout_success": 0.75,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.8631224045398319,
+          "mean_reward": 204.72781250696553,
+          "mean_T": 23.516666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3277,
+          "rollout_success": 0.75,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5562622450772933,
+          "mean_reward": 208.69419355361242,
+          "mean_T": 22.566666666666666,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3789,
+          "rollout_success": 0.7,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6856750187481248,
+          "mean_reward": 209.75521300776566,
+          "mean_T": 23.55,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4302,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.782080320052694,
+          "mean_reward": 208.65641660153884,
+          "mean_T": 22.216666666666665,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4769,
+          "rollout_success": 0.75,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.43434923846477724,
+          "mean_reward": 221.7756993774195,
+          "mean_T": 22.166666666666668,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5238,
+          "rollout_success": 0.8,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.4478945308916431,
+          "mean_reward": 230.54622160124958,
+          "mean_T": 21.716666666666665,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5718,
+          "rollout_success": 0.7,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.4991567031629429,
+          "mean_reward": 217.29447685596705,
+          "mean_T": 21.25,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 14,
+      "wall_s": 729.597683429718,
+      "final_success": 0.8166666666666667,
+      "final_d": 0.7260647019917342,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1742,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7004929718181117,
+          "mean_reward": 200.367907419078,
+          "mean_T": 23.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2231,
+          "rollout_success": 0.85,
+          "success_rate": 0.7,
+          "mean_final_d": 1.196311279547903,
+          "mean_reward": 182.6270981806588,
+          "mean_T": 23.883333333333333,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2727,
+          "rollout_success": 0.65,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.531907249856135,
+          "mean_reward": 221.81836648639867,
+          "mean_T": 23.266666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3202,
+          "rollout_success": 0.65,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.6329474919677917,
+          "mean_reward": 217.15752814366823,
+          "mean_T": 22.383333333333333,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3638,
+          "rollout_success": 0.85,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.8137580094081667,
+          "mean_reward": 203.68801097393256,
+          "mean_T": 22.866666666666667,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4129,
+          "rollout_success": 0.7,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6720673615820948,
+          "mean_reward": 212.99273621744643,
+          "mean_T": 22.7,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4659,
+          "rollout_success": 0.65,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.503553549904687,
+          "mean_reward": 216.06676794525188,
+          "mean_T": 23.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5159,
+          "rollout_success": 0.65,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5054450020257072,
+          "mean_reward": 217.54062627855012,
+          "mean_T": 21.583333333333332,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5591,
+          "rollout_success": 0.75,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.7260647019917342,
+          "mean_reward": 212.4211473058601,
+          "mean_T": 22.25,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 15,
+      "wall_s": 734.6584033966064,
+      "final_success": 0.9166666666666666,
+      "final_d": 0.3564280971129196,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1835,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.8612573292242881,
+          "mean_reward": 203.7384551406912,
+          "mean_T": 23.85,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2328,
+          "rollout_success": 0.55,
+          "success_rate": 0.8,
+          "mean_final_d": 0.4932582922590383,
+          "mean_reward": 209.53330299834505,
+          "mean_T": 22.1,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2809,
+          "rollout_success": 0.7,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7101821483990624,
+          "mean_reward": 198.70039176595273,
+          "mean_T": 23.6,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3292,
+          "rollout_success": 0.8,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.5607493283917516,
+          "mean_reward": 224.71952521339833,
+          "mean_T": 22.25,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3775,
+          "rollout_success": 0.7,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.6884544697575541,
+          "mean_reward": 194.60535730791784,
+          "mean_T": 23.083333333333332,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4271,
+          "rollout_success": 0.75,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.47133139317163647,
+          "mean_reward": 208.4972776008908,
+          "mean_T": 22.8,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4739,
+          "rollout_success": 0.75,
+          "success_rate": 0.85,
+          "mean_final_d": 0.35185758606620887,
+          "mean_reward": 223.515489786187,
+          "mean_T": 23.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5244,
+          "rollout_success": 0.75,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.4896388949656567,
+          "mean_reward": 226.33516288550717,
+          "mean_T": 22.983333333333334,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5719,
+          "rollout_success": 0.75,
+          "success_rate": 0.9166666666666666,
+          "mean_final_d": 0.3564280971129196,
+          "mean_reward": 238.64045180501563,
+          "mean_T": 20.733333333333334,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 16,
+      "wall_s": 750.0763640403748,
+      "final_success": 0.7166666666666667,
+      "final_d": 0.8298563409667992,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1873,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 1.0273084133337087,
+          "mean_reward": 211.7455015277246,
+          "mean_T": 22.1,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2355,
+          "rollout_success": 0.8,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.7036856694442458,
+          "mean_reward": 216.3170014397682,
+          "mean_T": 21.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2845,
+          "rollout_success": 0.65,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6903039911638322,
+          "mean_reward": 201.1189409672563,
+          "mean_T": 22.7,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3302,
+          "rollout_success": 0.85,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.8107607397432696,
+          "mean_reward": 189.39255446502435,
+          "mean_T": 23.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3811,
+          "rollout_success": 0.65,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6093095019455691,
+          "mean_reward": 206.4853837505572,
+          "mean_T": 22.6,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4286,
+          "rollout_success": 0.7,
+          "success_rate": 0.85,
+          "mean_final_d": 0.46657440494924457,
+          "mean_reward": 223.84070423022706,
+          "mean_T": 22.7,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4764,
+          "rollout_success": 0.8,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.651442610365154,
+          "mean_reward": 203.5668295363952,
+          "mean_T": 23.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5231,
+          "rollout_success": 0.7,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6631648218981021,
+          "mean_reward": 205.79987616832796,
+          "mean_T": 22.583333333333332,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5661,
+          "rollout_success": 1.0,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.8298563409667992,
+          "mean_reward": 189.78803947093476,
+          "mean_T": 22.516666666666666,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 17,
+      "wall_s": 673.684675693512,
+      "final_success": 0.8333333333333334,
+      "final_d": 0.4680414166274505,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1897,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6612829221513881,
+          "mean_reward": 204.3028705882396,
+          "mean_T": 23.366666666666667,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2410,
+          "rollout_success": 0.7,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.5547349907437743,
+          "mean_reward": 225.4647092649494,
+          "mean_T": 20.333333333333332,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2886,
+          "rollout_success": 0.8,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.3119741316859825,
+          "mean_reward": 178.03681137655337,
+          "mean_T": 23.933333333333334,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3366,
+          "rollout_success": 0.75,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.9046727131733608,
+          "mean_reward": 194.11087627426167,
+          "mean_T": 22.733333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3889,
+          "rollout_success": 0.5,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6479455223105764,
+          "mean_reward": 207.38579653544474,
+          "mean_T": 23.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4402,
+          "rollout_success": 0.7,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.7035678368081101,
+          "mean_reward": 192.07074171865997,
+          "mean_T": 23.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4837,
+          "rollout_success": 0.8,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5212993807313233,
+          "mean_reward": 216.17267433127282,
+          "mean_T": 23.133333333333333,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5335,
+          "rollout_success": 0.75,
+          "success_rate": 0.9166666666666666,
+          "mean_final_d": 0.3383709188598068,
+          "mean_reward": 236.76122026271068,
+          "mean_T": 21.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5839,
+          "rollout_success": 0.6,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.4680414166274505,
+          "mean_reward": 217.90584162971953,
+          "mean_T": 21.466666666666665,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 18,
+      "wall_s": 1398.923945426941,
+      "final_success": 0.7666666666666667,
+      "final_d": 0.6559192762882406,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1853,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.8019262281228395,
+          "mean_reward": 210.32758521005218,
+          "mean_T": 23.166666666666668,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2354,
+          "rollout_success": 0.6,
+          "success_rate": 0.85,
+          "mean_final_d": 0.4867786159459933,
+          "mean_reward": 223.06221172424395,
+          "mean_T": 21.866666666666667,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2846,
+          "rollout_success": 0.85,
+          "success_rate": 0.85,
+          "mean_final_d": 0.6253248578689913,
+          "mean_reward": 221.05589665479602,
+          "mean_T": 22.166666666666668,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3282,
+          "rollout_success": 1.0,
+          "success_rate": 0.8,
+          "mean_final_d": 0.7455960376673613,
+          "mean_reward": 208.08626845531435,
+          "mean_T": 22.483333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3781,
+          "rollout_success": 0.7,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.8403719100846552,
+          "mean_reward": 192.64798346480947,
+          "mean_T": 23.316666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4285,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 0.6957181950238402,
+          "mean_reward": 199.92442340640383,
+          "mean_T": 24.133333333333333,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4797,
+          "rollout_success": 0.6,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5014992392583665,
+          "mean_reward": 221.58454388628112,
+          "mean_T": 21.883333333333333,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5285,
+          "rollout_success": 0.8,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7257054004469107,
+          "mean_reward": 200.3856206095819,
+          "mean_T": 22.833333333333332,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5757,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6559192762882406,
+          "mean_reward": 201.54540281028414,
+          "mean_T": 23.816666666666666,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "mlp",
+      "seed": 19,
+      "wall_s": 1059.501794576645,
+      "final_success": 0.8666666666666667,
+      "final_d": 0.4949333056756227,
+      "eps_to_first_success": 80,
+      "n_params": 18057,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1733,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7804276380009766,
+          "mean_reward": 197.8187052015622,
+          "mean_T": 22.9,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2217,
+          "rollout_success": 0.75,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5766244964870962,
+          "mean_reward": 219.9585122465492,
+          "mean_T": 22.666666666666668,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2688,
+          "rollout_success": 0.65,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5731289510992116,
+          "mean_reward": 217.50857803983777,
+          "mean_T": 22.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3200,
+          "rollout_success": 0.7,
+          "success_rate": 0.85,
+          "mean_final_d": 0.817121877179145,
+          "mean_reward": 217.6953486552875,
+          "mean_T": 21.9,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3665,
+          "rollout_success": 0.85,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.6958775844710374,
+          "mean_reward": 218.13345193601234,
+          "mean_T": 22.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4186,
+          "rollout_success": 0.7,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5622084849023382,
+          "mean_reward": 219.41939673509034,
+          "mean_T": 22.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4701,
+          "rollout_success": 0.6,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.4854493958896125,
+          "mean_reward": 218.71997916651839,
+          "mean_T": 22.1,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5181,
+          "rollout_success": 0.85,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.4082492498456859,
+          "mean_reward": 215.89409476560994,
+          "mean_T": 22.85,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5691,
+          "rollout_success": 0.55,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.4949333056756227,
+          "mean_reward": 224.4959410052217,
+          "mean_T": 22.833333333333332,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 0,
+      "wall_s": 909.456995010376,
+      "final_success": 0.6666666666666666,
+      "final_d": 1.0977007328000254,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1790,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.1395070297591023,
+          "mean_reward": 179.88295462852383,
+          "mean_T": 24.416666666666668,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2325,
+          "rollout_success": 0.65,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5632760345812095,
+          "mean_reward": 210.64719142506104,
+          "mean_T": 22.366666666666667,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2790,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 1.3133919600080641,
+          "mean_reward": 192.15124319194373,
+          "mean_T": 23.266666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3294,
+          "rollout_success": 0.7,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5095657900461611,
+          "mean_reward": 214.2321362366359,
+          "mean_T": 22.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3812,
+          "rollout_success": 0.65,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.7023446246256185,
+          "mean_reward": 215.67810765820835,
+          "mean_T": 21.766666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4235,
+          "rollout_success": 0.85,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 1.0816687505804292,
+          "mean_reward": 200.58751625299243,
+          "mean_T": 21.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4726,
+          "rollout_success": 0.7,
+          "success_rate": 0.75,
+          "mean_final_d": 0.829210862075076,
+          "mean_reward": 195.48116642131555,
+          "mean_T": 23.083333333333332,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5244,
+          "rollout_success": 0.7,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7531971864214069,
+          "mean_reward": 197.2606657505284,
+          "mean_T": 24.05,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5720,
+          "rollout_success": 0.85,
+          "success_rate": 0.6666666666666666,
+          "mean_final_d": 1.0977007328000254,
+          "mean_reward": 175.64996930458878,
+          "mean_T": 23.65,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 1,
+      "wall_s": 902.5774388313293,
+      "final_success": 0.7666666666666667,
+      "final_d": 0.5920496463725727,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1921,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.3377761149844032,
+          "mean_reward": 181.96254369341352,
+          "mean_T": 24.333333333333332,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2363,
+          "rollout_success": 0.65,
+          "success_rate": 0.85,
+          "mean_final_d": 0.41065934053487363,
+          "mean_reward": 224.15937519544397,
+          "mean_T": 22.833333333333332,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2852,
+          "rollout_success": 0.65,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.761143741752226,
+          "mean_reward": 174.47064010280968,
+          "mean_T": 23.25,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3320,
+          "rollout_success": 0.9,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.0719749866457873,
+          "mean_reward": 185.83545896115209,
+          "mean_T": 24.25,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3764,
+          "rollout_success": 0.8,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 1.1412146365094433,
+          "mean_reward": 194.77998549927003,
+          "mean_T": 22.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4262,
+          "rollout_success": 0.55,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.64393474915799,
+          "mean_reward": 224.05168511163163,
+          "mean_T": 21.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4722,
+          "rollout_success": 0.7,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5904034938462022,
+          "mean_reward": 209.27558724576053,
+          "mean_T": 23.0,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5188,
+          "rollout_success": 0.75,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5427224470365773,
+          "mean_reward": 216.54342076231532,
+          "mean_T": 22.7,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5663,
+          "rollout_success": 0.7,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.5920496463725727,
+          "mean_reward": 202.97208020877895,
+          "mean_T": 23.05,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 2,
+      "wall_s": 828.7219488620758,
+      "final_success": 0.7,
+      "final_d": 0.7866604960751636,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1735,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.5190947786957862,
+          "mean_reward": 181.75142593793126,
+          "mean_T": 22.5,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2256,
+          "rollout_success": 0.6,
+          "success_rate": 0.8,
+          "mean_final_d": 0.9708304071051422,
+          "mean_reward": 206.3484805740831,
+          "mean_T": 21.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2784,
+          "rollout_success": 0.75,
+          "success_rate": 0.7,
+          "mean_final_d": 0.7904329415960303,
+          "mean_reward": 186.72694988758244,
+          "mean_T": 23.016666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3278,
+          "rollout_success": 0.6,
+          "success_rate": 0.7,
+          "mean_final_d": 1.1152235386795646,
+          "mean_reward": 184.8462642660416,
+          "mean_T": 24.133333333333333,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3784,
+          "rollout_success": 0.6,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.0190678754468478,
+          "mean_reward": 180.17232686331263,
+          "mean_T": 25.516666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4290,
+          "rollout_success": 0.75,
+          "success_rate": 0.6666666666666666,
+          "mean_final_d": 0.7247399556782069,
+          "mean_reward": 179.83198177121068,
+          "mean_T": 24.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4819,
+          "rollout_success": 0.45,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5761262742195068,
+          "mean_reward": 209.78717535738176,
+          "mean_T": 22.066666666666666,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5257,
+          "rollout_success": 0.75,
+          "success_rate": 0.9166666666666666,
+          "mean_final_d": 0.38798803966552964,
+          "mean_reward": 237.142535811508,
+          "mean_T": 22.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5715,
+          "rollout_success": 0.85,
+          "success_rate": 0.7,
+          "mean_final_d": 0.7866604960751636,
+          "mean_reward": 187.53008291057048,
+          "mean_T": 24.0,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 3,
+      "wall_s": 1124.728788614273,
+      "final_success": 0.7333333333333333,
+      "final_d": 0.7271306929146165,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1806,
+          "success_rate": 0.7,
+          "mean_final_d": 1.3529699523499013,
+          "mean_reward": 182.8201519152337,
+          "mean_T": 24.016666666666666,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2339,
+          "rollout_success": 0.5,
+          "success_rate": 0.75,
+          "mean_final_d": 1.2044366309852181,
+          "mean_reward": 192.9933656714632,
+          "mean_T": 22.416666666666668,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2793,
+          "rollout_success": 0.8,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.6360055166954918,
+          "mean_reward": 195.51553153331048,
+          "mean_T": 23.766666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3314,
+          "rollout_success": 0.4,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5588211699434538,
+          "mean_reward": 218.99185636685905,
+          "mean_T": 22.183333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3779,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7981579763825198,
+          "mean_reward": 197.49490031060998,
+          "mean_T": 23.083333333333332,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4271,
+          "rollout_success": 0.7,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7171996343926337,
+          "mean_reward": 196.35615972592294,
+          "mean_T": 24.466666666666665,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4773,
+          "rollout_success": 0.65,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.763372990281789,
+          "mean_reward": 191.21391454245932,
+          "mean_T": 24.016666666666666,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5263,
+          "rollout_success": 0.6,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5564339623488623,
+          "mean_reward": 217.1718168716825,
+          "mean_T": 22.5,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5728,
+          "rollout_success": 0.65,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.7271306929146165,
+          "mean_reward": 198.10074749195243,
+          "mean_T": 23.383333333333333,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 4,
+      "wall_s": 1025.4109206199646,
+      "final_success": 0.7666666666666667,
+      "final_d": 0.8572358629726702,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1843,
+          "success_rate": 0.6333333333333333,
+          "mean_final_d": 2.32366372828465,
+          "mean_reward": 153.07628466368496,
+          "mean_T": 23.433333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2331,
+          "rollout_success": 0.75,
+          "success_rate": 0.7,
+          "mean_final_d": 1.3590454770675082,
+          "mean_reward": 179.74366165612415,
+          "mean_T": 22.7,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2838,
+          "rollout_success": 0.6,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.8056130838330309,
+          "mean_reward": 203.25477641248375,
+          "mean_T": 23.95,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3284,
+          "rollout_success": 0.8,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7682873363139389,
+          "mean_reward": 205.14460206820013,
+          "mean_T": 23.7,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3769,
+          "rollout_success": 0.65,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6806292802504272,
+          "mean_reward": 206.53606896726674,
+          "mean_T": 23.783333333333335,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4286,
+          "rollout_success": 0.6,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6311484882170774,
+          "mean_reward": 210.87968010978187,
+          "mean_T": 21.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4791,
+          "rollout_success": 0.65,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7321526706420658,
+          "mean_reward": 200.7503305957512,
+          "mean_T": 23.666666666666668,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5274,
+          "rollout_success": 0.75,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6297681549825797,
+          "mean_reward": 214.89682877177844,
+          "mean_T": 22.883333333333333,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5765,
+          "rollout_success": 0.7,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.8572358629726702,
+          "mean_reward": 201.20816391520157,
+          "mean_T": 22.55,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 5,
+      "wall_s": 1029.3665034770966,
+      "final_success": 0.7333333333333333,
+      "final_d": 0.5921143290128154,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1837,
+          "success_rate": 0.65,
+          "mean_final_d": 1.132415245775733,
+          "mean_reward": 175.15135658187825,
+          "mean_T": 24.316666666666666,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2319,
+          "rollout_success": 0.8,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.098672910340862,
+          "mean_reward": 187.61453679855742,
+          "mean_T": 23.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2790,
+          "rollout_success": 0.75,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.3822186162042724,
+          "mean_reward": 178.3490076644926,
+          "mean_T": 24.383333333333333,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3311,
+          "rollout_success": 0.55,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.829932499610756,
+          "mean_reward": 188.6206342099627,
+          "mean_T": 24.35,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3857,
+          "rollout_success": 0.45,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.648024589958641,
+          "mean_reward": 203.38523745499032,
+          "mean_T": 23.833333333333332,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4361,
+          "rollout_success": 0.65,
+          "success_rate": 0.65,
+          "mean_final_d": 1.2514786498054784,
+          "mean_reward": 168.60610395586224,
+          "mean_T": 24.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4886,
+          "rollout_success": 0.65,
+          "success_rate": 0.85,
+          "mean_final_d": 0.6734786822795186,
+          "mean_reward": 222.4449614469757,
+          "mean_T": 23.016666666666666,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5386,
+          "rollout_success": 0.7,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.8315388945629579,
+          "mean_reward": 201.91495927967125,
+          "mean_T": 23.65,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5856,
+          "rollout_success": 0.85,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.5921143290128154,
+          "mean_reward": 197.4614249667296,
+          "mean_T": 23.7,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 6,
+      "wall_s": 855.9951782226562,
+      "final_success": 0.8833333333333333,
+      "final_d": 0.4389818026678541,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1829,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.8147360457381214,
+          "mean_reward": 175.10134614366729,
+          "mean_T": 22.1,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2310,
+          "rollout_success": 0.6,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.9681419602015101,
+          "mean_reward": 195.02357099811556,
+          "mean_T": 23.883333333333333,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2802,
+          "rollout_success": 0.8,
+          "success_rate": 0.6333333333333333,
+          "mean_final_d": 1.1868885945984635,
+          "mean_reward": 168.02409404647858,
+          "mean_T": 24.183333333333334,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3278,
+          "rollout_success": 0.65,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7563952179311753,
+          "mean_reward": 206.2124813731484,
+          "mean_T": 22.316666666666666,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3781,
+          "rollout_success": 0.8,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7181144735127846,
+          "mean_reward": 205.00963214366104,
+          "mean_T": 22.55,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4239,
+          "rollout_success": 0.75,
+          "success_rate": 0.65,
+          "mean_final_d": 1.0547762230978919,
+          "mean_reward": 174.65695563976206,
+          "mean_T": 23.4,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4750,
+          "rollout_success": 0.65,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6198341458731951,
+          "mean_reward": 211.96494249810382,
+          "mean_T": 24.45,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5251,
+          "rollout_success": 0.65,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6638986506523561,
+          "mean_reward": 207.4390480823857,
+          "mean_T": 22.316666666666666,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5787,
+          "rollout_success": 0.5,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.4389818026678541,
+          "mean_reward": 227.72838122770887,
+          "mean_T": 22.016666666666666,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 7,
+      "wall_s": 854.5283300876617,
+      "final_success": 0.7666666666666667,
+      "final_d": 0.8945753898904072,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1875,
+          "success_rate": 0.65,
+          "mean_final_d": 1.3859995418086837,
+          "mean_reward": 170.80758994605623,
+          "mean_T": 24.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2336,
+          "rollout_success": 0.7,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.3027909857991962,
+          "mean_reward": 185.43992395129538,
+          "mean_T": 23.8,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2877,
+          "rollout_success": 0.6,
+          "success_rate": 0.75,
+          "mean_final_d": 0.6776831327792684,
+          "mean_reward": 197.16326207950183,
+          "mean_T": 24.65,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3388,
+          "rollout_success": 0.65,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5974562581040728,
+          "mean_reward": 209.37559475839814,
+          "mean_T": 23.383333333333333,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3902,
+          "rollout_success": 0.75,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.729154987039328,
+          "mean_reward": 189.8450761410463,
+          "mean_T": 23.0,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4332,
+          "rollout_success": 0.85,
+          "success_rate": 0.9166666666666666,
+          "mean_final_d": 0.31121269328613355,
+          "mean_reward": 240.32003076415597,
+          "mean_T": 21.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4799,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6901650733216079,
+          "mean_reward": 207.94238147955397,
+          "mean_T": 22.383333333333333,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5273,
+          "rollout_success": 0.6,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.7129161585290448,
+          "mean_reward": 210.53036869279566,
+          "mean_T": 21.833333333333332,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5732,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.8945753898904072,
+          "mean_reward": 202.29363766733138,
+          "mean_T": 22.583333333333332,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 8,
+      "wall_s": 839.7891035079956,
+      "final_success": 0.7666666666666667,
+      "final_d": 0.5339350676691641,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1819,
+          "success_rate": 0.75,
+          "mean_final_d": 1.2350029609353697,
+          "mean_reward": 193.28782271379856,
+          "mean_T": 22.6,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2308,
+          "rollout_success": 0.65,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.295676094195195,
+          "mean_reward": 184.08536169337705,
+          "mean_T": 23.166666666666668,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2812,
+          "rollout_success": 0.55,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7358857718784753,
+          "mean_reward": 206.18721562492712,
+          "mean_T": 22.566666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3304,
+          "rollout_success": 0.65,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.4635580048579019,
+          "mean_reward": 207.75232853703636,
+          "mean_T": 23.1,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3807,
+          "rollout_success": 0.8,
+          "success_rate": 0.9,
+          "mean_final_d": 0.31572431610654034,
+          "mean_reward": 233.11689393979688,
+          "mean_T": 21.016666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4288,
+          "rollout_success": 0.7,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.6825634942070994,
+          "mean_reward": 218.4138789037169,
+          "mean_T": 23.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4727,
+          "rollout_success": 0.75,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5509503441171567,
+          "mean_reward": 218.54676792520493,
+          "mean_T": 21.683333333333334,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5233,
+          "rollout_success": 0.85,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.9559550407344445,
+          "mean_reward": 193.45207577990325,
+          "mean_T": 23.183333333333334,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5714,
+          "rollout_success": 0.7,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.5339350676691641,
+          "mean_reward": 202.5431425304252,
+          "mean_T": 22.833333333333332,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 9,
+      "wall_s": 863.3639786243439,
+      "final_success": 0.7666666666666667,
+      "final_d": 0.7126160741724143,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1822,
+          "success_rate": 0.8,
+          "mean_final_d": 0.9420876159436203,
+          "mean_reward": 207.65096329050704,
+          "mean_T": 21.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2320,
+          "rollout_success": 0.6,
+          "success_rate": 0.65,
+          "mean_final_d": 1.0203573224554157,
+          "mean_reward": 174.95458184352285,
+          "mean_T": 23.8,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2841,
+          "rollout_success": 0.6,
+          "success_rate": 0.65,
+          "mean_final_d": 1.176596055091561,
+          "mean_reward": 171.39173336698727,
+          "mean_T": 25.516666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3334,
+          "rollout_success": 0.7,
+          "success_rate": 0.7,
+          "mean_final_d": 1.399050044449747,
+          "mean_reward": 178.51659189693325,
+          "mean_T": 24.25,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3839,
+          "rollout_success": 0.55,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6809386686090352,
+          "mean_reward": 210.05831671565383,
+          "mean_T": 22.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4343,
+          "rollout_success": 0.6,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.7072440799701646,
+          "mean_reward": 214.86259824916954,
+          "mean_T": 22.4,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4854,
+          "rollout_success": 0.7,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 1.1190716541150187,
+          "mean_reward": 190.3374757479469,
+          "mean_T": 22.383333333333333,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5252,
+          "rollout_success": 0.9,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.7590605079388368,
+          "mean_reward": 211.36607719245382,
+          "mean_T": 22.416666666666668,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5706,
+          "rollout_success": 0.8,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7126160741724143,
+          "mean_reward": 202.60243095405713,
+          "mean_T": 23.283333333333335,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 10,
+      "wall_s": 876.2417497634888,
+      "final_success": 0.6833333333333333,
+      "final_d": 0.7407895393676297,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1800,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 1.376336918312176,
+          "mean_reward": 189.5480219386121,
+          "mean_T": 24.466666666666665,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2317,
+          "rollout_success": 0.45,
+          "success_rate": 0.75,
+          "mean_final_d": 1.142733213164139,
+          "mean_reward": 194.2527310433092,
+          "mean_T": 24.15,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2792,
+          "rollout_success": 0.7,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.786150442825472,
+          "mean_reward": 191.9944864204158,
+          "mean_T": 23.933333333333334,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3305,
+          "rollout_success": 0.55,
+          "success_rate": 0.7,
+          "mean_final_d": 1.1547131348150645,
+          "mean_reward": 182.50328346721517,
+          "mean_T": 24.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3804,
+          "rollout_success": 0.65,
+          "success_rate": 0.6666666666666666,
+          "mean_final_d": 0.9395003475680809,
+          "mean_reward": 178.65275749132485,
+          "mean_T": 23.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4282,
+          "rollout_success": 0.7,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 1.111641728591642,
+          "mean_reward": 196.20352221063922,
+          "mean_T": 23.2,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4767,
+          "rollout_success": 0.75,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5604907876612746,
+          "mean_reward": 212.88991557707396,
+          "mean_T": 23.0,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5226,
+          "rollout_success": 0.85,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.7982951402063334,
+          "mean_reward": 193.35749744268054,
+          "mean_T": 24.783333333333335,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5706,
+          "rollout_success": 0.8,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 0.7407895393676297,
+          "mean_reward": 186.30829932134517,
+          "mean_T": 24.2,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 11,
+      "wall_s": 870.0857877731323,
+      "final_success": 0.7,
+      "final_d": 0.8366783521533893,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1837,
+          "success_rate": 0.65,
+          "mean_final_d": 1.340428993919477,
+          "mean_reward": 167.9004954778634,
+          "mean_T": 22.55,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2346,
+          "rollout_success": 0.7,
+          "success_rate": 0.75,
+          "mean_final_d": 1.0296020938391959,
+          "mean_reward": 194.45196371282597,
+          "mean_T": 23.583333333333332,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2834,
+          "rollout_success": 0.6,
+          "success_rate": 0.5666666666666667,
+          "mean_final_d": 1.5383269343230372,
+          "mean_reward": 151.11692714406428,
+          "mean_T": 24.466666666666665,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3351,
+          "rollout_success": 0.6,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.9160647330058852,
+          "mean_reward": 193.4649390472459,
+          "mean_T": 23.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3823,
+          "rollout_success": 0.85,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6394051210031614,
+          "mean_reward": 211.09022664802384,
+          "mean_T": 22.166666666666668,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4318,
+          "rollout_success": 0.7,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.5268271134694978,
+          "mean_reward": 227.74742486259456,
+          "mean_T": 22.75,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4759,
+          "rollout_success": 0.85,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6344633778564627,
+          "mean_reward": 202.86860354943389,
+          "mean_T": 23.283333333333335,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5238,
+          "rollout_success": 0.65,
+          "success_rate": 0.6333333333333333,
+          "mean_final_d": 0.8423397266042191,
+          "mean_reward": 174.6088360880393,
+          "mean_T": 25.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5765,
+          "rollout_success": 0.55,
+          "success_rate": 0.7,
+          "mean_final_d": 0.8366783521533893,
+          "mean_reward": 185.70370404298285,
+          "mean_T": 24.183333333333334,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 12,
+      "wall_s": 873.6968522071838,
+      "final_success": 0.8166666666666667,
+      "final_d": 0.62305049849579,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1883,
+          "success_rate": 0.6166666666666667,
+          "mean_final_d": 0.9991608336517551,
+          "mean_reward": 168.33050887576593,
+          "mean_T": 25.45,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2431,
+          "rollout_success": 0.65,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7781802309093311,
+          "mean_reward": 208.0325362481408,
+          "mean_T": 22.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2877,
+          "rollout_success": 0.85,
+          "success_rate": 0.75,
+          "mean_final_d": 0.8360509918099811,
+          "mean_reward": 198.65923376780947,
+          "mean_T": 23.766666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3322,
+          "rollout_success": 0.8,
+          "success_rate": 0.6333333333333333,
+          "mean_final_d": 1.447612191467181,
+          "mean_reward": 166.73824777001838,
+          "mean_T": 23.85,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3794,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7275201134407789,
+          "mean_reward": 202.76771429708643,
+          "mean_T": 23.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4291,
+          "rollout_success": 0.7,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.7025813836034122,
+          "mean_reward": 215.5494711791632,
+          "mean_T": 22.466666666666665,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4813,
+          "rollout_success": 0.6,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5852080336591015,
+          "mean_reward": 215.95941663023783,
+          "mean_T": 23.6,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5313,
+          "rollout_success": 0.65,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6580881366387616,
+          "mean_reward": 203.51013373570657,
+          "mean_T": 24.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5815,
+          "rollout_success": 0.6,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.62305049849579,
+          "mean_reward": 216.44867902344353,
+          "mean_T": 23.35,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 13,
+      "wall_s": 1028.5459365844727,
+      "final_success": 0.8166666666666667,
+      "final_d": 0.6531912571047603,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1811,
+          "success_rate": 0.9166666666666666,
+          "mean_final_d": 0.4768422309214839,
+          "mean_reward": 237.40897645771824,
+          "mean_T": 21.65,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2365,
+          "rollout_success": 0.5,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.9710602177526885,
+          "mean_reward": 200.9157147451388,
+          "mean_T": 23.216666666666665,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2837,
+          "rollout_success": 0.9,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.7410541460381583,
+          "mean_reward": 224.80048908114546,
+          "mean_T": 22.083333333333332,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3337,
+          "rollout_success": 0.65,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.9264096317316483,
+          "mean_reward": 194.87234205653297,
+          "mean_T": 23.416666666666668,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3819,
+          "rollout_success": 0.85,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6065773043188545,
+          "mean_reward": 209.96817778631421,
+          "mean_T": 23.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4329,
+          "rollout_success": 0.55,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6994731073508809,
+          "mean_reward": 212.85686899126844,
+          "mean_T": 23.166666666666668,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4803,
+          "rollout_success": 0.7,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.8580370501730616,
+          "mean_reward": 195.8641637519666,
+          "mean_T": 24.3,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5280,
+          "rollout_success": 0.7,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7490602949201333,
+          "mean_reward": 206.22201441456156,
+          "mean_T": 22.816666666666666,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5732,
+          "rollout_success": 0.8,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6531912571047603,
+          "mean_reward": 212.81837491844547,
+          "mean_T": 22.533333333333335,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 14,
+      "wall_s": 946.8953077793121,
+      "final_success": 0.8,
+      "final_d": 0.8076033466284501,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1742,
+          "success_rate": 0.6333333333333333,
+          "mean_final_d": 0.9985535603347048,
+          "mean_reward": 171.63793725309978,
+          "mean_T": 24.983333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2228,
+          "rollout_success": 0.7,
+          "success_rate": 0.75,
+          "mean_final_d": 0.9478322699449774,
+          "mean_reward": 194.84231953678636,
+          "mean_T": 24.1,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2745,
+          "rollout_success": 0.55,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 1.1241483019067686,
+          "mean_reward": 198.70865835201494,
+          "mean_T": 22.2,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3264,
+          "rollout_success": 0.65,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.7191648888956272,
+          "mean_reward": 192.2940076861455,
+          "mean_T": 23.483333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3773,
+          "rollout_success": 0.55,
+          "success_rate": 0.75,
+          "mean_final_d": 0.8271663733268177,
+          "mean_reward": 198.66042803023888,
+          "mean_T": 22.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4254,
+          "rollout_success": 0.7,
+          "success_rate": 0.85,
+          "mean_final_d": 0.6240205526798853,
+          "mean_reward": 218.42221061168974,
+          "mean_T": 21.75,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4746,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.8004994947205675,
+          "mean_reward": 199.39103007380703,
+          "mean_T": 22.683333333333334,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5172,
+          "rollout_success": 0.9,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7869718102247305,
+          "mean_reward": 201.7144887225481,
+          "mean_T": 22.933333333333334,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5651,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.8076033466284501,
+          "mean_reward": 206.09775101810598,
+          "mean_T": 22.45,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 15,
+      "wall_s": 991.325523853302,
+      "final_success": 0.85,
+      "final_d": 0.6221047050905472,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1835,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 1.3965596925350965,
+          "mean_reward": 188.7940831485421,
+          "mean_T": 23.416666666666668,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2322,
+          "rollout_success": 0.65,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5008169692583516,
+          "mean_reward": 214.80571062839576,
+          "mean_T": 22.783333333333335,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2837,
+          "rollout_success": 0.55,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.0063658383312304,
+          "mean_reward": 190.3098454798919,
+          "mean_T": 23.666666666666668,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3340,
+          "rollout_success": 0.6,
+          "success_rate": 0.8,
+          "mean_final_d": 0.9255492494315228,
+          "mean_reward": 204.08275442738673,
+          "mean_T": 21.8,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3867,
+          "rollout_success": 0.4,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.7717996726938943,
+          "mean_reward": 190.67037336305893,
+          "mean_T": 23.883333333333333,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4375,
+          "rollout_success": 0.7,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.8535104005342876,
+          "mean_reward": 206.19970471665187,
+          "mean_T": 22.15,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4879,
+          "rollout_success": 0.65,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.9411430048140181,
+          "mean_reward": 191.8306386741261,
+          "mean_T": 23.5,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5387,
+          "rollout_success": 0.65,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.9519708584167167,
+          "mean_reward": 198.56073469436524,
+          "mean_T": 22.683333333333334,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5841,
+          "rollout_success": 0.8,
+          "success_rate": 0.85,
+          "mean_final_d": 0.6221047050905472,
+          "mean_reward": 220.90227721094809,
+          "mean_T": 23.433333333333334,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 16,
+      "wall_s": 1206.0596754550934,
+      "final_success": 0.7,
+      "final_d": 1.0000495173916455,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1873,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.4136019216877627,
+          "mean_reward": 180.17655861801293,
+          "mean_T": 23.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2353,
+          "rollout_success": 0.6,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.1976428364014386,
+          "mean_reward": 187.1000154550334,
+          "mean_T": 22.25,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2850,
+          "rollout_success": 0.55,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6427417861557482,
+          "mean_reward": 203.13150782301102,
+          "mean_T": 23.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3348,
+          "rollout_success": 0.55,
+          "success_rate": 0.75,
+          "mean_final_d": 0.9051695216399384,
+          "mean_reward": 197.4503273750443,
+          "mean_T": 24.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3862,
+          "rollout_success": 0.6,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7158292255600469,
+          "mean_reward": 202.28781949635666,
+          "mean_T": 22.75,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4304,
+          "rollout_success": 0.95,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.654086689553384,
+          "mean_reward": 216.0847977060038,
+          "mean_T": 22.716666666666665,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4781,
+          "rollout_success": 0.5,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7971156970293404,
+          "mean_reward": 197.18671437313733,
+          "mean_T": 22.5,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5291,
+          "rollout_success": 0.6,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.6613638672477911,
+          "mean_reward": 216.22527222022921,
+          "mean_T": 22.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5810,
+          "rollout_success": 0.65,
+          "success_rate": 0.7,
+          "mean_final_d": 1.0000495173916455,
+          "mean_reward": 184.6233634974842,
+          "mean_T": 23.466666666666665,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 17,
+      "wall_s": 1124.4078996181488,
+      "final_success": 0.8333333333333334,
+      "final_d": 0.5504957851937724,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1897,
+          "success_rate": 0.5833333333333334,
+          "mean_final_d": 1.122751225632393,
+          "mean_reward": 163.17504384832608,
+          "mean_T": 25.2,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2383,
+          "rollout_success": 0.8,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.9729400117800238,
+          "mean_reward": 202.9717818272049,
+          "mean_T": 23.666666666666668,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2866,
+          "rollout_success": 0.65,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.8256515243940331,
+          "mean_reward": 216.0082732702886,
+          "mean_T": 23.133333333333333,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3391,
+          "rollout_success": 0.65,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.4291367511471273,
+          "mean_reward": 181.87029147094634,
+          "mean_T": 23.466666666666665,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3875,
+          "rollout_success": 0.75,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.7691393208478717,
+          "mean_reward": 210.69029928613497,
+          "mean_T": 22.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4340,
+          "rollout_success": 0.85,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7622515696575097,
+          "mean_reward": 199.64639332836424,
+          "mean_T": 22.883333333333333,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4798,
+          "rollout_success": 0.75,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7314129274159117,
+          "mean_reward": 205.88275869739016,
+          "mean_T": 22.55,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5316,
+          "rollout_success": 0.7,
+          "success_rate": 0.9333333333333333,
+          "mean_final_d": 0.5470958508317773,
+          "mean_reward": 238.7287856587722,
+          "mean_T": 20.416666666666668,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5804,
+          "rollout_success": 0.75,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5504957851937724,
+          "mean_reward": 218.74946688651553,
+          "mean_T": 21.633333333333333,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 18,
+      "wall_s": 970.8434760570526,
+      "final_success": 0.7166666666666667,
+      "final_d": 0.895389460034335,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1853,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.7870999880912284,
+          "mean_reward": 218.96631922764917,
+          "mean_T": 22.366666666666667,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2319,
+          "rollout_success": 0.85,
+          "success_rate": 0.5333333333333333,
+          "mean_final_d": 1.94380117627632,
+          "mean_reward": 136.8045004594348,
+          "mean_T": 25.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2845,
+          "rollout_success": 0.55,
+          "success_rate": 0.8,
+          "mean_final_d": 0.8231332796337203,
+          "mean_reward": 210.6200436594876,
+          "mean_T": 24.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3366,
+          "rollout_success": 0.55,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.0487923640429646,
+          "mean_reward": 180.25697207397585,
+          "mean_T": 23.583333333333332,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3835,
+          "rollout_success": 0.7,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.7236880121910604,
+          "mean_reward": 216.82268939903778,
+          "mean_T": 22.35,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4266,
+          "rollout_success": 0.85,
+          "success_rate": 0.65,
+          "mean_final_d": 1.047633512048401,
+          "mean_reward": 174.1508101568469,
+          "mean_T": 24.3,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4770,
+          "rollout_success": 0.7,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7576184996181742,
+          "mean_reward": 197.61166159972203,
+          "mean_T": 22.6,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5277,
+          "rollout_success": 0.65,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.4587407185700483,
+          "mean_reward": 210.4507338589783,
+          "mean_T": 22.05,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5760,
+          "rollout_success": 0.6,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.895389460034335,
+          "mean_reward": 189.2219204130686,
+          "mean_T": 23.85,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v1",
+      "seed": 19,
+      "wall_s": 837.9058992862701,
+      "final_success": 0.8333333333333334,
+      "final_d": 0.3662295175287834,
+      "eps_to_first_success": 80,
+      "n_params": 103177,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1733,
+          "success_rate": 0.6666666666666666,
+          "mean_final_d": 1.1401894020480674,
+          "mean_reward": 176.34642261326954,
+          "mean_T": 22.783333333333335,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2190,
+          "rollout_success": 0.75,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.1214540309806078,
+          "mean_reward": 187.65521554748295,
+          "mean_T": 23.566666666666666,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2719,
+          "rollout_success": 0.5,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.415136482593921,
+          "mean_reward": 177.0109734646968,
+          "mean_T": 24.15,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3227,
+          "rollout_success": 0.65,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.5455978429034838,
+          "mean_reward": 174.0051241334283,
+          "mean_T": 23.433333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3739,
+          "rollout_success": 0.65,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.7875870988984617,
+          "mean_reward": 178.8110057839799,
+          "mean_T": 23.283333333333335,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4186,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 1.0802662010195971,
+          "mean_reward": 196.01650683714578,
+          "mean_T": 22.383333333333333,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4705,
+          "rollout_success": 0.6,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.4937300751170204,
+          "mean_reward": 215.25267830107344,
+          "mean_T": 23.383333333333333,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5228,
+          "rollout_success": 0.45,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.8216296782985913,
+          "mean_reward": 193.9935396990027,
+          "mean_T": 24.1,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5672,
+          "rollout_success": 0.8,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.3662295175287834,
+          "mean_reward": 218.82466439630159,
+          "mean_T": 22.416666666666668,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 0,
+      "wall_s": 1240.7358837127686,
+      "final_success": 0.7166666666666667,
+      "final_d": 1.0243803683493138,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1790,
+          "success_rate": 0.8,
+          "mean_final_d": 0.8932096812858199,
+          "mean_reward": 207.79541898877562,
+          "mean_T": 22.833333333333332,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2321,
+          "rollout_success": 0.65,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.7832547719978145,
+          "mean_reward": 194.9414734422106,
+          "mean_T": 23.083333333333332,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2834,
+          "rollout_success": 0.7,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5689047762941926,
+          "mean_reward": 218.32282552233255,
+          "mean_T": 22.816666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3362,
+          "rollout_success": 0.65,
+          "success_rate": 0.9333333333333333,
+          "mean_final_d": 0.32317334643587675,
+          "mean_reward": 241.1690594660916,
+          "mean_T": 22.266666666666666,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3849,
+          "rollout_success": 0.75,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.8600788061069287,
+          "mean_reward": 211.73961981014932,
+          "mean_T": 21.35,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4334,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6596475953573094,
+          "mean_reward": 210.12285869402325,
+          "mean_T": 23.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4841,
+          "rollout_success": 0.75,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.4669745137778608,
+          "mean_reward": 217.60742549669632,
+          "mean_T": 21.05,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5307,
+          "rollout_success": 0.85,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7568286260371893,
+          "mean_reward": 205.76843259946952,
+          "mean_T": 23.0,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5810,
+          "rollout_success": 0.7,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 1.0243803683493138,
+          "mean_reward": 187.55298775696176,
+          "mean_T": 23.033333333333335,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 1,
+      "wall_s": 1394.298821926117,
+      "final_success": 0.8333333333333334,
+      "final_d": 0.5001446237298812,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1921,
+          "success_rate": 0.7,
+          "mean_final_d": 0.9545143131977601,
+          "mean_reward": 185.3751479267329,
+          "mean_T": 23.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2410,
+          "rollout_success": 0.85,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.7986298157248003,
+          "mean_reward": 193.3313442694144,
+          "mean_T": 22.933333333333334,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2912,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6226329641340108,
+          "mean_reward": 204.02920865529822,
+          "mean_T": 23.5,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3355,
+          "rollout_success": 0.7,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.6417756788613841,
+          "mean_reward": 218.30759154399956,
+          "mean_T": 23.5,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3818,
+          "rollout_success": 0.85,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.5233485622921721,
+          "mean_reward": 222.27347170963282,
+          "mean_T": 22.166666666666668,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4275,
+          "rollout_success": 0.75,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7373808937811711,
+          "mean_reward": 207.89085168925172,
+          "mean_T": 22.516666666666666,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4760,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6108745589096528,
+          "mean_reward": 207.68742984691173,
+          "mean_T": 23.566666666666666,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5225,
+          "rollout_success": 0.6,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.9641777776967739,
+          "mean_reward": 190.57142840092558,
+          "mean_T": 23.75,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5724,
+          "rollout_success": 0.6,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5001446237298812,
+          "mean_reward": 216.97838151619897,
+          "mean_T": 21.533333333333335,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 2,
+      "wall_s": 1221.4314498901367,
+      "final_success": 0.75,
+      "final_d": 0.8762586298282179,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1735,
+          "success_rate": 0.75,
+          "mean_final_d": 0.9332470181541076,
+          "mean_reward": 195.72379400790066,
+          "mean_T": 24.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2206,
+          "rollout_success": 0.7,
+          "success_rate": 0.75,
+          "mean_final_d": 0.9098348605153704,
+          "mean_reward": 195.83047106552786,
+          "mean_T": 22.333333333333332,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2720,
+          "rollout_success": 0.5,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.489508783267601,
+          "mean_reward": 223.84493194269356,
+          "mean_T": 22.8,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3201,
+          "rollout_success": 0.8,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6091014238740088,
+          "mean_reward": 213.4629724568926,
+          "mean_T": 23.566666666666666,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3728,
+          "rollout_success": 0.65,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7948899171649495,
+          "mean_reward": 197.93470516295005,
+          "mean_T": 22.933333333333334,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4203,
+          "rollout_success": 0.75,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.83584372990179,
+          "mean_reward": 190.29429597900443,
+          "mean_T": 22.833333333333332,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4697,
+          "rollout_success": 0.65,
+          "success_rate": 0.8,
+          "mean_final_d": 0.7442505076906459,
+          "mean_reward": 207.4252892017753,
+          "mean_T": 22.8,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5131,
+          "rollout_success": 0.9,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7435814528583483,
+          "mean_reward": 207.15609084910244,
+          "mean_T": 23.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5589,
+          "rollout_success": 0.7,
+          "success_rate": 0.75,
+          "mean_final_d": 0.8762586298282179,
+          "mean_reward": 197.6557523821861,
+          "mean_T": 22.116666666666667,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 3,
+      "wall_s": 1419.8459265232086,
+      "final_success": 0.7666666666666667,
+      "final_d": 0.7299248016736767,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1806,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.6052178811670633,
+          "mean_reward": 218.18503346463092,
+          "mean_T": 23.4,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2322,
+          "rollout_success": 0.8,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.7021335701892347,
+          "mean_reward": 217.62236530114177,
+          "mean_T": 23.166666666666668,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2859,
+          "rollout_success": 0.4,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5796350668929185,
+          "mean_reward": 207.88172883493726,
+          "mean_T": 22.95,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3334,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.7227718859691614,
+          "mean_reward": 207.09063270895913,
+          "mean_T": 22.883333333333333,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3852,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.6500929649878259,
+          "mean_reward": 203.13281418711284,
+          "mean_T": 23.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4361,
+          "rollout_success": 0.6,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.5959259902437494,
+          "mean_reward": 228.26036069247633,
+          "mean_T": 22.0,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4868,
+          "rollout_success": 0.75,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.4004730190294618,
+          "mean_reward": 224.95992585974506,
+          "mean_T": 21.683333333333334,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5352,
+          "rollout_success": 0.7,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6312547621827443,
+          "mean_reward": 210.36555252209402,
+          "mean_T": 22.7,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5825,
+          "rollout_success": 0.65,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7299248016736767,
+          "mean_reward": 203.0646859591499,
+          "mean_T": 23.25,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 4,
+      "wall_s": 1496.6036522388458,
+      "final_success": 0.8,
+      "final_d": 0.6914010244587183,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1843,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5908332876131389,
+          "mean_reward": 207.32236392596897,
+          "mean_T": 23.816666666666666,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2343,
+          "rollout_success": 0.7,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6575427806123085,
+          "mean_reward": 206.22648623506083,
+          "mean_T": 23.65,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2833,
+          "rollout_success": 0.8,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 1.2153761192956298,
+          "mean_reward": 179.4765187317109,
+          "mean_T": 24.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3335,
+          "rollout_success": 0.6,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.4534225832526794,
+          "mean_reward": 229.02811754725224,
+          "mean_T": 23.433333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3811,
+          "rollout_success": 0.8,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.9766063653488513,
+          "mean_reward": 189.97169310970068,
+          "mean_T": 23.783333333333335,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4329,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.733226480863728,
+          "mean_reward": 202.40683255904676,
+          "mean_T": 22.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4828,
+          "rollout_success": 0.75,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.6145164374406439,
+          "mean_reward": 192.31593394253565,
+          "mean_T": 24.866666666666667,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5335,
+          "rollout_success": 0.7,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5221783718961126,
+          "mean_reward": 212.9918468017603,
+          "mean_T": 22.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5813,
+          "rollout_success": 0.85,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6914010244587183,
+          "mean_reward": 209.15064687801458,
+          "mean_T": 21.9,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 5,
+      "wall_s": 1250.6233396530151,
+      "final_success": 0.7666666666666667,
+      "final_d": 0.8224801681710427,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1837,
+          "success_rate": 0.85,
+          "mean_final_d": 0.7836181288805236,
+          "mean_reward": 216.65697706265337,
+          "mean_T": 22.733333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2344,
+          "rollout_success": 0.65,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.9305273632481562,
+          "mean_reward": 194.64454955714123,
+          "mean_T": 23.283333333333335,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2846,
+          "rollout_success": 0.65,
+          "success_rate": 0.7,
+          "mean_final_d": 0.8753543140529308,
+          "mean_reward": 185.41522853281705,
+          "mean_T": 23.283333333333335,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3357,
+          "rollout_success": 0.65,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.535332751995586,
+          "mean_reward": 210.19194568117015,
+          "mean_T": 22.383333333333333,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3881,
+          "rollout_success": 0.6,
+          "success_rate": 0.9,
+          "mean_final_d": 0.6332326065384616,
+          "mean_reward": 233.2990911065636,
+          "mean_T": 22.233333333333334,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4353,
+          "rollout_success": 0.75,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.6072563418345838,
+          "mean_reward": 216.57505876333576,
+          "mean_T": 22.85,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4837,
+          "rollout_success": 0.7,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.5591574008246654,
+          "mean_reward": 195.24060524403416,
+          "mean_T": 23.133333333333333,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5318,
+          "rollout_success": 0.75,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.7146418388504678,
+          "mean_reward": 215.4457625300809,
+          "mean_T": 22.15,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5840,
+          "rollout_success": 0.6,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.8224801681710427,
+          "mean_reward": 200.17298271417795,
+          "mean_T": 22.366666666666667,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 6,
+      "wall_s": 1241.5592584609985,
+      "final_success": 0.7333333333333333,
+      "final_d": 0.7021406176069613,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1829,
+          "success_rate": 0.75,
+          "mean_final_d": 0.9384334329498528,
+          "mean_reward": 196.6722239238917,
+          "mean_T": 22.6,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2330,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 0.9931371178487317,
+          "mean_reward": 194.41155135849888,
+          "mean_T": 24.45,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2794,
+          "rollout_success": 0.7,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.8395629169286514,
+          "mean_reward": 212.92739940685885,
+          "mean_T": 22.816666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3264,
+          "rollout_success": 0.75,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6044005337195325,
+          "mean_reward": 206.51291397325468,
+          "mean_T": 23.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3755,
+          "rollout_success": 0.55,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.7099909053893503,
+          "mean_reward": 191.59010220943426,
+          "mean_T": 24.266666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4222,
+          "rollout_success": 0.85,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.5953505481837162,
+          "mean_reward": 223.9715234095589,
+          "mean_T": 21.066666666666666,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4722,
+          "rollout_success": 0.65,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.5808385327489318,
+          "mean_reward": 225.18432794162663,
+          "mean_T": 22.5,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5256,
+          "rollout_success": 0.55,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.5079561503295956,
+          "mean_reward": 225.21363904792955,
+          "mean_T": 22.35,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5738,
+          "rollout_success": 0.85,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.7021406176069613,
+          "mean_reward": 197.01171230520058,
+          "mean_T": 23.433333333333334,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 7,
+      "wall_s": 1229.151537656784,
+      "final_success": 0.8666666666666667,
+      "final_d": 0.6078636073264919,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1875,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 1.0155813304880292,
+          "mean_reward": 199.0921993716323,
+          "mean_T": 22.966666666666665,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2286,
+          "rollout_success": 0.85,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 0.8784017016210874,
+          "mean_reward": 183.54961846509644,
+          "mean_T": 23.283333333333335,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2803,
+          "rollout_success": 0.55,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.9389020291411231,
+          "mean_reward": 188.72552984076177,
+          "mean_T": 23.2,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3313,
+          "rollout_success": 0.55,
+          "success_rate": 0.75,
+          "mean_final_d": 0.8573325065616296,
+          "mean_reward": 200.1922053193676,
+          "mean_T": 23.166666666666668,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3815,
+          "rollout_success": 0.75,
+          "success_rate": 0.85,
+          "mean_final_d": 0.38185398443143037,
+          "mean_reward": 224.48643535460192,
+          "mean_T": 21.766666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4295,
+          "rollout_success": 0.7,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.58528753167992,
+          "mean_reward": 224.12406463853273,
+          "mean_T": 22.6,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4737,
+          "rollout_success": 0.85,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.4852565717549206,
+          "mean_reward": 229.07269789116597,
+          "mean_T": 21.183333333333334,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5247,
+          "rollout_success": 0.8,
+          "success_rate": 0.9166666666666666,
+          "mean_final_d": 0.3659225522562668,
+          "mean_reward": 236.5068571452036,
+          "mean_T": 21.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5761,
+          "rollout_success": 0.55,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.6078636073264919,
+          "mean_reward": 223.33044423393582,
+          "mean_T": 21.716666666666665,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 8,
+      "wall_s": 1280.4351394176483,
+      "final_success": 0.8666666666666667,
+      "final_d": 0.645877569802294,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1819,
+          "success_rate": 0.8,
+          "mean_final_d": 1.2077468565695157,
+          "mean_reward": 204.23757341105915,
+          "mean_T": 21.683333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2308,
+          "rollout_success": 0.6,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.9513947202339494,
+          "mean_reward": 198.5894480762948,
+          "mean_T": 23.45,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2767,
+          "rollout_success": 0.65,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5408852648890483,
+          "mean_reward": 214.7291618681865,
+          "mean_T": 23.733333333333334,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3259,
+          "rollout_success": 0.7,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.47221030980250517,
+          "mean_reward": 226.18868832051686,
+          "mean_T": 22.766666666666666,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3737,
+          "rollout_success": 0.7,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5876099804046926,
+          "mean_reward": 208.03308159301963,
+          "mean_T": 23.15,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4237,
+          "rollout_success": 0.5,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5511650063894604,
+          "mean_reward": 211.8181823122484,
+          "mean_T": 23.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4768,
+          "rollout_success": 0.35,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5947881112872593,
+          "mean_reward": 214.72306370617113,
+          "mean_T": 23.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5268,
+          "rollout_success": 0.7,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.5241504435462483,
+          "mean_reward": 223.31218638780823,
+          "mean_T": 22.433333333333334,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5753,
+          "rollout_success": 0.65,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.645877569802294,
+          "mean_reward": 223.93760070356208,
+          "mean_T": 22.333333333333332,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 9,
+      "wall_s": 1277.2104125022888,
+      "final_success": 0.7333333333333333,
+      "final_d": 0.895138802707931,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1822,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.6338585728088808,
+          "mean_reward": 198.52969373645053,
+          "mean_T": 23.683333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2305,
+          "rollout_success": 0.75,
+          "success_rate": 0.6333333333333333,
+          "mean_final_d": 0.9424603317809328,
+          "mean_reward": 171.07177204727594,
+          "mean_T": 24.433333333333334,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2774,
+          "rollout_success": 0.7,
+          "success_rate": 0.85,
+          "mean_final_d": 0.48885694888362397,
+          "mean_reward": 224.38918075091752,
+          "mean_T": 21.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3235,
+          "rollout_success": 0.8,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.46633578742214526,
+          "mean_reward": 212.64904568094178,
+          "mean_T": 22.6,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3695,
+          "rollout_success": 0.9,
+          "success_rate": 0.6833333333333333,
+          "mean_final_d": 0.989185102646648,
+          "mean_reward": 184.2326067710787,
+          "mean_T": 23.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4157,
+          "rollout_success": 0.65,
+          "success_rate": 0.85,
+          "mean_final_d": 0.4805965246790367,
+          "mean_reward": 223.95705200307384,
+          "mean_T": 22.55,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4634,
+          "rollout_success": 0.6,
+          "success_rate": 0.9,
+          "mean_final_d": 0.36298441221458727,
+          "mean_reward": 233.24002848471648,
+          "mean_T": 21.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5112,
+          "rollout_success": 0.8,
+          "success_rate": 0.85,
+          "mean_final_d": 0.4626151215149897,
+          "mean_reward": 223.3535171467982,
+          "mean_T": 22.416666666666668,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5607,
+          "rollout_success": 0.7,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.895138802707931,
+          "mean_reward": 192.52687657497728,
+          "mean_T": 23.783333333333335,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 10,
+      "wall_s": 1276.3132529258728,
+      "final_success": 0.85,
+      "final_d": 0.5591380739609717,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1800,
+          "success_rate": 0.75,
+          "mean_final_d": 0.8351778887821609,
+          "mean_reward": 195.95256689993874,
+          "mean_T": 24.183333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2309,
+          "rollout_success": 0.65,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.9517208921434916,
+          "mean_reward": 188.44177561062827,
+          "mean_T": 23.55,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2783,
+          "rollout_success": 0.8,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.6553259079233373,
+          "mean_reward": 224.12273372677114,
+          "mean_T": 21.683333333333334,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3236,
+          "rollout_success": 0.85,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.9721478408787915,
+          "mean_reward": 199.93570138230206,
+          "mean_T": 22.816666666666666,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3726,
+          "rollout_success": 0.7,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.6407669527957532,
+          "mean_reward": 197.48619337877088,
+          "mean_T": 23.266666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4234,
+          "rollout_success": 0.55,
+          "success_rate": 0.8,
+          "mean_final_d": 0.42502262428893167,
+          "mean_reward": 212.65784558789943,
+          "mean_T": 22.5,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4696,
+          "rollout_success": 0.8,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.7069569750201414,
+          "mean_reward": 211.82779361200696,
+          "mean_T": 22.833333333333332,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5175,
+          "rollout_success": 0.75,
+          "success_rate": 0.6333333333333333,
+          "mean_final_d": 1.282686338088275,
+          "mean_reward": 166.43457317282397,
+          "mean_T": 23.866666666666667,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5648,
+          "rollout_success": 0.75,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5591380739609717,
+          "mean_reward": 220.28313148848935,
+          "mean_T": 22.133333333333333,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 11,
+      "wall_s": 1298.203112602234,
+      "final_success": 0.7166666666666667,
+      "final_d": 0.756732264280839,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1837,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.6945427192206268,
+          "mean_reward": 193.30637809692755,
+          "mean_T": 22.8,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2346,
+          "rollout_success": 0.65,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6112880639064495,
+          "mean_reward": 208.53133756610808,
+          "mean_T": 23.05,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2876,
+          "rollout_success": 0.5,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.900356698216497,
+          "mean_reward": 203.10721853177014,
+          "mean_T": 23.283333333333335,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3370,
+          "rollout_success": 0.7,
+          "success_rate": 0.8,
+          "mean_final_d": 0.7141477412707408,
+          "mean_reward": 210.61374934322785,
+          "mean_T": 23.283333333333335,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3877,
+          "rollout_success": 0.55,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.44217918876837076,
+          "mean_reward": 225.7810990604083,
+          "mean_T": 22.783333333333335,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4344,
+          "rollout_success": 0.85,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.821456354409065,
+          "mean_reward": 203.98374881712556,
+          "mean_T": 21.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4831,
+          "rollout_success": 0.7,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7404580584210383,
+          "mean_reward": 200.83414571591493,
+          "mean_T": 21.866666666666667,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5358,
+          "rollout_success": 0.5,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5534426634510664,
+          "mean_reward": 214.27659498762335,
+          "mean_T": 22.133333333333333,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5827,
+          "rollout_success": 0.75,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.756732264280839,
+          "mean_reward": 190.16623251770974,
+          "mean_T": 23.166666666666668,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 12,
+      "wall_s": 1281.6498641967773,
+      "final_success": 0.8166666666666667,
+      "final_d": 0.5397195330632756,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1883,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.7527284724989997,
+          "mean_reward": 210.92575828946855,
+          "mean_T": 21.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2360,
+          "rollout_success": 0.65,
+          "success_rate": 0.7,
+          "mean_final_d": 0.8760072482870159,
+          "mean_reward": 189.41688565806206,
+          "mean_T": 23.3,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2826,
+          "rollout_success": 0.85,
+          "success_rate": 0.85,
+          "mean_final_d": 0.4742139402259999,
+          "mean_reward": 221.79190498502646,
+          "mean_T": 21.983333333333334,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3299,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 0.8480636106488304,
+          "mean_reward": 198.94062256691825,
+          "mean_T": 24.45,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3750,
+          "rollout_success": 0.85,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.8249359676759133,
+          "mean_reward": 203.39869713251704,
+          "mean_T": 22.666666666666668,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4204,
+          "rollout_success": 0.7,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.4630442214131732,
+          "mean_reward": 214.3497007000573,
+          "mean_T": 22.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4681,
+          "rollout_success": 0.7,
+          "success_rate": 0.8,
+          "mean_final_d": 0.4766270864672398,
+          "mean_reward": 212.74246346827576,
+          "mean_T": 22.6,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5209,
+          "rollout_success": 0.35,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.6874668352897331,
+          "mean_reward": 205.37317348526554,
+          "mean_T": 22.933333333333334,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5684,
+          "rollout_success": 0.6,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5397195330632756,
+          "mean_reward": 214.13538032887894,
+          "mean_T": 22.566666666666666,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 13,
+      "wall_s": 1279.647831439972,
+      "final_success": 0.7833333333333333,
+      "final_d": 0.5680310019643926,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1811,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6363931910802852,
+          "mean_reward": 209.4600118316765,
+          "mean_T": 22.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2294,
+          "rollout_success": 0.6,
+          "success_rate": 0.8,
+          "mean_final_d": 0.7116382053989685,
+          "mean_reward": 209.705696078056,
+          "mean_T": 22.833333333333332,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2752,
+          "rollout_success": 0.85,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.8237709786902202,
+          "mean_reward": 210.89286315267472,
+          "mean_T": 22.85,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3283,
+          "rollout_success": 0.4,
+          "success_rate": 0.85,
+          "mean_final_d": 0.6741054904154453,
+          "mean_reward": 220.90494065091798,
+          "mean_T": 23.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3748,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 0.9225843441410445,
+          "mean_reward": 197.23398716409662,
+          "mean_T": 22.266666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4231,
+          "rollout_success": 0.6,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.6695717477890716,
+          "mean_reward": 215.69426950833878,
+          "mean_T": 22.5,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4686,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7015611245726565,
+          "mean_reward": 201.83146108393848,
+          "mean_T": 22.55,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5179,
+          "rollout_success": 0.85,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.7749555941628119,
+          "mean_reward": 193.6097036822956,
+          "mean_T": 23.4,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5640,
+          "rollout_success": 0.85,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5680310019643926,
+          "mean_reward": 207.45578797442104,
+          "mean_T": 23.333333333333332,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 14,
+      "wall_s": 1278.703825712204,
+      "final_success": 0.85,
+      "final_d": 0.510584850270668,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1742,
+          "success_rate": 0.75,
+          "mean_final_d": 0.9668556627869869,
+          "mean_reward": 194.30824959866035,
+          "mean_T": 23.35,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2222,
+          "rollout_success": 0.65,
+          "success_rate": 0.7,
+          "mean_final_d": 0.9723405482258926,
+          "mean_reward": 186.18973275925688,
+          "mean_T": 23.6,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2693,
+          "rollout_success": 0.75,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 1.1428080873574047,
+          "mean_reward": 198.62635608773022,
+          "mean_T": 21.65,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3188,
+          "rollout_success": 0.65,
+          "success_rate": 0.85,
+          "mean_final_d": 0.4897951160574568,
+          "mean_reward": 221.06299284706347,
+          "mean_T": 21.916666666666668,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3715,
+          "rollout_success": 0.6,
+          "success_rate": 0.75,
+          "mean_final_d": 0.8558267691284308,
+          "mean_reward": 196.14553556288598,
+          "mean_T": 23.766666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4185,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.5875286128447422,
+          "mean_reward": 209.3962936325317,
+          "mean_T": 22.3,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4681,
+          "rollout_success": 0.75,
+          "success_rate": 0.8,
+          "mean_final_d": 0.8482670010926735,
+          "mean_reward": 209.39398397996555,
+          "mean_T": 23.45,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5154,
+          "rollout_success": 0.75,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5660115592058793,
+          "mean_reward": 219.3775657505363,
+          "mean_T": 22.366666666666667,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5679,
+          "rollout_success": 0.45,
+          "success_rate": 0.85,
+          "mean_final_d": 0.510584850270668,
+          "mean_reward": 221.76406109702873,
+          "mean_T": 22.383333333333333,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 15,
+      "wall_s": 1302.852780342102,
+      "final_success": 0.8166666666666667,
+      "final_d": 0.5765398400392333,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1835,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.5374123125132461,
+          "mean_reward": 208.2156934965334,
+          "mean_T": 23.333333333333332,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2327,
+          "rollout_success": 0.6,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.8496438501342379,
+          "mean_reward": 193.65503027649922,
+          "mean_T": 23.583333333333332,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2819,
+          "rollout_success": 0.8,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.7145870091585207,
+          "mean_reward": 217.34076867376444,
+          "mean_T": 24.266666666666666,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3332,
+          "rollout_success": 0.55,
+          "success_rate": 0.8,
+          "mean_final_d": 0.6517945889411106,
+          "mean_reward": 209.70576679875538,
+          "mean_T": 24.483333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3841,
+          "rollout_success": 0.6,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.740762556865485,
+          "mean_reward": 194.2265918905734,
+          "mean_T": 22.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4309,
+          "rollout_success": 0.75,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6174610989519164,
+          "mean_reward": 214.5646750496152,
+          "mean_T": 22.733333333333334,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4812,
+          "rollout_success": 0.55,
+          "success_rate": 0.8,
+          "mean_final_d": 0.8215368921078843,
+          "mean_reward": 206.92951231811327,
+          "mean_T": 22.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5244,
+          "rollout_success": 0.95,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.46772659399489197,
+          "mean_reward": 214.8456010827621,
+          "mean_T": 22.533333333333335,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5687,
+          "rollout_success": 0.95,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.5765398400392333,
+          "mean_reward": 214.09834655794788,
+          "mean_T": 22.233333333333334,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 16,
+      "wall_s": 1304.137089252472,
+      "final_success": 0.8166666666666667,
+      "final_d": 0.7313090061804471,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1873,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.809798200405039,
+          "mean_reward": 202.1712903012664,
+          "mean_T": 22.9,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2359,
+          "rollout_success": 0.6,
+          "success_rate": 0.9,
+          "mean_final_d": 0.5567316568994961,
+          "mean_reward": 232.34397612442822,
+          "mean_T": 21.3,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2856,
+          "rollout_success": 0.75,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.8346109258714001,
+          "mean_reward": 210.572809323283,
+          "mean_T": 22.683333333333334,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3341,
+          "rollout_success": 0.7,
+          "success_rate": 0.85,
+          "mean_final_d": 0.4529832484597924,
+          "mean_reward": 223.04845515259555,
+          "mean_T": 21.583333333333332,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3814,
+          "rollout_success": 0.8,
+          "success_rate": 0.8666666666666667,
+          "mean_final_d": 0.46873480123082284,
+          "mean_reward": 226.0747359453271,
+          "mean_T": 21.866666666666667,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4276,
+          "rollout_success": 0.9,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.8067678940342625,
+          "mean_reward": 213.56444613365173,
+          "mean_T": 23.2,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4746,
+          "rollout_success": 0.8,
+          "success_rate": 0.75,
+          "mean_final_d": 0.6231099682484235,
+          "mean_reward": 203.33996149611613,
+          "mean_T": 23.033333333333335,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5214,
+          "rollout_success": 0.6,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7580922650285838,
+          "mean_reward": 199.51418780226038,
+          "mean_T": 24.566666666666666,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5694,
+          "rollout_success": 0.65,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.7313090061804471,
+          "mean_reward": 211.19336402266364,
+          "mean_T": 23.55,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 17,
+      "wall_s": 1292.4938468933105,
+      "final_success": 0.8833333333333333,
+      "final_d": 0.5576414078886276,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1897,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.9638667099844506,
+          "mean_reward": 203.26163921411842,
+          "mean_T": 22.983333333333334,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2327,
+          "rollout_success": 0.8,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 0.8071682786072965,
+          "mean_reward": 196.4173981573004,
+          "mean_T": 24.366666666666667,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2829,
+          "rollout_success": 0.75,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 1.2034225890397077,
+          "mean_reward": 188.4357255233632,
+          "mean_T": 23.216666666666665,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3330,
+          "rollout_success": 0.7,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.7966069399849853,
+          "mean_reward": 212.51111649359794,
+          "mean_T": 22.483333333333334,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3783,
+          "rollout_success": 0.95,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.6897567617926339,
+          "mean_reward": 214.00753977508666,
+          "mean_T": 21.516666666666666,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4270,
+          "rollout_success": 0.65,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.5484619833037578,
+          "mean_reward": 218.41643153593975,
+          "mean_T": 22.65,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4749,
+          "rollout_success": 0.7,
+          "success_rate": 0.7166666666666667,
+          "mean_final_d": 0.7172687099154245,
+          "mean_reward": 191.82809480056687,
+          "mean_T": 23.466666666666665,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5219,
+          "rollout_success": 0.75,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.4319977601770201,
+          "mean_reward": 229.896650086904,
+          "mean_T": 21.116666666666667,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5687,
+          "rollout_success": 0.8,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.5576414078886276,
+          "mean_reward": 232.26452113461818,
+          "mean_T": 22.25,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 18,
+      "wall_s": 1307.5054080486298,
+      "final_success": 0.8166666666666667,
+      "final_d": 0.40439892241137976,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1853,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 1.042899759253326,
+          "mean_reward": 196.76203278773335,
+          "mean_T": 24.066666666666666,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2332,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 0.8155324917055196,
+          "mean_reward": 197.87922753749766,
+          "mean_T": 23.2,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2836,
+          "rollout_success": 0.65,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7104871536743141,
+          "mean_reward": 204.24211914918118,
+          "mean_T": 23.633333333333333,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3321,
+          "rollout_success": 0.7,
+          "success_rate": 0.6666666666666666,
+          "mean_final_d": 0.8665580391485231,
+          "mean_reward": 177.7791657906719,
+          "mean_T": 24.1,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3769,
+          "rollout_success": 0.75,
+          "success_rate": 0.85,
+          "mean_final_d": 0.5970880260020213,
+          "mean_reward": 218.65053739338916,
+          "mean_T": 22.05,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4266,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 1.0742856202468498,
+          "mean_reward": 193.90455213381696,
+          "mean_T": 22.75,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4787,
+          "rollout_success": 0.6,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.4990147855583707,
+          "mean_reward": 203.97380129633765,
+          "mean_T": 23.366666666666667,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5241,
+          "rollout_success": 0.9,
+          "success_rate": 0.7833333333333333,
+          "mean_final_d": 0.7505773969603794,
+          "mean_reward": 208.27507161265387,
+          "mean_T": 23.616666666666667,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5736,
+          "rollout_success": 0.65,
+          "success_rate": 0.8166666666666667,
+          "mean_final_d": 0.40439892241137976,
+          "mean_reward": 216.25792921679343,
+          "mean_T": 22.75,
+          "n": 60
+        }
+      ]
+    },
+    {
+      "method": "tf_v2",
+      "seed": 19,
+      "wall_s": 1280.2966046333313,
+      "final_success": 0.8333333333333334,
+      "final_d": 0.7335428162212619,
+      "eps_to_first_success": 80,
+      "n_params": 341389,
+      "curve": [
+        {
+          "iter": 0,
+          "cum_episodes": 80,
+          "n_demos": 1733,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7635144465093998,
+          "mean_reward": 198.34231818175763,
+          "mean_T": 22.85,
+          "n": 60
+        },
+        {
+          "iter": 1,
+          "cum_episodes": 100,
+          "n_demos": 2287,
+          "rollout_success": 0.55,
+          "success_rate": 0.7333333333333333,
+          "mean_final_d": 1.0005247029062638,
+          "mean_reward": 193.3708833373933,
+          "mean_T": 23.483333333333334,
+          "n": 60
+        },
+        {
+          "iter": 2,
+          "cum_episodes": 120,
+          "n_demos": 2768,
+          "rollout_success": 0.9,
+          "success_rate": 0.9,
+          "mean_final_d": 0.37797757103244123,
+          "mean_reward": 233.33834063664563,
+          "mean_T": 20.833333333333332,
+          "n": 60
+        },
+        {
+          "iter": 3,
+          "cum_episodes": 140,
+          "n_demos": 3240,
+          "rollout_success": 0.75,
+          "success_rate": 0.75,
+          "mean_final_d": 0.7217907971113091,
+          "mean_reward": 198.36881488743504,
+          "mean_T": 24.316666666666666,
+          "n": 60
+        },
+        {
+          "iter": 4,
+          "cum_episodes": 160,
+          "n_demos": 3767,
+          "rollout_success": 0.55,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.665795336357879,
+          "mean_reward": 203.64130038998212,
+          "mean_T": 22.683333333333334,
+          "n": 60
+        },
+        {
+          "iter": 5,
+          "cum_episodes": 180,
+          "n_demos": 4241,
+          "rollout_success": 0.8,
+          "success_rate": 0.8833333333333333,
+          "mean_final_d": 0.4169207030096925,
+          "mean_reward": 232.29459431828337,
+          "mean_T": 22.933333333333334,
+          "n": 60
+        },
+        {
+          "iter": 6,
+          "cum_episodes": 200,
+          "n_demos": 4749,
+          "rollout_success": 0.75,
+          "success_rate": 0.7666666666666667,
+          "mean_final_d": 0.7556271318906909,
+          "mean_reward": 203.79076909955737,
+          "mean_T": 22.4,
+          "n": 60
+        },
+        {
+          "iter": 7,
+          "cum_episodes": 220,
+          "n_demos": 5227,
+          "rollout_success": 0.7,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.4439511075533988,
+          "mean_reward": 219.62078430327455,
+          "mean_T": 22.483333333333334,
+          "n": 60
+        },
+        {
+          "iter": 8,
+          "cum_episodes": 240,
+          "n_demos": 5750,
+          "rollout_success": 0.5,
+          "success_rate": 0.8333333333333334,
+          "mean_final_d": 0.7335428162212619,
+          "mean_reward": 216.9941619830086,
+          "mean_T": 21.766666666666666,
+          "n": 60
+        }
+      ]
+    }
+  ],
+  "aggregate": {
+    "mlp": {
+      "n_seeds": 20,
+      "curve": {
+        "0": {
+          "success_mean": 0.7833333333333334,
+          "success_se": 0.009443584412166159,
+          "final_d_mean": 0.7340219952054089,
+          "final_d_se": 0.02861678363693485
+        },
+        "1": {
+          "success_mean": 0.8075000000000001,
+          "success_se": 0.009633260486581847,
+          "final_d_mean": 0.6976147727174413,
+          "final_d_se": 0.04326604055795115
+        },
+        "2": {
+          "success_mean": 0.7925000000000001,
+          "success_se": 0.011937642562144357,
+          "final_d_mean": 0.7082511813535698,
+          "final_d_se": 0.0540106216085974
+        },
+        "3": {
+          "success_mean": 0.8075000000000001,
+          "success_se": 0.012119953582988724,
+          "final_d_mean": 0.652341245566179,
+          "final_d_se": 0.031202981716120414
+        },
+        "4": {
+          "success_mean": 0.8083333333333332,
+          "success_se": 0.009785715810206664,
+          "final_d_mean": 0.636465503325774,
+          "final_d_se": 0.03086255848369382
+        },
+        "5": {
+          "success_mean": 0.7958333333333334,
+          "success_se": 0.012144054931341451,
+          "final_d_mean": 0.6215275206398952,
+          "final_d_se": 0.02902966897101527
+        },
+        "6": {
+          "success_mean": 0.8158333333333333,
+          "success_se": 0.00940285821918306,
+          "final_d_mean": 0.5778650919696877,
+          "final_d_se": 0.0331232100920367
+        },
+        "7": {
+          "success_mean": 0.8125,
+          "success_se": 0.009433903646513244,
+          "final_d_mean": 0.6122483084641819,
+          "final_d_se": 0.031643287140781774
+        },
+        "8": {
+          "success_mean": 0.8133333333333332,
+          "success_se": 0.013550857205142115,
+          "final_d_mean": 0.6007883079596403,
+          "final_d_se": 0.03255998278081593
+        }
+      },
+      "final_success_mean": 0.8133333333333332,
+      "final_success_se": 0.013550857205142115,
+      "final_d_mean": 0.6007883079596403,
+      "final_d_se": 0.03255998278081593,
+      "eps_to_first_mean": 80.0,
+      "eps_to_first_se": 0.0,
+      "n_seeds_ever_succeeded": 20,
+      "wall_s_median": 734.6734023094177,
+      "n_params": 18057
+    },
+    "tf_v1": {
+      "n_seeds": 20,
+      "curve": {
+        "0": {
+          "success_mean": 0.7016666666666667,
+          "success_se": 0.017683871132916962,
+          "final_d_mean": 1.2617388890704757,
+          "final_d_se": 0.08488442684595758
+        },
+        "1": {
+          "success_mean": 0.74,
+          "success_se": 0.014975613705219337,
+          "final_d_mean": 1.0399975106786603,
+          "final_d_se": 0.07498048740547561
+        },
+        "2": {
+          "success_mean": 0.7308333333333333,
+          "success_se": 0.016007810593582122,
+          "final_d_mean": 1.0102309571224477,
+          "final_d_se": 0.07402116669003599
+        },
+        "3": {
+          "success_mean": 0.7383333333333334,
+          "success_se": 0.011284466371368642,
+          "final_d_mean": 0.95442375778315,
+          "final_d_se": 0.07213767035887339
+        },
+        "4": {
+          "success_mean": 0.7716666666666667,
+          "success_se": 0.012454595901285899,
+          "final_d_mean": 0.7970792009145107,
+          "final_d_se": 0.06387065667553335
+        },
+        "5": {
+          "success_mean": 0.7825000000000001,
+          "success_se": 0.017289883125097525,
+          "final_d_mean": 0.7934129488450802,
+          "final_d_se": 0.05285700404405766
+        },
+        "6": {
+          "success_mean": 0.7791666666666667,
+          "success_se": 0.008624306057345151,
+          "final_d_mean": 0.7152242569418036,
+          "final_d_se": 0.03387188353241374
+        },
+        "7": {
+          "success_mean": 0.7891666666666667,
+          "success_se": 0.01492059881525698,
+          "final_d_mean": 0.7034517562415851,
+          "final_d_se": 0.034066827084522876
+        },
+        "8": {
+          "success_mean": 0.765,
+          "success_se": 0.013620804520639511,
+          "final_d_mean": 0.7164291036768404,
+          "final_d_se": 0.04138460180366204
+        }
+      },
+      "final_success_mean": 0.765,
+      "final_success_se": 0.013620804520639511,
+      "final_d_mean": 0.7164291036768404,
+      "final_d_se": 0.04138460180366204,
+      "eps_to_first_mean": 80.0,
+      "eps_to_first_se": 0.0,
+      "n_seeds_ever_succeeded": 20,
+      "wall_s_median": 906.0172169208527,
+      "n_params": 103177
+    },
+    "tf_v2": {
+      "n_seeds": 20,
+      "curve": {
+        "0": {
+          "success_mean": 0.7733333333333333,
+          "success_se": 0.008147040505965833,
+          "final_d_mean": 0.8279724933074606,
+          "final_d_se": 0.03978760830211814
+        },
+        "1": {
+          "success_mean": 0.7474999999999998,
+          "success_se": 0.012811898252878273,
+          "final_d_mean": 0.8349956485993509,
+          "final_d_se": 0.029266912943085147
+        },
+        "2": {
+          "success_mean": 0.7991666666666666,
+          "success_se": 0.0131052308649406,
+          "final_d_mean": 0.7498590022484787,
+          "final_d_se": 0.05513504547542538
+        },
+        "3": {
+          "success_mean": 0.8066666666666666,
+          "success_se": 0.013045130838611441,
+          "final_d_mean": 0.6436925110405747,
+          "final_d_se": 0.03842247371079942
+        },
+        "4": {
+          "success_mean": 0.7883333333333333,
+          "success_se": 0.01384437310486346,
+          "final_d_mean": 0.6977659950034832,
+          "final_d_se": 0.03883829457320313
+        },
+        "5": {
+          "success_mean": 0.8150000000000001,
+          "success_se": 0.009740792623584207,
+          "final_d_mean": 0.6406100751602963,
+          "final_d_se": 0.035812386120059894
+        },
+        "6": {
+          "success_mean": 0.7975000000000001,
+          "success_se": 0.012047360245667466,
+          "final_d_mean": 0.6155270899486587,
+          "final_d_se": 0.030836999303527027
+        },
+        "7": {
+          "success_mean": 0.8066666666666666,
+          "success_se": 0.014327007988227577,
+          "final_d_mean": 0.6455107605540389,
+          "final_d_se": 0.047844648301813446
+        },
+        "8": {
+          "success_mean": 0.8008333333333333,
+          "success_se": 0.011690139294514254,
+          "final_d_mean": 0.6716623964967813,
+          "final_d_se": 0.034514777358988565
+        }
+      },
+      "final_success_mean": 0.8008333333333333,
+      "final_success_se": 0.011690139294514254,
+      "final_d_mean": 0.6716623964967813,
+      "final_d_se": 0.034514777358988565,
+      "eps_to_first_mean": 80.0,
+      "eps_to_first_se": 0.0,
+      "n_seeds_ever_succeeded": 20,
+      "wall_s_median": 1280.3658720254898,
+      "n_params": 341389
+    }
+  }
+}

@@ -1,0 +1,58 @@
+4OBE_rep1 226
+4OBE_rep2 226
+4OBE_rep3 226
+6MBT_rep1 226
+6MBT_rep2 226
+6MBT_rep3 226
+endpoint_100ns_rep1 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 0.7875860172215006, 'mean_GDP_RMSD_A': 1.1266394902522285}
+endpoint_100ns_rep2 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 0.8683159550641769, 'mean_GDP_RMSD_A': 1.0845747757402304}
+endpoint_100ns_rep3 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 0.7932197099863736, 'mean_GDP_RMSD_A': 1.0856808292819262}
+learned_0_rep1 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 1.4349056293875213, 'mean_GDP_RMSD_A': 1.366948665599013}
+learned_0_rep2 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 1.3485114464780477, 'mean_GDP_RMSD_A': 1.0868315221447882}
+learned_0_rep3 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 1.5133924171257689, 'mean_GDP_RMSD_A': 1.124270383649039}
+learned_1_rep1 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 0.9551501196384344, 'mean_GDP_RMSD_A': 0.9761758599425167}
+learned_1_rep2 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 1.2073511170698723, 'mean_GDP_RMSD_A': 0.9345256187310228}
+learned_1_rep3 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 1.8181778753886404, 'mean_GDP_RMSD_A': 0.9928056425455374}
+learned_2_rep1 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 0.7034044415937107, 'mean_GDP_RMSD_A': 0.535133332083514}
+learned_2_rep2 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 0.5923398719835625, 'mean_GDP_RMSD_A': 0.49335389048597095}
+learned_2_rep3 {'frames': 11, 'gate_pass_fraction': 0.0, 'failure_reasons': {'composition': 11}, 'mean_Mg_displacement_A': 1.091486087276706, 'mean_GDP_RMSD_A': 0.5293572480069697}
+{
+ "beta_max_A": 2.0040115510890453,
+ "ser17_A": 2.411769598889745,
+ "water_max_A": 2.503506541539152,
+ "angle_rms_deg": 12.59306569699329,
+ "Mg_displacement_A": 1.01131354312545,
+ "GDP_RMSD_A": 0.8188938249503266
+}
+{
+ "4OBE_rep1": {
+  "frames": 226,
+  "gate_pass_fraction": 1.0,
+  "persistence_pass": true
+ },
+ "4OBE_rep2": {
+  "frames": 226,
+  "gate_pass_fraction": 1.0,
+  "persistence_pass": true
+ },
+ "4OBE_rep3": {
+  "frames": 226,
+  "gate_pass_fraction": 1.0,
+  "persistence_pass": true
+ },
+ "6MBT_rep1": {
+  "frames": 226,
+  "gate_pass_fraction": 1.0,
+  "persistence_pass": true
+ },
+ "6MBT_rep2": {
+  "frames": 226,
+  "gate_pass_fraction": 0.9203539823008849,
+  "persistence_pass": true
+ },
+ "6MBT_rep3": {
+  "frames": 226,
+  "gate_pass_fraction": 1.0,
+  "persistence_pass": true
+ }
+}

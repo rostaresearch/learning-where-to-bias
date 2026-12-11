@@ -1,0 +1,132 @@
+review_id,finding,planned_tasks,closure_status
+A01,Abstract opening overstates a general risk ranking,"T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+A02,"Abstract conflates input state, training, and evaluation in one sentence","T13, T15, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+A03,Abstract architecture result needs its uncertainty and selection qualifier,"T05, T06, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+A04,Abstract combines separate datasets and overstates O3B entry,"T04, T06, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I01,Introduction starts with an unnecessarily universal biological claim,"T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I02,Enhanced sampling is presented as a guaranteed solution,T15,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I03,A useful central argument is expressed too rhetorically,T15,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I04,Adaptive sampling is incorrectly grouped as one RL lineage,"T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I05,Method list overwhelms the scientific gap,T15,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I06,Adaptive-sampling “mechanism” needs an inferential qualifier,"T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I07,Unqualified absence claim and undefined reuse,"T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I08,Human steering analogy is not a training description,"T01, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I09,Conflation of precedent and actual implementation,"T01, T15, T16, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I10,A rebuttal to an unstated claim interrupts the Introduction,T15,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I11,The stated temporal-ordering question is not answered by the design,"T14, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I12,Product structure does not establish a mandatory release sequence,"T03, T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I13,Reaction endpoint and distance proxy are conflated,"T07, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I14,Attribution of every failure to a missing coordinate is too strong,"T10, T11, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+I15,Training summary contradicts the analytical sweep manifest,"T01, T13, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+N01,Essential expert baseline is not developed as a central comparator,"T13, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+N02,Related online CV adaptation merits a targeted comparison,"T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+N03,Comparison criteria are uneven across systems,"T05, T06, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+E01,Equation 1 describes a different multidimensional actuator from Ras,"T08, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+E02,State and collective-variable vector share an incompatible symbol,"T13, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+E03,The force interpretation should be explicit and unit-consistent,"T08, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+E04,Equation 3 needs a nonnegative current convention,"T05, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+E05,Known potential is not a complete reactive-current reference,"T05, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+E06,Sparse saving can distort the route metric itself,T05,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+E07,Equation 4 is algebraically valid but does not identify a memory effect,"T06, T14, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+E08,Regression reporting is incomplete,"T06, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+E09,Continuous water coordination is not an integer count,"T07, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+E10,Restraint conversion is correct but energy convention is missing,"T02, T08, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+C01,The title of Section 3.3 overstates what the ablation demonstrates,"T06, T11, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+C02,Biased O3B exclusion is partly imposed by design,"T11, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+C03,Absence of an exclusion event does not prove first-shell occupation,"T04, T07, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+C04,Chemical fidelity and native pathway fidelity are different claims,"T05, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+C05,Completion defects do not prove that additional bias coordinates are the remedy,"T10, T11, T12, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M01,The atomistic starting model is not reconstructible from the paper,"T01, T02, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M02,"Pi protonation and parameterization are essential, not optional details","T02, T16, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M03,Force-field suitability for the central ligand-exchange claim is not assessed,"T02, T10, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M04,Restraint windows differ from structural-analysis windows,"T02, T16, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M05,“Unbiased” continuations retain positional restraints,"T02, T08, T12, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M06,"NVT explanation is a protocol choice, not a general incompatibility","T02, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M07,Numerical MD settings remain incomplete,"T02, T09, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M08,Randomness and persistent-context resetting need documentation,"T09, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M09,Atomic distances and periodicity must be consistent,"T03, T07, T08",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M10,Action bounds and physical decoding are absent,"T08, T13, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M11,Rewards matter even without policy-gradient training,"T13, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M12,Architecture description does not cover Transformer v2 or the MLP,"T01, T13, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M13,BC and DAgger procedures lack essential details,"T01, T13, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M14,The expert is not uniformly a fixed-amplitude directional rule,"T01, T13, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M15,Analytical potential and dynamics are not fully specified,"T05, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M16,Benchmark horizons differ across archived experiments,"T01, T05, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M17,MFPT “exact optimum” needs its conditional meaning,"T05, T16, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M18,Ablation interventions and stopping rules need run-specific provenance,"T01, T09, T11, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M19,Event timing and simultaneous success are not equivalent,"T04, T07, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M20,Endpoint selection and 100-ns generalization,"T01, T12, T15, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M21,Long-run sampling frequency limits “never” claims,"T03, T15, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+M22,Short and long continuations are not identical dynamical controls,"T02, T10, T12, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R01,The lower-setting speed contrast uses incomplete uncertainty,T06,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R02,Peak bias is not work or a complete measure of forcing,"T06, T15, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R03,“Fastest” must remain descriptive and metric-specific,"T06, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R04,Residence redistribution is not a mechanism established without statistics,"T05, T06, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R05,The demonstrator is not a mathematical performance ceiling,"T06, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R06,Below-expert and equivalence claims exceed the reported precision,"T06, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R07,The matched-bias sample selection is not reproducible,"T01, T05, T06",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R08,The origin of the descriptive route difference is unresolved,"T06, T14, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R09,“Powered” lacks a scientifically relevant design target,"T06, T11, T13, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R10,CI overlap is not a comparison test,"T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R11,All-success samples do not establish general reproducibility,"T06, T12, T13, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R12,Persistence of separation is not persistence of the shell,"T03, T12, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R13,Figure 4 water-shell arithmetic is inconsistent,"T03, T15, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R14,"Contact order measures midpoint displacement, not bond breaking",T04,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R15,The quoted water-entry order includes water loss,T04,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R16,Ordering of averages is not reproducible per-path order,"T04, T06",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R17,O1A is not an initially bound β-phosphate contact,"T03, T04, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R18,Expert-generated paths remain attributed to the policy,"T01, T04, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R19,Depth dependence remains an exploratory association,"T11, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R20,Long-run coordination occupancies silently change thresholds,"T03, T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R21,The final Mg coordination shell is not fully inventoried,"T03, T07, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R22,"Downstream utility is proposed, not demonstrated","T15, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R23,Thermodynamic and kinetic recovery require different assumptions,"T15, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R24,Domains and landscape terminology are inconsistent,"T05, T16, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+R25,The failure penalty is a restart-cost estimand,"T05, T06, T16, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+D01,Discussion duplicates the method catalogue,T15,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+D02,KRAS context does not validate this release sequence,"T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+D03,Conclusion claims validated utility and fidelity too strongly,T15,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+D04,Submission record remains incomplete,T18,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F01,Figure 1 attaches the wrong test to its architecture comparison,"T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F02,An illustrative cartoon presents an unestablished policy mechanism,"T13, T15, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F03,"Figure 2 needs consistent training labels, units, and potential terminology","T05, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F04,Figure 3 does not demonstrate its matching premise,"T05, T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F05,The water-count concern is real but requires chemical interpretation,"T03, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F06,Figure 5 embeds a different water threshold and overstates completion,"T04, T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F07,Figure 5 leaves its alignment and uncertainty undefined,"T04, T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F08,"Figure 6 requires reanalysis, not caption polishing","T04, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F09,Table 1 mixes endpoint and pathwise outcomes,"T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F10,Table S1's parentheses and hill-setting labels are ambiguous,"T05, T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+F11,Table S2 lacks operational inequalities and mixes quantities,"T03, T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S01,Figure S1 caption misdescribes the plotted points,"T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S02,Figure S2 mentions a nonexistent displayed head,"T13, T16, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S03,Figure S3 is not the twenty-seed analysis its caption describes,"T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S04,Figure S4 uses interval overlap as a test,"T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S05,Figure S5 confuses the time axis and absence of additional water,"T01, T04, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S06,The superseded control's graphic still claims matching,"T01, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S07,A 100-ps window does not establish a long-lived state,"T01, T06, T12, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S08,Figure S8's universal Thr35 claim conflicts with the long trajectory,"T06, T15, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S09,Figure S9's continuity and unbiasedness claims need qualification,"T03, T12, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S10,Figure S10 requires threshold and structural-reference definitions,"T02, T03, T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S11,Figure S11 is not independent confirmation,"T04, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+S12,Figure S12 contradicts its caption and cannot isolate deposition rate,"T01, T14, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+L01,Several bibliography entries have incorrect authors,T18,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+L02,The machine-learning review title and an author initial are wrong,T18,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+L03,The closest Ras precedent needs explicit discussion,"T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+L04,Literature endpoints must not be converted into demonstrated trajectory mechanisms,"T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+L05,A key 2026 preprint needs accessible version-specific verification,"T05, T16, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+L06,"Explicit Gaussian outputs are interpretable, but neural potentials are not uninspectable","T15, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED01,The complete-donor audit resolves the main chemical ambiguity,"T03, T15, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED02,The two trajectory resolutions must be reconciled explicitly,"T03, T06, T17",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED03,"The O3B-only objective permits alternative donors, but causality is not isolated","T03, T11, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED04,"The proposed coupled strategy is justified as a hypothesis, not an established solution",T11,Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED05,The water-switch concern is mathematically supported,"T07, T08",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED06,"Protein-only actuation is a separate comparator, not a contradictory instruction","T11, T13",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED07,Historical seed-501 is not a rerun of the current release experiment,"T01, T02, T10, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED08,Abrupt minimization displacement is not a dynamical mechanism,"T01, T08, T11, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED09,Seed-401 is an essential failure comparator,"T01, T11, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED10,A reward target is not the same as a controller or a force,"T09, T13, T16",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED11,Symmetry-aware β coordination needs a chemically correct atom set,"T02, T07, T08",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED12,"Product persistence must be simultaneous, post-removal, and reference-calibrated","T07, T12",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED13,"Reference testing should precede stronger bias, but cannot prove equilibrium correctness","T02, T10, T15",Not automatically closed; see TASK_STATUS.md and run-specific evidence
+ED14,The reported logging defect and missing archive have different verification statuses,"T01, T09, T18",Not automatically closed; see TASK_STATUS.md and run-specific evidence

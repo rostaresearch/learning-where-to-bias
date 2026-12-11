@@ -1,0 +1,4 @@
+checkpoint_label,successes,n,rate,wilson95_low,wilson95_high,criterion
+bc,31,40,0.775,0.6249690325768998,0.8768390867645927,"stored reached flag; Pi separation plus continuous CN gate, not canonical shell"
+dagger,27,40,0.675,0.5201774618987768,0.799154977682173,"stored reached flag; Pi separation plus continuous CN gate, not canonical shell"
+bc_v2,29,40,0.725,0.5716504419378943,0.8389198375233267,"stored reached flag; Pi separation plus continuous CN gate, not canonical shell"

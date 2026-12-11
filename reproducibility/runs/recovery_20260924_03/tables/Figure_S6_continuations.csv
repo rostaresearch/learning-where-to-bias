@@ -1,0 +1,7 @@
+source,arm,seed,release_time_ps,release_MgP_A,final_MgP_A,final_continuous_CN
+results_protein_mcv/extend_cv1only.json,cv1only,1,56.0,7.470409681425732,5.36342780296112,1.9728190194755153
+results_protein_mcv/extend_cv1only_s2.json,cv1only,2,52.0,7.416233573958588,4.981868639374154,2.9458868716623323
+results_protein_mcv/extend_cv1only_s3.json,cv1only,3,58.0,7.617345761506159,5.376542764664098,1.9722481812805697
+results_protein_mcv/extend_2cv.json,2cv,1,120.0,10.55281394792811,9.80615447046126,1.9838180514761035
+results_protein_mcv/extend_2cv_s2.json,2cv,2,58.0,7.922294294554797,6.98618288601886,2.9528046508403647
+results_protein_mcv/extend_2cv_s3.json,2cv,3,70.0,9.080265393534743,5.585211441204638,2.9360513926667635

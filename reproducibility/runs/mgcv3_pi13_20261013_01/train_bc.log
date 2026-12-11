@@ -1,0 +1,97 @@
+[pi13] env reproducibility\runs\mgcv3_pi13_20261013_01\code\env_protein_mgcv3.py; Pi target 13.5 A, success at >= 13.0 A, max 80 actions
+[env] OpenMM platform: OpenCL
+[env] backbone-restraint atoms: 1398  (loop free: 60)
+[env] running one-time energy minimization...
+[env] initial CV1 (post-min) = 3.29 A
+[demos] loaded 12 cached from reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos.pkl
+[demos] 12 episodes, 540 timesteps, EXPERT success 12/12 = 1.00
+[bc] TransformerAgent(state=11, action=9) params=107347
+[bc] 540 demo timesteps, 80 epochs, batch=64
+  bc epoch  1/80: mse=0.1464
+  bc epoch  2/80: mse=0.0594
+  bc epoch  3/80: mse=0.0482
+  bc epoch  4/80: mse=0.0351
+  bc epoch  5/80: mse=0.0301
+  bc epoch  6/80: mse=0.0261
+  bc epoch  7/80: mse=0.0242
+  bc epoch  8/80: mse=0.0264
+  bc epoch  9/80: mse=0.0222
+  bc epoch 10/80: mse=0.0226
+  bc epoch 11/80: mse=0.0213
+  bc epoch 12/80: mse=0.0216
+  bc epoch 13/80: mse=0.0220
+  bc epoch 14/80: mse=0.0221
+  bc epoch 15/80: mse=0.0206
+  bc epoch 16/80: mse=0.0207
+  bc epoch 17/80: mse=0.0231
+  bc epoch 18/80: mse=0.0203
+  bc epoch 19/80: mse=0.0199
+  bc epoch 20/80: mse=0.0213
+  bc epoch 21/80: mse=0.0202
+  bc epoch 22/80: mse=0.0207
+  bc epoch 23/80: mse=0.0203
+  bc epoch 24/80: mse=0.0205
+  bc epoch 25/80: mse=0.0203
+  bc epoch 26/80: mse=0.0207
+  bc epoch 27/80: mse=0.0181
+  bc epoch 28/80: mse=0.0244
+  bc epoch 29/80: mse=0.0194
+  bc epoch 30/80: mse=0.0195
+  bc epoch 31/80: mse=0.0179
+  bc epoch 32/80: mse=0.0173
+  bc epoch 33/80: mse=0.0189
+  bc epoch 34/80: mse=0.0171
+  bc epoch 35/80: mse=0.0205
+  bc epoch 36/80: mse=0.0181
+  bc epoch 37/80: mse=0.0179
+  bc epoch 38/80: mse=0.0168
+  bc epoch 39/80: mse=0.0188
+  bc epoch 40/80: mse=0.0203
+  bc epoch 41/80: mse=0.0177
+  bc epoch 42/80: mse=0.0162
+  bc epoch 43/80: mse=0.0181
+  bc epoch 44/80: mse=0.0217
+  bc epoch 45/80: mse=0.0176
+  bc epoch 46/80: mse=0.0182
+  bc epoch 47/80: mse=0.0194
+  bc epoch 48/80: mse=0.0199
+  bc epoch 49/80: mse=0.0178
+  bc epoch 50/80: mse=0.0174
+  bc epoch 51/80: mse=0.0166
+  bc epoch 52/80: mse=0.0178
+  bc epoch 53/80: mse=0.0168
+  bc epoch 54/80: mse=0.0174
+  bc epoch 55/80: mse=0.0165
+  bc epoch 56/80: mse=0.0160
+  bc epoch 57/80: mse=0.0153
+  bc epoch 58/80: mse=0.0167
+  bc epoch 59/80: mse=0.0176
+  bc epoch 60/80: mse=0.0180
+  bc epoch 61/80: mse=0.0156
+  bc epoch 62/80: mse=0.0175
+  bc epoch 63/80: mse=0.0209
+  bc epoch 64/80: mse=0.0197
+  bc epoch 65/80: mse=0.0172
+  bc epoch 66/80: mse=0.0173
+  bc epoch 67/80: mse=0.0150
+  bc epoch 68/80: mse=0.0148
+  bc epoch 69/80: mse=0.0151
+  bc epoch 70/80: mse=0.0178
+  bc epoch 71/80: mse=0.0167
+  bc epoch 72/80: mse=0.0167
+  bc epoch 73/80: mse=0.0184
+  bc epoch 74/80: mse=0.0150
+  bc epoch 75/80: mse=0.0144
+  bc epoch 76/80: mse=0.0142
+  bc epoch 77/80: mse=0.0141
+  bc epoch 78/80: mse=0.0142
+  bc epoch 79/80: mse=0.0141
+  bc epoch 80/80: mse=0.0131
+[bc] saved checkpoint -> reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\transformer_bc.pt
+[eval] 0 greedy policy episodes...
+
+================ RESULT ================
+  EXPERT success (demos)  : 12/12 = 1.00
+  POLICY success (greedy) : 0/0 = 0.00
+  target: CV1>= 12.9 A AND GDP shell (no alpha, one beta) AND Thr35>= 3.5 A AND water CN>= 3.5
+  checkpoint: reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\transformer_bc.pt

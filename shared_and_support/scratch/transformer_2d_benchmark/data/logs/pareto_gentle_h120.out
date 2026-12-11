@@ -1,0 +1,39 @@
+grid N=40, states=1600, kBT=2.494 kJ/mol
+unbiased MFPT(A->B) = 6.223e+11 (rate-matrix time units)
+
+input: eval_gentle_h120.json
+20 reached episodes (of 20)
+
+seed reach_steps    speedup  Omega_J  D_edge  rho_q
+   0       21200    2.3e+07    0.519   0.644  0.904
+   1        9600   2.69e+05    0.509   0.545  0.905
+   2       14400   5.63e+04    0.427   0.606  0.856
+   3       10800   2.28e+05    0.445   0.537  0.860
+   4       15600   1.13e+05    0.304   0.588  0.642
+   5       14000   8.89e+06    0.677   0.485  0.854
+   6        6800   2.47e+05    0.655   0.520  0.949
+   7       12400   6.15e+05    0.468   0.601  0.879
+   8       11200   6.36e+05    0.549   0.548  0.916
+   9        9200   7.02e+04    0.461   0.514  0.853
+  10       19600   1.13e+08    0.510   0.658  0.602
+  11       12400   2.61e+04    0.360   0.344  0.854
+  12       12000   7.66e+04    0.276   0.579  0.822
+  13       16400   8.97e+03    0.414   0.636  0.856
+  14       14000   2.38e+07    0.532   0.556  0.776
+  15       10000   5.11e+04    0.520   0.521  0.963
+  16       14800   9.47e+03    0.272   0.632  0.848
+  17        6800   7.52e+04    0.545   0.549  0.977
+  18       10400   8.19e+04    0.397   0.552  0.859
+  19       11200   6.68e+05    0.701   0.549  0.895
+
+=== Transformer summary (n=20 reached) ===
+  reaching time : median 12200  [6800, 21200] MD steps
+  speedup       : median 1.71e+05  (geomean 3.06e+05)
+  Omega_J       : 0.477 +/- 0.118
+  D_edge        : 0.558 +/- 0.068
+  rho_committor : 0.854 +/- 0.090
+
+  JCTC MFPT-optimal benchmark:  Omega_J=0.67  D_edge=0.35  speedup~2.4e4
+  (Omega_J higher = better route preservation; D_edge lower = better)
+
+wrote transformer_pareto_2d_summary.json

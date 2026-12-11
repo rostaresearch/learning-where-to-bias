@@ -1,0 +1,38 @@
+[
+  {
+    "amp": 8,
+    "freq": 5000,
+    "reach_rate": 1.0,
+    "honest_mfpt": 33494.0,
+    "median_reached": 34264.0,
+    "peak_bias_kJ": 48.04646904101131,
+    "n_hills_median": 7.5
+  },
+  {
+    "amp": 8,
+    "freq": 400,
+    "reach_rate": 1.0,
+    "honest_mfpt": 4502.8,
+    "median_reached": 4845.0,
+    "peak_bias_kJ": 62.17919497430792,
+    "n_hills_median": 12.5
+  },
+  {
+    "amp": 20,
+    "freq": 5000,
+    "reach_rate": 1.0,
+    "honest_mfpt": 12502.0,
+    "median_reached": 12650.5,
+    "peak_bias_kJ": 59.38392502606453,
+    "n_hills_median": 3.0
+  },
+  {
+    "amp": 20,
+    "freq": 400,
+    "reach_rate": 1.0,
+    "honest_mfpt": 2327.4,
+    "median_reached": 2465.0,
+    "peak_bias_kJ": 75.07345563973381,
+    "n_hills_median": 7.0
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "title": "Transformer adaptive-biasing on the 1D analytical benchmark: reaching time REPORTED WITH BIAS BUDGET",
+  "generated": "2026-07-15",
+  "fairness_note": "Reaching time is meaningless without the amount of bias used to achieve it. Every method below is quoted with its peak bias (max_x V) and integrated bias. The MFPT-optimal bias peaks at exactly the FES depth (37.9 kJ/mol) = the MINIMUM that removes the barrier. The Transformer's accumulated bias peaks ABOVE that (56-74 kJ/mol), so it reaches faster by OVER-biasing, not by being more efficient. We therefore do NOT claim the Transformer 'beats' MFPT-opt.",
+  "benchmark": {
+    "surface": "surface_1d.py = DHAM1D manuscript multiwell FES (corrected negative wells), domain x in [0, 2pi]",
+    "start": 2.0, "target": 5.2, "target_radius": 0.2,
+    "kBT_kJ_per_mol": 2.494,
+    "integrator": "Langevin: mass 12 amu, friction 1/ps, T 300 K, dt 2 fs (manuscript)",
+    "fes_depth_kJ": 37.9,
+    "note": "START x=2.0 sits on the barrier top separating a deep left trap (~15 kBT) from the path to target -> genuine rare event."
+  },
+  "validation": {
+    "rate_matrix_unbiased_mfpt": 3.254e5,
+    "manuscript_oracle_unbiased_mfpt": 323604.0,
+    "env_mfpt_opt_median_steps": 19428,
+    "manuscript_mfpt_opt_empirical_steps": 19600,
+    "note": "rate-matrix unbiased MFPT matches the manuscript oracle to 0.5%; env MFPT-opt median reaching time matches the manuscript empirical MFPT-opt."
+  },
+  "why_no_pathway_metric": "In 1D there is a single reaction coordinate, so there is no reactive route to preserve (2D Omega_J/D_edge undefined). The only figure of merit is reaching time -- which must be paired with the bias budget to be fair.",
+  "reaching_times_with_bias_budget": {
+    "_units": "MFPT in env MD steps (mass 12, dt 2 fs); honest restart-MFPT = mean_reached + (1-p)/p*cap. peak_bias_kJ = max_x V(x); integ_bias = integral V dx. All in one env -> comparable.",
+    "unbiased":           {"reach_rate": 0.07, "mfpt_steps": 3.70e7, "peak_bias_kJ": 0.0,  "integ_bias": 0,   "confidence": "low (3/40 reached; anchor only)"},
+    "metaD_c0.5":         {"reach_rate": 0.85, "mfpt_steps": 1.369e6,"peak_bias_kJ": 18.9, "integ_bias": 52},
+    "metaD_c0.75":        {"reach_rate": 1.00, "mfpt_steps": 93553,  "peak_bias_kJ": 28.4, "integ_bias": 78},
+    "mfpt_opt_c1":        {"reach_rate": 1.00, "mfpt_steps": 32087, "median": 19428, "peak_bias_kJ": 37.9, "integ_bias": 104,
+                           "note": "V=-F: peak bias = FES depth = MINIMUM to flatten the barrier; equilibrium-preserving (reweightable)."},
+    "transformer_gentle": {"reach_rate": 0.95, "mfpt_steps": 8547, "median_reached": 6800, "amp_ceiling": 8,
+                           "n_hills_median": 17, "peak_bias_kJ": 74.1, "integ_bias": 94,
+                           "flag": "peak bias 74 kJ = ~2x MFPT-opt; reaches by over-biasing. Non-equilibrium (driven)."},
+    "transformer_orig":   {"reach_rate": 1.00, "mfpt_steps": 3500, "median_reached": 3400, "amp_ceiling": 20,
+                           "n_hills_median": 8, "peak_bias_kJ": 56.2, "integ_bias": 129,
+                           "flag": "peak bias 56 kJ = ~1.5x MFPT-opt; reaches by over-biasing. Non-equilibrium (driven)."}
+  },
+  "rate_matrix_reference_speedups_static_only": {
+    "_note": "exact static-landscape MFPT speedups (valid ONLY for the static biases, not the sequentially-deposited policy).",
+    "unbiased": 1, "metaD_c0.25": 33.2, "metaD_c0.5": 913, "metaD_c0.75": 1.38e4, "mfpt_opt_c1": 3.37e4,
+    "manuscript_optimized_20gaussian_oracle": 63832
+  },
+  "matched_budget_experiment": {
+    "question": "At the MFPT-optimal bias budget (~38 kJ peak), is the learned DIRECTED bias faster than MFPT-opt, or does it just win by over-biasing?",
+    "method": "swept per-hill/ceiling amplitude a in {2,3,4,6,8,12,20}, BC-only h120; measured accumulated peak bias, reach rate, honest MFPT per policy.",
+    "curve": {
+      "a2":  {"peak_bias_kJ": 64.3, "n_hills": 50, "reach": 0.95, "mfpt": 21411},
+      "a4":  {"peak_bias_kJ": 69.6, "n_hills": 24, "reach": 1.00, "mfpt": 9340},
+      "a8":  {"peak_bias_kJ": 79.1, "n_hills": 14, "reach": 1.00, "mfpt": 5680},
+      "a12": {"peak_bias_kJ": 48.6, "n_hills": 8,  "reach": 1.00, "mfpt": 3740},
+      "a20": {"peak_bias_kJ": 39.6, "n_hills": 4,  "reach": 0.90, "mfpt": 7644}
+    },
+    "answer": "At MATCHED budget the directed policy reaches ~4x faster than the CONVERGED STATIC V=-F (7,644 vs 32,087 steps). IMPORTANT: V=-F is equilibrium FLATTENING, NOT the true MFPT-minimizing bias -- see 'update_frequency_and_placement', where an ITERATIVE MFPT-opt with optimal directed placement reaches FASTER than the RL. So this ~4x is vs a weak MFPT-opt proxy; the policy does NOT beat the real MFPT-opt.",
+    "mechanism_insight": "Counterintuitively, FEWER STRONG hills deposit LESS total bias: a strong per-hill amp escapes the trap fast (few actions -> few hills -> little stacking), while a weak per-hill cap makes the particle linger and stack many hills into a taller wall. The minimum achievable peak bias (~40 kJ) is at amp=20, not at low amp. 'Gentle' per-hill caps paradoxically deposit MORE total bias.",
+    "caveats": [
+      "100% reliability at the exact floor is not free: the leanest matched point (amp=20) reaches only 90%; a 100%-reliable policy needs ~28% more bias (amp=12, peak 48.6 kJ, MFPT 3,740).",
+      "The matched point is a single BC seed (90% reach, noisy); the ~4x ratio has run-to-run variance, but the qualitative dominance (policy faster than MFPT-opt across the whole budget range) is robust.",
+      "The policy bias is NON-EQUILIBRIUM (directed push) -> reaching-time-optimal, NOT reweightable. MFPT-opt is slower but recovers the free energy. Different deliverables."
+    ]
+  },
+  "update_frequency_and_placement": {
+    "question": "Two more fairness axes matched to the RL: (i) how OFTEN the bias is updated (RL every 400 steps vs manuscript metaD/MFPT every 5000), and (ii) WHERE each hill goes. All three placement strategies run as ITERATIVE bias-deposition in the SAME env, same amplitude, same cadence.",
+    "placement_strategies": {
+      "metaD": "deposit AT the current particle position (fill-the-well, undirected, MODEL-FREE)",
+      "MFPT_opt": "deposit where it most reduces the EXACT absorbing MFPT to target (optimal, directed, REQUIRES the rate-matrix/FES model)",
+      "RL": "deposit BEHIND the particle per the learned policy (directed, MODEL-FREE)"
+    },
+    "matched_table_honest_mfpt_peakkJ": {
+      "amp8_freq5000":  {"MFPT_opt": "33494 (48)", "metaD": "49893 (72)", "RL": "n/a (RL is freq400)"},
+      "amp8_freq400":   {"MFPT_opt": "4503 (62)",  "metaD": "6720 (109)", "RL": "5680 (79)"},
+      "amp20_freq5000": {"MFPT_opt": "12502 (59)", "metaD": "26024 (85)", "RL": "n/a"},
+      "amp20_freq400":  {"MFPT_opt": "2327 (75)",  "metaD": "10407 (147)","RL": "7644 (40)"}
+    },
+    "converged_static_V_minus_F": {"mfpt": 32087, "peak_bias_kJ": 38,
+      "note": "what earlier drafts called 'MFPT-opt'; it is equilibrium FLATTENING (converged metaD), NOT MFPT-minimizing -- it undersold the true MFPT-opt by ~10x."},
+    "frequency_effect": "Matching the RL cadence (400 vs 5000) speeds EVERY method up ~5-7x (MFPT-opt 5.4-7.4x, metaD 2.5-7.4x). The manuscript's 5000-step cadence understated all reaching times; cadence must be matched for a fair comparison.",
+    "placement_ordering": "At matched cadence+amplitude the reaching-time ordering is EXACT MFPT-opt (fastest) >~ RL > metaD (e.g. amp20/freq400: 2,327 vs 7,644 vs 10,407 steps). Optimal directed placement beats the learned policy beats at-particle metaD.",
+    "the_RL_value_proposition": "The RL does NOT beat exact MFPT-opt -- but MFPT-opt REQUIRES the rate-matrix/FES model to place each hill, which is unavailable online for a real protein. The RL recovers near-MFPT-opt directed placement (within ~1.2-3x) MODEL-FREE, and far better than the other model-free option (at-particle metaD). That -- not beating MFPT-opt -- is the honest pitch.",
+    "caveats": ["compared to STANDARD (non-tempered) metaD (well-tempered would be leaner).",
+                "MFPT-opt and metaD are equilibrium/reweightable; the RL bias is not.",
+                "n=20-scale numbers; ratios have run-to-run variance."]
+  },
+  "headline_findings": [
+    "HONEST ORDERING at matched cadence+amplitude: EXACT MFPT-opt (fastest) >~ RL (learned) > metaD (at-particle). amp20/freq400: MFPT-opt 2,327 vs RL 7,644 vs metaD 10,407 steps. The RL does NOT beat true MFPT-opt.",
+    "CORRECTION to an earlier draft: the '~4x faster than MFPT-opt' claim compared the RL to the CONVERGED STATIC V=-F (32,087 steps) -- equilibrium FLATTENING, not MFPT-minimizing. The REAL iterative MFPT-opt (optimal directed placement) reaches FASTER than the RL. V=-F was a weak proxy that undersold MFPT-opt ~10x.",
+    "THE RL'S ACTUAL VALUE = MODEL-FREE. Exact MFPT-opt needs the rate-matrix/FES model to place each hill optimally (unavailable online for a real protein). The RL recovers near-MFPT-opt directed placement (within ~1.2-3x) with NO model, and is far better than the other model-free option (at-particle metaD).",
+    "UPDATE FREQUENCY dominates all methods: matching the RL cadence (400 vs 5000) speeds every method up ~5-7x. The manuscript's 5000-step cadence understated all reaching times; cadence must be matched for any fair comparison.",
+    "Aggressive vs gentle default policies (same env): orig 3,500 @100% vs gentle 8,547 @95%. In 1D (no pathway) aggressive wins -- the amp cap is a pathway-preservation tool with no 1D benefit, inverting the 2D story."
+  ]
+}

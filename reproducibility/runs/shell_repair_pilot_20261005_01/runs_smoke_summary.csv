@@ -1,0 +1,3 @@
+run,arm,start,seed,status,formation_full,formation_local,off_full_fraction,off_local_fraction,off_composition_fraction,persistence_full,persistence_local,final_full,final_waters,final_MgP_A,final_Mg_disp_A,final_GDP_RMSD_A,late_signature,late_signature_share,max_bias_force,max_total_force,water_list_violation,force_check_rel
+EW_learned_0_s1,EW,learned_0,1,completed,False,False,0.0,0.0,0.0,False,False,False,3,8.23,0.79,0.92,"GDP167:O1B,SER17:OG,THR35:OG1,W,W,W",1.0,706.9,6141.9,0,4.388899615945182e-06
+P_learned_0_s1,P,learned_0,1,completed,False,False,0.0,0.0,0.0,False,False,False,4,10.18,1.54,1.15,"GDP167:O1A,SER17:OG,W,W,W,W",1.0,722.8,6141.9,0,2.2789812024226331e-07

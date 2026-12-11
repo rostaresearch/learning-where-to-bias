@@ -1,0 +1,19 @@
+[BC_s5005 -> 13.0] start Mg-P 10.40 A, waters 4, canonical True
+   end of push: Mg-P 13.68 A, waters 4, canonical True
+   release 500 ps: Mg-P median 11.8 A (last 100 ps 11.2), first shell 1.00, local gate 1.00, 96 min
+[DAgger_s5000 -> 13.0] start Mg-P 10.33 A, waters 4, canonical True
+   end of push: Mg-P 12.97 A, waters 4, canonical True
+   release 500 ps: Mg-P median 11.9 A (last 100 ps 11.8), first shell 1.00, local gate 1.00, 96 min
+[BC_s5005 -> 15.0] start Mg-P 10.40 A, waters 4, canonical True
+   end of push: Mg-P 15.16 A, waters 4, canonical True
+   release 500 ps: Mg-P median 15.4 A (last 100 ps 15.1), first shell 1.00, local gate 1.00, 95 min
+[DAgger_s5000 -> 15.0] start Mg-P 10.33 A, waters 4, canonical True
+   end of push: Mg-P 14.85 A, waters 4, canonical True
+   release 500 ps: Mg-P median 11.4 A (last 100 ps 11.3), first shell 1.00, local gate 1.00, 96 min
+[BC_s5005 -> hold] start Mg-P 10.40 A, waters 4, canonical True
+   end of push: Mg-P 10.36 A, waters 4, canonical True
+   release 500 ps: Mg-P median 7.6 A (last 100 ps 7.4), first shell 1.00, local gate 0.67, 95 min
+[DAgger_s5000 -> hold] start Mg-P 10.33 A, waters 4, canonical True
+   end of push: Mg-P 10.18 A, waters 4, canonical True
+   release 500 ps: Mg-P median 7.0 A (last 100 ps 6.8), first shell 1.00, local gate 0.05, 95 min
+ALL DONE

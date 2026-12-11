@@ -1,0 +1,19 @@
+{
+  "agent": "transformer",
+  "arch": "v1",
+  "seed_demos": 1,
+  "seed_bc_epochs": 20,
+  "iters": 1,
+  "episodes_per_iter": 1,
+  "retrain_epochs": 30,
+  "eval_episodes": 1,
+  "lr": 0.001,
+  "seed": 0,
+  "tag": "smoke",
+  "out_dir": "results_protein_mcv",
+  "action_jitter": 0.05,
+  "propagation_steps": 400,
+  "dcdfreq": 40,
+  "max_actions": 3,
+  "checkpoint": null
+}

@@ -1,0 +1,4 @@
+comparison,mean_difference,bootstrap95_low,bootstrap95_high,resampling_unit,multiplicity
+mlp minus tf_v1,0.04833333333333323,0.011666666666666714,0.08500000000000008,training seed; independent resampling across architectures,unadjusted exploratory intervals; not equivalence tests
+mlp minus tf_v2,0.012499999999999956,-0.021666666666666612,0.04583333333333339,training seed; independent resampling across architectures,unadjusted exploratory intervals; not equivalence tests
+tf_v1 minus tf_v2,-0.03583333333333327,-0.06916666666666671,-0.0016666666666664831,training seed; independent resampling across architectures,unadjusted exploratory intervals; not equivalence tests

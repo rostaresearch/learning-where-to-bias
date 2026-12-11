@@ -1,0 +1,11 @@
+{
+  "system_build": "passed",
+  "input_files_rehashed": 66,
+  "changed_sources": [],
+  "coordinate_atom_order": "all names match after OpenMM normalization; seven explicitly recorded phosphate residue aliases",
+  "mass_and_Hbond_constraints": "passed",
+  "terminal_beta_connectivity": "passed",
+  "historical_runtime_verified": false,
+  "T02_complete": false,
+  "MD_launched": false
+}

@@ -1,0 +1,14 @@
+{
+  "agent": "transformer",
+  "seed_demos": 60,
+  "seed_bc_epochs": 80,
+  "iters": 0,
+  "episodes_per_iter": 25,
+  "retrain_epochs": 15,
+  "eval_episodes": 20,
+  "lr": 0.001,
+  "seed": 0,
+  "tag": "gentle_h120",
+  "out_dir": "results",
+  "action_jitter": 0.05
+}

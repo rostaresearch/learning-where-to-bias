@@ -1,0 +1,134 @@
+{
+  "grid_N": 400,
+  "kBT_kJ": 2.494338785445972,
+  "unbiased_mfpt": 325431.2043488407,
+  "start": 2.0,
+  "target": 5.2,
+  "target_radius": 0.2,
+  "n_reached": 19,
+  "n_seeds": 20,
+  "reach_rate": 0.95,
+  "reaching_md_steps_median": 6800.0,
+  "reaching_md_steps_range": [
+    1600.0,
+    10800.0
+  ],
+  "speedup_median": 53185.89930771544,
+  "speedup_geomean": 396.1784382343688,
+  "per_episode": [
+    {
+      "seed": 0,
+      "reach_steps": 6800,
+      "n_hills": 17,
+      "speedup": 125278.60787728122
+    },
+    {
+      "seed": 1,
+      "reach_steps": 8800,
+      "n_hills": 22,
+      "speedup": 124150.91157873927
+    },
+    {
+      "seed": 2,
+      "reach_steps": 6800,
+      "n_hills": 17,
+      "speedup": 228620.78504502922
+    },
+    {
+      "seed": 3,
+      "reach_steps": 8800,
+      "n_hills": 22,
+      "speedup": 334007.0487084527
+    },
+    {
+      "seed": 4,
+      "reach_steps": 6800,
+      "n_hills": 17,
+      "speedup": 103888.06654717695
+    },
+    {
+      "seed": 5,
+      "reach_steps": 1600,
+      "n_hills": 4,
+      "speedup": 0.2101032061659089
+    },
+    {
+      "seed": 6,
+      "reach_steps": 6800,
+      "n_hills": 17,
+      "speedup": 133624.8040624015
+    },
+    {
+      "seed": 8,
+      "reach_steps": 2400,
+      "n_hills": 6,
+      "speedup": 0.33047036130250723
+    },
+    {
+      "seed": 9,
+      "reach_steps": 9200,
+      "n_hills": 23,
+      "speedup": 4178.098993725578
+    },
+    {
+      "seed": 10,
+      "reach_steps": 2400,
+      "n_hills": 6,
+      "speedup": 0.34440027758246516
+    },
+    {
+      "seed": 11,
+      "reach_steps": 4400,
+      "n_hills": 11,
+      "speedup": 0.0012307505430111372
+    },
+    {
+      "seed": 12,
+      "reach_steps": 1600,
+      "n_hills": 4,
+      "speedup": 0.4703524394974091
+    },
+    {
+      "seed": 13,
+      "reach_steps": 3200,
+      "n_hills": 8,
+      "speedup": 0.0007837011800950732
+    },
+    {
+      "seed": 14,
+      "reach_steps": 2800,
+      "n_hills": 7,
+      "speedup": 0.0098059515513568
+    },
+    {
+      "seed": 15,
+      "reach_steps": 10800,
+      "n_hills": 27,
+      "speedup": 53185.89930771544
+    },
+    {
+      "seed": 16,
+      "reach_steps": 7600,
+      "n_hills": 19,
+      "speedup": 74390.69176573398
+    },
+    {
+      "seed": 17,
+      "reach_steps": 7200,
+      "n_hills": 18,
+      "speedup": 162511.01576027813
+    },
+    {
+      "seed": 18,
+      "reach_steps": 8000,
+      "n_hills": 20,
+      "speedup": 36804.61111377865
+    },
+    {
+      "seed": 19,
+      "reach_steps": 8400,
+      "n_hills": 21,
+      "speedup": 132078.98416053454
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[env] OpenMM platform: CUDA
+[env] backbone-restraint atoms: 1398  (loop free: 60)
+[env] running one-time energy minimization...
+[env] initial CV1 (post-min) = 3.31 A
+[pathway] checkpoints/transformer_mgcv_bc.pt n=15 cols=['cv1_MgP', 'cv2_MgO3B', 'cn_water', 'd_MgThr35', 'd_MgO2B', 'd_MgSer17']
+  ep 0 seed 40000: reached=True T=45 cv1=9.46 cv2=5.54 cn=2.97 thr35=2.70
+  ep 1 seed 40001: reached=True T=33 cv1=8.36 cv2=4.91 cn=2.90 thr35=1.95
+  ep 2 seed 40002: reached=True T=35 cv1=7.83 cv2=5.12 cn=2.96 thr35=2.06
+  ep 3 seed 40003: reached=True T=45 cv1=9.33 cv2=6.79 cn=2.97 thr35=2.09
+  ep 4 seed 40004: reached=True T=35 cv1=9.54 cv2=5.50 cn=2.93 thr35=1.98
+  ep 5 seed 40005: reached=True T=28 cv1=7.53 cv2=4.73 cn=2.98 thr35=3.37
+  ep 6 seed 40006: reached=True T=35 cv1=8.68 cv2=4.98 cn=2.82 thr35=1.93
+  ep 7 seed 40007: reached=True T=36 cv1=9.68 cv2=6.41 cn=2.98 thr35=2.02
+  ep 8 seed 40008: reached=True T=41 cv1=10.75 cv2=5.49 cn=2.95 thr35=2.17
+  ep 9 seed 40009: reached=True T=28 cv1=7.74 cv2=5.34 cn=2.97 thr35=2.27
+  ep 10 seed 40010: reached=False T=61 cv1=12.27 cv2=6.27 cn=2.06 thr35=2.03
+  ep 11 seed 40011: reached=True T=29 cv1=7.71 cv2=4.79 cn=2.95 thr35=2.00
+  ep 12 seed 40012: reached=True T=35 cv1=8.04 cv2=5.40 cn=2.96 thr35=1.84
+  ep 13 seed 40013: reached=True T=43 cv1=9.29 cv2=5.70 cn=3.96 thr35=1.98
+  ep 14 seed 40014: reached=True T=51 cv1=11.35 cv2=5.78 cn=2.95 thr35=2.15
+[pathway] 14/15 reached -> mgcv_pathway/out

@@ -1,0 +1,273 @@
+{
+  "scope": "Current local model rebuilt with installed OpenMM; not recovered historical runtime, equilibrium validation, or production rerun.",
+  "openmm_version": "8.6.1",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "input_root_override_for_this_audit": "src",
+  "caller_PROTEIN_INPUT_ROOT": null,
+  "n_atoms": 100027,
+  "n_PSF_NBOND_entries": 99902,
+  "n_OpenMM_topology_bonds": 69238,
+  "n_waters": 30664,
+  "net_charge_e": 1.394717674685353e-15,
+  "Pi_charge_e": -0.9999999999999999,
+  "Pi_hydrogens": [
+    "H2",
+    "H1"
+  ],
+  "Pi_protonated_oxygen_atoms": [
+    "HETC:169:H2PO4:O1",
+    "HETC:169:H2PO4:O4"
+  ],
+  "terminal_beta_candidates": [
+    {
+      "index0": 7837,
+      "atom": "O1B",
+      "atom_type": "ON3",
+      "charge_e": -0.9
+    },
+    {
+      "index0": 7838,
+      "atom": "O2B",
+      "atom_type": "ON3",
+      "charge_e": -0.9
+    },
+    {
+      "index0": 7839,
+      "atom": "O3B",
+      "atom_type": "ON3",
+      "charge_e": -0.9
+    }
+  ],
+  "beta_equivalence_scope": "Same terminal-PB topology, type and charge; no assumption of geometric equivalence in the protein environment.",
+  "Mg_LJ": {
+    "atom_type": "MG",
+    "CHARMM_epsilon_kcal_mol": -0.015,
+    "CHARMM_Rmin_half_A": 1.185,
+    "epsilon14_kcal_mol": -0.015,
+    "Rmin_half14_A": 1.185,
+    "nbfix_by_partner": {}
+  },
+  "Mg_NBFIX_entries": [],
+  "PDB_PSF_aliases": [
+    {
+      "index0": 7840,
+      "PSF_residue": "H2PO4",
+      "PDB_residue": "H2PO"
+    },
+    {
+      "index0": 7841,
+      "PSF_residue": "H2PO4",
+      "PDB_residue": "H2PO"
+    },
+    {
+      "index0": 7842,
+      "PSF_residue": "H2PO4",
+      "PDB_residue": "H2PO"
+    },
+    {
+      "index0": 7843,
+      "PSF_residue": "H2PO4",
+      "PDB_residue": "H2PO"
+    },
+    {
+      "index0": 7844,
+      "PSF_residue": "H2PO4",
+      "PDB_residue": "H2PO"
+    },
+    {
+      "index0": 7845,
+      "PSF_residue": "H2PO4",
+      "PDB_residue": "H2PO"
+    },
+    {
+      "index0": 7846,
+      "PSF_residue": "H2PO4",
+      "PDB_residue": "H2PO"
+    }
+  ],
+  "createSystem_defaults_in_current_OpenMM": {
+    "nonbondedMethod": "NoCutoff",
+    "nonbondedCutoff": "1.0 nm",
+    "switchDistance": "0.0 nm",
+    "constraints": "None",
+    "rigidWater": "True",
+    "implicitSolvent": "None",
+    "implicitSolventKappa": "None",
+    "implicitSolventSaltConc": "0.0 mol/L",
+    "temperature": "298.15 K",
+    "soluteDielectric": "1.0",
+    "solventDielectric": "78.5",
+    "removeCMMotion": "True",
+    "hydrogenMass": "None",
+    "ewaldErrorTolerance": "0.0005",
+    "flexibleConstraints": "True",
+    "verbose": "False",
+    "sasaMethod": "Unspecified",
+    "gbsaModel": "Unspecified",
+    "drudeMass": "0.4 Da"
+  },
+  "n_constraints": 95928,
+  "all_H_involving_PSF_pairs_constrained": true,
+  "n_XH_bonds": 65264,
+  "n_water_HH_pairs": 30664,
+  "constraint_note": "CHARMM water H-H entries in PSF NBOND encode water geometry; they are not covalent H-H bonds. X-H plus water H-H constraints counted separately.",
+  "mass_max_difference_from_PSF_Da": 0.0,
+  "n_backbone_restraints": 1398,
+  "n_loop_backbone_atoms_freed": 60,
+  "freed_loop_residues": [
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64",
+    "65"
+  ],
+  "restraint_energy": "U = k |r-r0|^2; k=418.4 kJ mol^-1 nm^-2; conventional 1/2 K form has K=836.8 kJ mol^-1 nm^-2.",
+  "temperature_K": 300.0,
+  "friction_per_ps": 1.0,
+  "step_ps": 0.002,
+  "box_edges_nm": [
+    10.1,
+    10.1,
+    10.1
+  ],
+  "initial_coordinate_shift_nm": [
+    5.055137954752217,
+    5.059395655173102,
+    5.054743430273825
+  ],
+  "ensemble_implementation": "Fixed box, no barostat in constructed System",
+  "integrator_constraint_tolerance": 1e-05,
+  "integrator_default_RNG_seed": 0,
+  "legacy_custom_bond_uses_PBC": false,
+  "legacy_custom_restraint_uses_PBC": false,
+  "forces": [
+    {
+      "index": 0,
+      "class": "HarmonicBondForce",
+      "uses_PBC": false
+    },
+    {
+      "index": 1,
+      "class": "HarmonicAngleForce",
+      "uses_PBC": false
+    },
+    {
+      "index": 2,
+      "class": "HarmonicBondForce",
+      "uses_PBC": false
+    },
+    {
+      "index": 3,
+      "class": "PeriodicTorsionForce",
+      "uses_PBC": false
+    },
+    {
+      "index": 4,
+      "class": "CustomTorsionForce",
+      "uses_PBC": false,
+      "EnergyFunction": "k*min(dtheta, 2*pi-dtheta)^2; dtheta = abs(theta-theta0);pi = 3.141593;"
+    },
+    {
+      "index": 5,
+      "class": "CMAPTorsionForce",
+      "uses_PBC": false
+    },
+    {
+      "index": 6,
+      "class": "NonbondedForce",
+      "uses_PBC": true,
+      "NonbondedMethod": "4",
+      "CutoffDistance": "1.0 nm",
+      "SwitchingDistance": "0.9 nm",
+      "UseSwitchingFunction": "True",
+      "EwaldErrorTolerance": "0.0005",
+      "UseDispersionCorrection": "False",
+      "NumParticles": "100027",
+      "NumExceptions": "134904"
+    },
+    {
+      "index": 7,
+      "class": "CustomNonbondedForce",
+      "uses_PBC": true,
+      "EnergyFunction": "(a/r6)^2-b/r6; r6=r^6;a=acoef(type1, type2);b=bcoef(type1, type2)",
+      "NonbondedMethod": "2",
+      "CutoffDistance": "1.0 nm",
+      "SwitchingDistance": "0.9 nm",
+      "UseSwitchingFunction": "True",
+      "UseLongRangeCorrection": "False",
+      "NumParticles": "100027"
+    },
+    {
+      "index": 8,
+      "class": "CMMotionRemover",
+      "uses_PBC": false
+    },
+    {
+      "index": 9,
+      "class": "CustomExternalForce",
+      "uses_PBC": false,
+      "EnergyFunction": "k*((x-x0)^2 + (y-y0)^2 + (z-z0)^2)",
+      "NumParticles": "1398"
+    }
+  ],
+  "restart_MgP_A": 3.3213197678031547,
+  "restart_donors_2p6A": [
+    "PROA:17:SER:OG",
+    "PROA:35:THR:OG1",
+    "HETB:167:GDP:O2B",
+    "HETC:169:H2PO4:O2",
+    "WATA:1:TIP3:OH2",
+    "WATA:8:TIP3:OH2"
+  ],
+  "restart_water_donors_2p6A": 2,
+  "legacy_step_edge_cases": [
+    {
+      "requested": 1000,
+      "frequency": 40,
+      "actual": 1000
+    },
+    {
+      "requested": 5000,
+      "frequency": 40,
+      "actual": 5000
+    },
+    {
+      "requested": 1001,
+      "frequency": 40,
+      "actual": 1000
+    },
+    {
+      "requested": 20,
+      "frequency": 40,
+      "actual": 40
+    },
+    {
+      "requested": 0,
+      "frequency": 40,
+      "actual": 40
+    }
+  ],
+  "not_performed": [
+    "Context creation",
+    "energy minimization",
+    "force/dynamics stability tests",
+    "MD",
+    "canonical GDP reference preparation",
+    "historical 100-ns rebuild"
+  ]
+}

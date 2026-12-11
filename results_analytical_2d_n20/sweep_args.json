@@ -1,0 +1,18 @@
+{
+  "seeds": 20,
+  "seed_start": 0,
+  "methods": [
+    "mlp",
+    "tf_v1",
+    "tf_v2"
+  ],
+  "iters": 8,
+  "seed_demos": 80,
+  "seed_bc_epochs": 80,
+  "episodes_per_iter": 20,
+  "retrain_epochs": 15,
+  "eval_episodes": 60,
+  "action_jitter": 0.05,
+  "lr": 0.001,
+  "out_dir": "results_analytical_2d_n20"
+}

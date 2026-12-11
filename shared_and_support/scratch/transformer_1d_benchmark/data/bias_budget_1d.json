@@ -1,0 +1,46 @@
+{
+  "fes_depth_kJ": 37.85682366515615,
+  "static": {
+    "metaD.5": {
+      "c": 0.5,
+      "peak_bias_kJ": 18.928411832578075,
+      "integ_bias": 51.940932027528234
+    },
+    "metaD.75": {
+      "c": 0.75,
+      "peak_bias_kJ": 28.39261774886711,
+      "integ_bias": 77.91139804129236
+    },
+    "MFPT-opt": {
+      "c": 1.0,
+      "peak_bias_kJ": 37.85682366515615,
+      "integ_bias": 103.88186405505647
+    }
+  },
+  "transformer": {
+    "1d_gentle_h120": {
+      "amp_ceiling": 8.0,
+      "n_hills_median": 17.0,
+      "per_hill_amp_max": 7.402144432067871,
+      "peak_bias_kJ_median": 74.06788557714103,
+      "peak_bias_kJ_range": [
+        12.793886261754686,
+        87.36880458939409
+      ],
+      "integ_bias_median": 94.07675562919705,
+      "honest_mfpt_steps": 8547
+    },
+    "1d_orig_h120": {
+      "amp_ceiling": 20.0,
+      "n_hills_median": 8.5,
+      "per_hill_amp_max": 13.935770034790039,
+      "peak_bias_kJ_median": 56.17081975663223,
+      "peak_bias_kJ_range": [
+        21.487910060345726,
+        94.20954418047339
+      ],
+      "integ_bias_median": 128.6701043510829,
+      "honest_mfpt_steps": 3500
+    }
+  }
+}

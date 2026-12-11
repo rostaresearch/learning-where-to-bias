@@ -1,0 +1,9 @@
+method,source,amplitude_kJ_mol,deposition_interval_steps,reach_rate,reported_restart_estimator_steps,reported_peak_bias_kJ_mol,uncertainty
+metadynamics,shared_and_support\transformer_1d_benchmark\data\metad_iterative_1d.json,8,5000,1.0,49892.875,72.05013689122413,not recoverable from these aggregate records alone
+metadynamics,shared_and_support\transformer_1d_benchmark\data\metad_iterative_1d.json,8,400,1.0,6719.55,108.63091274503792,not recoverable from these aggregate records alone
+metadynamics,shared_and_support\transformer_1d_benchmark\data\metad_iterative_1d.json,20,5000,1.0,26023.675,85.05813001445067,not recoverable from these aggregate records alone
+metadynamics,shared_and_support\transformer_1d_benchmark\data\metad_iterative_1d.json,20,400,0.975,10407.256410256417,147.31177741117943,not recoverable from these aggregate records alone
+MFPT model optimizer,shared_and_support\transformer_1d_benchmark\data\mfptopt_iterative_1d.json,8,5000,1.0,33494.0,48.04646904101131,not recoverable from these aggregate records alone
+MFPT model optimizer,shared_and_support\transformer_1d_benchmark\data\mfptopt_iterative_1d.json,8,400,1.0,4502.8,62.17919497430792,not recoverable from these aggregate records alone
+MFPT model optimizer,shared_and_support\transformer_1d_benchmark\data\mfptopt_iterative_1d.json,20,5000,1.0,12502.0,59.38392502606453,not recoverable from these aggregate records alone
+MFPT model optimizer,shared_and_support\transformer_1d_benchmark\data\mfptopt_iterative_1d.json,20,400,1.0,2327.4,75.07345563973381,not recoverable from these aggregate records alone

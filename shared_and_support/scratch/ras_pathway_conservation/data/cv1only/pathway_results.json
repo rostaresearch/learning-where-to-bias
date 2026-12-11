@@ -1,0 +1,61 @@
+{
+  "n": 5,
+  "n_reached": 1,
+  "columns": [
+    "cv1_MgP",
+    "cv2_MgO3B",
+    "cn_water",
+    "d_MgThr35",
+    "d_MgO2B",
+    "d_MgSer17"
+  ],
+  "corridor": {
+    "overall_spread_A": 0.6494281237119488,
+    "per_coord_std_A": {
+      "cv1_MgP": 1.1496467774680261,
+      "cv2_MgO3B": 0.6313952084646876,
+      "cn_water": 0.2497878752306584,
+      "d_MgThr35": 0.5668826336844232,
+      "d_MgO2B": 0.0354990147806906,
+      "d_MgSer17": 0.051388581847752926
+    }
+  },
+  "ordering": {
+    "canonical_order": [
+      "water_in",
+      "Pi_out"
+    ],
+    "event_medians": {
+      "Pi_out": {
+        "median_s": 0.8461538461538461,
+        "fired_frac": 1.0
+      },
+      "O3B_release": {
+        "median_s": NaN,
+        "fired_frac": 0.0
+      },
+      "water_in": {
+        "median_s": 0.46153846153846156,
+        "fired_frac": 0.2
+      },
+      "Thr35_off": {
+        "median_s": NaN,
+        "fired_frac": 0.2
+      }
+    },
+    "pairwise_consistency": {
+      "Pi_out<water_in": 0.0,
+      "water_in<Pi_out": 1.0
+    }
+  },
+  "success_vs_failure": {
+    "reached": {
+      "cv1_max_mean": 7.455504417419434,
+      "cn_max_mean": 2.9611589908599854
+    },
+    "failed": {
+      "cv1_max_mean": 11.34106731414795,
+      "cn_max_mean": 1.987642526626587
+    }
+  }
+}

@@ -1,0 +1,155 @@
+[
+  {
+    "document": "Paper A/manuscript_JCIM.docx",
+    "body_index": 64,
+    "caption": "Table 1. Ras\u2013RasGAP performance summary. Upper block: powered evaluation of three checkpoints, 40 seeds each, against the operational partial-product gate d(Mg, P_Pi) \u2265 7.4 \u00c5 and water coordination \u2265 2.8, with 95% Wilson intervals. Lower block: the collective-variable ablation, in which the one-CV condition is the same intervention scheme with the shell-coordinate amplitude set to zero. All intervals are conditional on the single minimized starting structure described in Section 2.5, and the ablation arms are unbalanced by design. Rate is the fraction of episodes meeting that gate. O3B excluded means Mg\u2013O3B > 4.5 \u00c5, at the end of each episode in the upper block and during the path in the lower block; O3B lies outside the first shell in the starting structure (Mg\u2013O3B \u2248 3.4 \u00c5). For the lower block, Fisher's exact test gives p = 6.4 \u00d7 10\u207b\u2075 for O3B exclusion and p = 0.0049 for water entry.",
+    "rows": [
+      [
+        "Condition",
+        "n",
+        "Pi out",
+        "O3B excluded",
+        "Water entry",
+        "Rate (95% CI)"
+      ],
+      [
+        "BC (primary checkpoint)",
+        "40",
+        "40/40",
+        "40/40",
+        "31/40",
+        "0.775 (0.625\u20130.877)"
+      ],
+      [
+        "BC + one DAgger round",
+        "40",
+        "40/40",
+        "40/40",
+        "27/40",
+        "0.675 (0.520\u20130.799)"
+      ],
+      [
+        "BC + overshoot correction",
+        "40",
+        "40/40",
+        "40/40",
+        "29/40",
+        "0.725 (0.572\u20130.839)"
+      ],
+      [
+        "Two CV: Mg\u2013Pi and Mg\u2013O3B",
+        "15",
+        "15/15",
+        "15/15",
+        "14/15",
+        "0.933 (0.702\u20130.988)"
+      ],
+      [
+        "One CV: Mg\u2013Pi only",
+        "5",
+        "5/5",
+        "0/5",
+        "1/5",
+        "0.200 (0.036\u20130.624)"
+      ]
+    ]
+  },
+  {
+    "document": "Paper A/supporting_information_JCIM.docx",
+    "body_index": 13,
+    "caption": "Table S1. Audited one-dimensional benchmark summary. Peak bias is the realized maximum of the accumulated bias, not the nominal hill setting. Parentheses give the number of runs that reached the target within each method's horizon.",
+    "rows": [
+      [
+        "Hill setting",
+        "Method",
+        "MD steps to endpoint (see text)",
+        "Peak bias (kJ mol\u207b\u00b9)"
+      ],
+      [
+        "8",
+        "Exact iterative MFPT optimum (20/20 reached)",
+        "4,503",
+        "62"
+      ],
+      [
+        "8",
+        "Learned placement policy (20/20 reached)",
+        "5,680",
+        "79"
+      ],
+      [
+        "8",
+        "At-particle metadynamics (40/40 reached)",
+        "6,720",
+        "109"
+      ],
+      [
+        "20",
+        "Exact iterative MFPT optimum (20/20 reached)",
+        "2,327",
+        "75"
+      ],
+      [
+        "20",
+        "Learned placement policy (18/20 reached)",
+        "7,644",
+        "40"
+      ],
+      [
+        "20",
+        "At-particle metadynamics (39/40 reached)",
+        "10,407",
+        "147"
+      ]
+    ]
+  },
+  {
+    "document": "Paper A/supporting_information_JCIM.docx",
+    "body_index": 39,
+    "caption": "Table S2. Terminal coordination after the 100-ns unbiased continuation from the 11.20 \u00c5 learned endpoint. Distances are in \u00c5; the water count is the number of water oxygens within 3 \u00c5 of Mg. Occupancy is the fraction of saved frames satisfying the stated criterion.",
+    "rows": [
+      [
+        "Coordinate",
+        "Final (\u00c5)",
+        "Criterion",
+        "Occupancy"
+      ],
+      [
+        "Mg\u2013P",
+        "10.162",
+        "Pi out",
+        "100%"
+      ],
+      [
+        "Mg\u2013O2B",
+        "1.902",
+        "ligated",
+        "91%"
+      ],
+      [
+        "Mg\u2013O3B",
+        "3.786",
+        "off",
+        "100%"
+      ],
+      [
+        "Mg\u2013Ser17",
+        "2.122",
+        "ligated",
+        "100%"
+      ],
+      [
+        "Mg\u2013Thr35",
+        "3.942",
+        "off",
+        "91%"
+      ],
+      [
+        "Shell waters",
+        "2",
+        "four waters",
+        "0%"
+      ]
+    ]
+  }
+]

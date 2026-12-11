@@ -1,0 +1,9 @@
+grid N=40, unbiased MFPT=6.223e+11
+
+  metaD (V=-c*F)    speedup  Omega_J  D_edge  rho_q
+          c=0.25        846    0.915   0.173  0.995
+          c=0.50   5.78e+05    0.796   0.347  0.974
+          c=0.75   1.37e+08    0.596   0.520  0.930
+          c=1.00   3.74e+08    0.318   0.693  0.891
+
+wrote metad_pareto_2d_summary.json

@@ -1,0 +1,25 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "python/Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "python/Lib\multiprocessing\pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "reproducibility\runs\memory_ablation_20261005_01\memory_ablation.py", line 110, in run
+    import torch
+ModuleNotFoundError: No module named 'torch'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "reproducibility\runs\memory_ablation_20261005_01\memory_ablation.py", line 159, in <module>
+    p.map(run, jobs, chunksize=1)
+  File "python/Lib\multiprocessing\pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python/Lib\multiprocessing\pool.py", line 774, in get
+    raise self._value
+ModuleNotFoundError: No module named 'torch'

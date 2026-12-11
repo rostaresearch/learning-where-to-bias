@@ -1,0 +1,178 @@
+{
+ "n_seeds_planned": 20,
+ "n_seeds_used": 12,
+ "arms": {
+  "escalate/mlp": {
+   "n": 12,
+   "success_mean_ci": [
+    0.8528,
+    0.8306,
+    0.875
+   ],
+   "amp_rmse_mean_ci": [
+    0.3372,
+    0.3329,
+    0.3415
+   ],
+   "n_params": 18057
+  },
+  "escalate/tf_full": {
+   "n": 12,
+   "success_mean_ci": [
+    0.7958,
+    0.7639,
+    0.8264
+   ],
+   "amp_rmse_mean_ci": [
+    0.1155,
+    0.1065,
+    0.1252
+   ],
+   "n_params": 103177
+  },
+  "escalate/tf_masked": {
+   "n": 12,
+   "success_mean_ci": [
+    0.8292,
+    0.8,
+    0.8542
+   ],
+   "amp_rmse_mean_ci": [
+    0.3354,
+    0.3311,
+    0.3399
+   ],
+   "n_params": 103177
+  },
+  "markov/mlp": {
+   "n": 12,
+   "success_mean_ci": [
+    0.8,
+    0.7681,
+    0.8361
+   ],
+   "amp_rmse_mean_ci": [
+    0.0017,
+    0.0013,
+    0.0022
+   ],
+   "n_params": 18057
+  },
+  "markov/tf_full": {
+   "n": 12,
+   "success_mean_ci": [
+    0.8208,
+    0.7889,
+    0.8528
+   ],
+   "amp_rmse_mean_ci": [
+    0.003,
+    0.002,
+    0.0045
+   ],
+   "n_params": 103177
+  },
+  "markov/tf_masked": {
+   "n": 12,
+   "success_mean_ci": [
+    0.8528,
+    0.8361,
+    0.8681
+   ],
+   "amp_rmse_mean_ci": [
+    0.0023,
+    0.0017,
+    0.0031
+   ],
+   "n_params": 103177
+  }
+ },
+ "paired": {
+  "markov: tf_full - tf_masked": {
+   "n": 12,
+   "success_diff_ci": [
+    -0.0319,
+    -0.0625,
+    -0.0014
+   ],
+   "amp_rmse_diff_ci": [
+    0.0007,
+    -0.0006,
+    0.0021
+   ]
+  },
+  "markov: tf_full - mlp": {
+   "n": 12,
+   "success_diff_ci": [
+    0.0208,
+    -0.0361,
+    0.0722
+   ],
+   "amp_rmse_diff_ci": [
+    0.0013,
+    0.0001,
+    0.003
+   ]
+  },
+  "markov: tf_masked - mlp": {
+   "n": 12,
+   "success_diff_ci": [
+    0.0528,
+    0.0069,
+    0.0889
+   ],
+   "amp_rmse_diff_ci": [
+    0.0007,
+    -0.0001,
+    0.0015
+   ]
+  },
+  "escalate: tf_full - tf_masked": {
+   "n": 12,
+   "success_diff_ci": [
+    -0.0333,
+    -0.0708,
+    0.0014
+   ],
+   "amp_rmse_diff_ci": [
+    -0.2199,
+    -0.2277,
+    -0.211
+   ]
+  },
+  "escalate: tf_full - mlp": {
+   "n": 12,
+   "success_diff_ci": [
+    -0.0569,
+    -0.0958,
+    -0.0208
+   ],
+   "amp_rmse_diff_ci": [
+    -0.2218,
+    -0.2303,
+    -0.2112
+   ]
+  },
+  "escalate: tf_masked - mlp": {
+   "n": 12,
+   "success_diff_ci": [
+    -0.0236,
+    -0.0556,
+    0.0069
+   ],
+   "amp_rmse_diff_ci": [
+    -0.0018,
+    -0.0045,
+    0.0012
+   ]
+  },
+  "interaction (escalate - markov) of (tf_full - tf_masked) success": {
+   "n": 12,
+   "ci": [
+    -0.0014,
+    -0.0556,
+    0.0472
+   ]
+  }
+ }
+}

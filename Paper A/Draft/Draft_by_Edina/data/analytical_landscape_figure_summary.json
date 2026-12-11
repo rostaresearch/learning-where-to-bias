@@ -1,0 +1,16 @@
+{
+  "n_pairs": 20,
+  "n_md_steps_each_condition": 70020,
+  "max_replay_endpoint_error": 0.0,
+  "unbiased_fraction_x_lt_1p6": 0.7869465866895173,
+  "rl_fraction_x_lt_1p6": 0.20899742930591259,
+  "unbiased_fraction_x_gt_4p8": 0.014381605255641245,
+  "rl_fraction_x_gt_4p8": 0.270851185375607,
+  "selected_2d_seeds": [
+    0,
+    1,
+    6,
+    11,
+    16
+  ]
+}

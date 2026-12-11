@@ -1,0 +1,11 @@
+{
+ "cfg": {
+  "seed_demos": 80,
+  "bc_epochs": 80,
+  "iters": 8,
+  "eps_per_iter": 20,
+  "retrain_epochs": 15,
+  "eval": 60
+ },
+ "seeds": 20
+}

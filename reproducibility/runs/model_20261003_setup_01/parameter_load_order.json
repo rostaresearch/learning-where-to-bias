@@ -1,0 +1,277 @@
+[
+  {
+    "order": 0,
+    "path": "src/toppar/top_all36_prot.rtf",
+    "sha256": "ef779d08f2929acfce7d0d2867b3d8d74794da684d3484527d43e0bfe52de574"
+  },
+  {
+    "order": 1,
+    "path": "src/toppar/par_all36m_prot.prm",
+    "sha256": "b1d1c70b5f350a2d5758bf3ce7ec86e50cdc3f69d8cc3097f98f279cdaeb5aaa"
+  },
+  {
+    "order": 2,
+    "path": "src/toppar/top_all36_na.rtf",
+    "sha256": "6e315be570d8c3c57f990b06eeafbb82a09bf27c1db8110358366705e5fd2ec6"
+  },
+  {
+    "order": 3,
+    "path": "src/toppar/par_all36_na.prm",
+    "sha256": "5532b443190e6a3081f2571c2ab3de07f4384b9fc4bb18e552450275aff04af0"
+  },
+  {
+    "order": 4,
+    "path": "src/toppar/top_all36_carb.rtf",
+    "sha256": "fab33a8119d064c4d0a46195e483728ae68a1b1e0b223323378c6c6e04f19b8d"
+  },
+  {
+    "order": 5,
+    "path": "src/toppar/par_all36_carb.prm",
+    "sha256": "87ab6ada08b2e898f7dba1e4b4a562e73ae564cb652b36b0a8c56b8372adde88"
+  },
+  {
+    "order": 6,
+    "path": "src/toppar/top_all36_lipid.rtf",
+    "sha256": "0c590ca40ebdd274bb87ac41f5fefe81134e737bbebcd4010bd2d55d0ddb429c"
+  },
+  {
+    "order": 7,
+    "path": "src/toppar/par_all36_lipid.prm",
+    "sha256": "6b5ab3e2d433303188dfd8f2f89a192142e7caa5aa97e79ca8ba0084076ff302"
+  },
+  {
+    "order": 8,
+    "path": "src/toppar/top_all36_cgenff.rtf",
+    "sha256": "5279b2f289d4e693e9c7ae41d1355a824fe0aa3dc8c14295d53ab48418426b00"
+  },
+  {
+    "order": 9,
+    "path": "src/toppar/par_all36_cgenff.prm",
+    "sha256": "1a75220f4edcb73fda7dba325321d2f629bb8d39b88715413a12bcbd320f9fa5"
+  },
+  {
+    "order": 10,
+    "path": "src/toppar/toppar_all36_moreions.str",
+    "sha256": "b2de0e9aa7ea62eaeccca7485f872002bc414405a12d383e1cb9b053296c0b2a"
+  },
+  {
+    "order": 11,
+    "path": "src/toppar/top_interface.rtf",
+    "sha256": "6a59c407f079a1847f93cd1fd941a43084c1ca6c3a895a58c6659cca395970b9"
+  },
+  {
+    "order": 12,
+    "path": "src/toppar/par_interface.prm",
+    "sha256": "9bccd9a44bf98e026193970c94d6471ff4dcb7bff8ece5b0d5b5e5472d2e04a4"
+  },
+  {
+    "order": 13,
+    "path": "src/toppar/toppar_all36_nano_lig.str",
+    "sha256": "673bf2788ef3829285fd11174fef9d730401f7a9f643cd414d1151a44c9a55c5"
+  },
+  {
+    "order": 14,
+    "path": "src/toppar/toppar_all36_nano_lig_patch.str",
+    "sha256": "8f8f51289aab251fcd4f875e5e858e8582b14cd54eeb5a668e451763c8cdd6a9"
+  },
+  {
+    "order": 15,
+    "path": "src/toppar/toppar_all36_synthetic_polymer.str",
+    "sha256": "b68271ca2df99da1b9ffac6cd3385be947471f035cbe403552ea040a722132e9"
+  },
+  {
+    "order": 16,
+    "path": "src/toppar/toppar_all36_synthetic_polymer_patch.str",
+    "sha256": "da2fb9002a97351dc0f9de9dd3a29023bcc1d86eab2c68237cf48ceb5abcfb10"
+  },
+  {
+    "order": 17,
+    "path": "src/toppar/toppar_all36_polymer_solvent.str",
+    "sha256": "a1a61cc2bdc92a10cd404d13c4e7f13f064e622d16f4435a28695350491c23fa"
+  },
+  {
+    "order": 18,
+    "path": "src/toppar/toppar_water_ions.str",
+    "sha256": "09f3a30206e2f5328353dac253d292934324718a7a96b9b5c531aa10f1b87908"
+  },
+  {
+    "order": 19,
+    "path": "src/toppar/toppar_dum_noble_gases.str",
+    "sha256": "8f756f0d4cf38e5c7d98d641e74938a36c8da872cffcdfc6a3743363475a59e7"
+  },
+  {
+    "order": 20,
+    "path": "src/toppar/toppar_ions_won.str",
+    "sha256": "b771f22b9d23f8e0c1dd094a0f47ae84e4c9638d4ab1314c7b51e69f148330c6"
+  },
+  {
+    "order": 21,
+    "path": "src/toppar/cam.str",
+    "sha256": "7e0c792239ce39709b697ccc46102cdc369ab2e61ad8b193655303fdef7befac"
+  },
+  {
+    "order": 22,
+    "path": "src/toppar/toppar_all36_prot_arg0.str",
+    "sha256": "e9350291337018eceeefb3ad4f1aeba292a6f6ecad007dc7a230e0a442913efc"
+  },
+  {
+    "order": 23,
+    "path": "src/toppar/toppar_all36_prot_c36m_d_aminoacids.str",
+    "sha256": "d2b6ab91e0c13af26815dd69a916999de809a7b0c946e4081e731940ce86a4ca"
+  },
+  {
+    "order": 24,
+    "path": "src/toppar/toppar_all36_prot_fluoro_alkanes.str",
+    "sha256": "d52674df113b10edf60819115b0b39db9a1aa21d20cdf15fb316391ea0b489fe"
+  },
+  {
+    "order": 25,
+    "path": "src/toppar/toppar_all36_prot_heme.str",
+    "sha256": "4b3c916e8bcd12c65250bee7e264b942900acd20d29673de651c78772b49d302"
+  },
+  {
+    "order": 26,
+    "path": "src/toppar/toppar_all36_prot_na_combined.str",
+    "sha256": "dddc2efdf9a6288de5c042da4af19e37366b1368c8f5d6a010df15964b1f932d"
+  },
+  {
+    "order": 27,
+    "path": "src/toppar/toppar_all36_prot_retinol.str",
+    "sha256": "40d5adbbbe8e3823c020c826dd154da64940f7c592bd32ef15470ed8ed84a18e"
+  },
+  {
+    "order": 28,
+    "path": "src/toppar/toppar_all36_prot_model.str",
+    "sha256": "512e94f03e5ec66cac4058af9a66761912d3e714c2a569b457c1e3284399524f"
+  },
+  {
+    "order": 29,
+    "path": "src/toppar/toppar_all36_prot_modify_res.str",
+    "sha256": "8d83338e2099cab9a23158f537ed18fd55817d201a9e745e9db24e424859af6e"
+  },
+  {
+    "order": 30,
+    "path": "src/toppar/toppar_all36_na_nad_ppi.str",
+    "sha256": "d952da4660ca8774f91774f4b3c9465adb776c55ee4416e00776934cefd06951"
+  },
+  {
+    "order": 31,
+    "path": "src/toppar/toppar_all36_na_rna_modified.str",
+    "sha256": "73c47d78b89964d484677ffa9640d5d15cbe0688705b13945ce7f74eb7d5efbb"
+  },
+  {
+    "order": 32,
+    "path": "src/toppar/toppar_all36_lipid_sphingo.str",
+    "sha256": "51cc331af827e48febd8851e40d590b60d08aaf1e510ed6a3bdda525319e53c4"
+  },
+  {
+    "order": 33,
+    "path": "src/toppar/toppar_all36_lipid_archaeal.str",
+    "sha256": "9afe79b1698d8642929ac77497dff58f0cd86e0161546a1320ec2776976d431e"
+  },
+  {
+    "order": 34,
+    "path": "src/toppar/toppar_all36_lipid_bacterial.str",
+    "sha256": "83a62932acd6fd4431610259c087a9b45bf3e512208c9de3779fcc28228df29b"
+  },
+  {
+    "order": 35,
+    "path": "src/toppar/toppar_all36_lipid_cardiolipin.str",
+    "sha256": "868395a4f8eeef94fa6a1f761f8f187075176aeb9454ce4f4a074eb7f5550f2b"
+  },
+  {
+    "order": 36,
+    "path": "src/toppar/toppar_all36_lipid_cholesterol.str",
+    "sha256": "92e166af2e983c6f18777a0741410a09e25a6afc73d54053a2b008212d9fa0bc"
+  },
+  {
+    "order": 37,
+    "path": "src/toppar/toppar_all36_lipid_dag.str",
+    "sha256": "fbd10de6ca250b0815e135dcff449ba07398c449cb41301d54a49a66deb380de"
+  },
+  {
+    "order": 38,
+    "path": "src/toppar/toppar_all36_lipid_inositol.str",
+    "sha256": "3a71d45fdb85a1073df8fdae14f5e31ba32d1fff57d047a8818adc0e40374588"
+  },
+  {
+    "order": 39,
+    "path": "src/toppar/toppar_all36_lipid_lnp.str",
+    "sha256": "5575aa4c01304ea16581b02589826459dff6c0ca758f51519a9dffb6be3837c9"
+  },
+  {
+    "order": 40,
+    "path": "src/toppar/toppar_all36_lipid_lps.str",
+    "sha256": "6e29b42a7c8b7839f6a72268b3b0edae99ea8ad6b01b34b82fb8d669bbaa08fc"
+  },
+  {
+    "order": 41,
+    "path": "src/toppar/toppar_all36_lipid_mycobacterial.str",
+    "sha256": "b6f7d6cf3b7ddca41e3ad81acbb4783a2b99206ca95529d268860c0f2a2c6d80"
+  },
+  {
+    "order": 42,
+    "path": "src/toppar/toppar_all36_lipid_miscellaneous.str",
+    "sha256": "cb95c6c6fd2bf6e91696b3b8728be08c6ed57b1a4b6e62b75eac0c1e5b08cfa6"
+  },
+  {
+    "order": 43,
+    "path": "src/toppar/toppar_all36_lipid_model.str",
+    "sha256": "b948148d342d7163ee0f8dcf02dca76639920a30acdcbac61441df8518d65595"
+  },
+  {
+    "order": 44,
+    "path": "src/toppar/toppar_all36_lipid_prot.str",
+    "sha256": "29a31713d06a34a82755f26b293d23d29e3ceb3e8166d57761c3d3acad1fde7b"
+  },
+  {
+    "order": 45,
+    "path": "src/toppar/toppar_all36_lipid_tag.str",
+    "sha256": "e0f703fbdb8621b4f88be5fa2852efa228bfd2026855a6572197c6650709866a"
+  },
+  {
+    "order": 46,
+    "path": "src/toppar/toppar_all36_lipid_yeast.str",
+    "sha256": "5e1226685f527179c1aeb34398b07f12c2532cf12f9caebbe4427b313a632431"
+  },
+  {
+    "order": 47,
+    "path": "src/toppar/toppar_all36_lipid_hmmm.str",
+    "sha256": "326e509d26cfb3d6e7c3f2044c808670f77efe1c810eaf8db5ac76f2dda14cec"
+  },
+  {
+    "order": 48,
+    "path": "src/toppar/toppar_all36_lipid_detergent.str",
+    "sha256": "ca1392ef13e4e21a947319e90ea17c29413021cf3c41f86e277dea6126d6d7bc"
+  },
+  {
+    "order": 49,
+    "path": "src/toppar/toppar_all36_lipid_ether.str",
+    "sha256": "bc7b8047b40b81b8579dde040f51f03e8b82799fb78dce4f7e7200450f38880e"
+  },
+  {
+    "order": 50,
+    "path": "src/toppar/toppar_all36_carb_glycolipid.str",
+    "sha256": "ed79e925d6c765f3788ed1bfb361708182a817811724af6eb576bae34bda1002"
+  },
+  {
+    "order": 51,
+    "path": "src/toppar/toppar_all36_carb_glycopeptide.str",
+    "sha256": "b31d4a99f343f6da2cda43330cd080cac6255133b666c87342dca108c7341118"
+  },
+  {
+    "order": 52,
+    "path": "src/toppar/toppar_all36_carb_imlab.str",
+    "sha256": "592134aab723bcd34a3ea609017788ead74ba918017eac97bf3c937767dd9584"
+  },
+  {
+    "order": 53,
+    "path": "src/toppar/toppar_all36_label_spin.str",
+    "sha256": "29764165f14d8ac11c727398bbfe3d4278e242e938d16745c1341aa308a8387b"
+  },
+  {
+    "order": 54,
+    "path": "src/toppar/toppar_all36_label_fluorophore.str",
+    "sha256": "50a76b17a835f66494200c8894352e2fc50428324546c80a5cc77b9af0c22710"
+  }
+]

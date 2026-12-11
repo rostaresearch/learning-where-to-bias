@@ -1,0 +1,20 @@
+{
+  "schema_version": "mg_coordination_observation_v1",
+  "calibration_status": "uncalibrated_diagnostic",
+  "donor_cutoff_A": 2.6,
+  "boundary_tolerance_A": 1e-10,
+  "donor_export_radius_A": 5.0,
+  "switch_r0_A": 2.6,
+  "switch_power": 16,
+  "Pi_separation_A": 7.4,
+  "selection": {
+    "mg": ["HETA", "168", "MG", "MG"],
+    "pi_p": ["HETC", "169", "H2PO4", "P"],
+    "gdp_residue": ["HETB", "167", "GDP"],
+    "pi_residue": ["HETC", "169", "H2PO4"],
+    "ser17": ["PROA", "17", "SER", "OG"],
+    "thr35": ["PROA", "35", "THR", "OG1"],
+    "water_residues": ["TIP3", "HOH", "WAT"]
+  },
+  "interpretation": "Cutoff and Pi threshold are explicit historical diagnostic choices, not calibrated product criteria. Full product gate remains unavailable."
+}

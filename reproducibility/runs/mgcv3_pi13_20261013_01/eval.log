@@ -1,0 +1,27 @@
+[pi13] env reproducibility\runs\mgcv3_pi13_20261013_01\code\env_protein_mgcv3.py; Pi target 13.5 A, success at >= 13.0 A, max 80 actions
+[eval s5000] reached=True T=37 cv1=13.11 cv2=0.01 cv3=3.92 waterCN=3.83
+   bias-off 1000 ps: first shell 1.00 (Mg-P median 12.0 A) local 1.00 full 0.00 final waters 4 thr35 0
+[eval s5001] reached=True T=40 cv1=13.08 cv2=0.02 cv3=5.20 waterCN=3.93
+   bias-off 1000 ps: first shell 1.00 (Mg-P median 12.9 A) local 1.00 full 0.98 final waters 4 thr35 0
+[eval s5002] reached=True T=49 cv1=13.61 cv2=0.02 cv3=4.45 waterCN=3.93
+   bias-off 1000 ps: first shell 1.00 (Mg-P median 11.9 A) local 1.00 full 0.95 final waters 4 thr35 0
+[pi13] env reproducibility\runs\mgcv3_pi13_20261013_01\code\env_protein_mgcv3.py; Pi target 13.5 A, success at >= 13.0 A, max 80 actions
+done already: reproducibility\runs\mgcv3_pi13_20261013_01\eval\eval_s5000.json
+done already: reproducibility\runs\mgcv3_pi13_20261013_01\eval\eval_s5001.json
+done already: reproducibility\runs\mgcv3_pi13_20261013_01\eval\eval_s5002.json
+[eval s5003] reached=True T=46 cv1=13.32 cv2=0.02 cv3=4.58 waterCN=3.89
+   bias-off 1000 ps: first shell 1.00 (Mg-P median 10.4 A) local 1.00 full 0.01 final waters 4 thr35 0
+[eval s5004] reached=True T=48 cv1=13.63 cv2=0.02 cv3=4.11 waterCN=3.92
+[pi13] env reproducibility\runs\mgcv3_pi13_20261013_01\code\env_protein_mgcv3.py; Pi target 13.5 A, success at >= 13.0 A, max 80 actions
+done already: reproducibility\runs\mgcv3_pi13_20261013_01\eval\eval_s5000.json
+done already: reproducibility\runs\mgcv3_pi13_20261013_01\eval\eval_s5001.json
+done already: reproducibility\runs\mgcv3_pi13_20261013_01\eval\eval_s5002.json
+done already: reproducibility\runs\mgcv3_pi13_20261013_01\eval\eval_s5003.json
+[eval s5004] reached=True T=52 cv1=13.30 cv2=0.02 cv3=3.85 waterCN=3.89
+   bias-off 1000 ps: first shell 1.00 (Mg-P median 10.3 A) local 1.00 full 0.00 final waters 4 thr35 0
+[eval s5005] reached=True T=44 cv1=13.18 cv2=0.03 cv3=4.77 waterCN=3.91
+   bias-off 1000 ps: first shell 1.00 (Mg-P median 9.2 A) local 1.00 full 0.95 final waters 4 thr35 0
+[eval s5006] reached=True T=50 cv1=13.70 cv2=0.01 cv3=4.28 waterCN=3.93
+   bias-off 1000 ps: first shell 1.00 (Mg-P median 12.4 A) local 1.00 full 0.02 final waters 4 thr35 0
+[eval s5007] reached=True T=43 cv1=13.40 cv2=0.02 cv3=3.96 waterCN=3.93
+   bias-off 1000 ps: first shell 1.00 (Mg-P median 11.3 A) local 1.00 full 0.91 final waters 4 thr35 0

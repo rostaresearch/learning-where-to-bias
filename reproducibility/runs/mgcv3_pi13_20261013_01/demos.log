@@ -1,0 +1,27 @@
+[pi13] env reproducibility\runs\mgcv3_pi13_20261013_01\code\env_protein_mgcv3.py; Pi target 13.5 A, success at >= 13.0 A, max 80 actions
+[demo 1/1] T=48 reached=True CV1=13.07 CV2=0.02 CV3=4.75 CN=3.95 (77.1 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1000.pkl reached=True
+[demo 1/1] T=48 reached=True CV1=13.27 CV2=0.02 CV3=4.57 CN=3.92 (77.8 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1001.pkl reached=True
+[demo 1/1] T=38 reached=True CV1=13.33 CV2=0.02 CV3=4.67 CN=3.92 (60.9 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1002.pkl reached=True
+[demo 1/1] T=49 reached=True CV1=13.28 CV2=0.02 CV3=4.69 CN=3.94 (78.0 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1003.pkl reached=True
+[demo 1/1] T=51 reached=True CV1=14.76 CV2=0.02 CV3=4.44 CN=3.90 (81.2 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1004.pkl reached=True
+[demo 1/1] T=42 reached=True CV1=13.69 CV2=0.02 CV3=4.59 CN=3.93 (66.9 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1005.pkl reached=True
+[demo 1/1] T=42 reached=True CV1=13.40 CV2=0.03 CV3=4.93 CN=3.91 (66.9 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1006.pkl reached=True
+[demo 1/1] T=40 reached=True CV1=13.30 CV2=0.02 CV3=4.77 CN=3.91 (64.9 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1007.pkl reached=True
+[demo 1/1] T=46 reached=True CV1=13.09 CV2=0.02 CV3=4.68 CN=3.85 (73.5 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1008.pkl reached=True
+[demo 1/1] T=43 reached=True CV1=13.36 CV2=0.03 CV3=4.52 CN=3.91 (68.8 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1009.pkl reached=True
+[demo 1/1] T=43 reached=True CV1=13.23 CV2=0.02 CV3=4.69 CN=3.88 (68.8 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1010.pkl reached=True
+[demo 1/1] T=50 reached=True CV1=13.33 CV2=0.02 CV3=4.78 CN=3.86 (80.8 min)
+saved reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos\demo_s1011.pkl reached=True
+[pi13] env reproducibility\runs\mgcv3_pi13_20261013_01\code\env_protein_mgcv3.py; Pi target 13.5 A, success at >= 13.0 A, max 80 actions
+assembled 12 demos, expert success 12/12 -> reproducibility\runs\mgcv3_pi13_20261013_01\checkpoints\demos.pkl

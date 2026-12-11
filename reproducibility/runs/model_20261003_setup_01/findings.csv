@@ -1,0 +1,10 @@
+id,severity,location,finding
+T02-01,Major,src/env_protein.py:PSF_FILE/TOPPAR,Local Pi is H2PO4 with two H and charge -1 e; state this model explicitly; suitability still needs reference controls.
+T02-02,Major,src/toppar/ and parameter_load_order.json,"Mg uses the resolved additive LJ type without Mg-specific NBFIX in the loaded set. This is a parameter inventory, not evidence of model validity or invalidity."
+T02-03,Major,src/env_protein.py:_make_slot_force; src/env_protein_mgcv.py:_water_cn/_cv2,Bias CustomBondForce is nonperiodic and readouts use raw displacements. Prospective T07/T08 must share periodic geometry and test boundary-crossing cases; quantify before alleging historical numerical error.
+T02-04,Major,src/env_protein.py:reset and __init__,Velocity initialization is seeded but the persistent Langevin integrator is not explicitly seeded/reset; same episode seed alone does not define the full stochastic stream.
+T02-05,Moderate,src/env_protein.py:_propagate,"Nonmultiple step requests are truncated; requests below logging frequency, including zero, propagate one block. Supported manuscript cadence pairs divide exactly; prospective driver must enforce or fix this."
+T02-06,Major,src/env_protein.py:_add_backbone_posres,"Restraint is k*displacement^2, without 1/2. State coefficient/units and retained atom selection; removal of Gaussian hills does not remove these restraints."
+T02-07,Major,src/extend_unbiased.py and absent production_md.py,"Current short driver is 2-fs Langevin/no HMR; reported 100-ns run is 4-fs Langevin-middle/HMR. Exact long driver, HMR scope and runtime settings remain unverified."
+T02-08,Major,src/traj_0.restart.pdb and env_protein.py:BOX_EDGE_NM,"Restart CRYST1 is zero; current code supplies 10.1-nm cubic box. This reconstructs current code, not documented original equilibration."
+T02-09,Moderate,ligand_connectivity.csv,O1B/O2B/O3B are terminal PB oxygen candidates with the same local type and charge; O3A bridges PA and PB. Gate design must avoid falsely treating O3B as the only eligible terminal beta oxygen.

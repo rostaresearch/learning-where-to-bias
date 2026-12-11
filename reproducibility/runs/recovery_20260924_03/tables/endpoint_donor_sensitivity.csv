@@ -1,0 +1,11 @@
+structure,sha256,cutoff_A,total_close_donors,water_oxygens,GDP_donors,other_donors,box_A,scope
+endpoint_0.pdb,425632203ffa429e2cf0bbd2eec549f7dd92351615a1a08f2ea1ea5a3b45c5c8,2.4,6,3,"[""O1A""]","[""SER17:OG"", ""THR35:OG1""]","[101.0, 101.0, 101.0]",one snapshot; not trajectory occupancy
+endpoint_0.pdb,425632203ffa429e2cf0bbd2eec549f7dd92351615a1a08f2ea1ea5a3b45c5c8,2.5,6,3,"[""O1A""]","[""SER17:OG"", ""THR35:OG1""]","[101.0, 101.0, 101.0]",one snapshot; not trajectory occupancy
+endpoint_0.pdb,425632203ffa429e2cf0bbd2eec549f7dd92351615a1a08f2ea1ea5a3b45c5c8,2.6,6,3,"[""O1A""]","[""SER17:OG"", ""THR35:OG1""]","[101.0, 101.0, 101.0]",one snapshot; not trajectory occupancy
+endpoint_0.pdb,425632203ffa429e2cf0bbd2eec549f7dd92351615a1a08f2ea1ea5a3b45c5c8,2.8,6,3,"[""O1A""]","[""SER17:OG"", ""THR35:OG1""]","[101.0, 101.0, 101.0]",one snapshot; not trajectory occupancy
+endpoint_0.pdb,425632203ffa429e2cf0bbd2eec549f7dd92351615a1a08f2ea1ea5a3b45c5c8,3.0,6,3,"[""O1A""]","[""SER17:OG"", ""THR35:OG1""]","[101.0, 101.0, 101.0]",one snapshot; not trajectory occupancy
+endpoint_0_100ns.pdb,957289401d533be7c965140bede6953c83a16306503a969e63058686a1be60cf,2.4,6,2,"[""O1A"", ""O1B"", ""O2B""]","[""SER17:OG""]","[101.0, 101.0, 101.0]",one snapshot; not trajectory occupancy
+endpoint_0_100ns.pdb,957289401d533be7c965140bede6953c83a16306503a969e63058686a1be60cf,2.5,6,2,"[""O1A"", ""O1B"", ""O2B""]","[""SER17:OG""]","[101.0, 101.0, 101.0]",one snapshot; not trajectory occupancy
+endpoint_0_100ns.pdb,957289401d533be7c965140bede6953c83a16306503a969e63058686a1be60cf,2.6,6,2,"[""O1A"", ""O1B"", ""O2B""]","[""SER17:OG""]","[101.0, 101.0, 101.0]",one snapshot; not trajectory occupancy
+endpoint_0_100ns.pdb,957289401d533be7c965140bede6953c83a16306503a969e63058686a1be60cf,2.8,6,2,"[""O1A"", ""O1B"", ""O2B""]","[""SER17:OG""]","[101.0, 101.0, 101.0]",one snapshot; not trajectory occupancy
+endpoint_0_100ns.pdb,957289401d533be7c965140bede6953c83a16306503a969e63058686a1be60cf,3.0,6,2,"[""O1A"", ""O1B"", ""O2B""]","[""SER17:OG""]","[101.0, 101.0, 101.0]",one snapshot; not trajectory occupancy

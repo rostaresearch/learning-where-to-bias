@@ -1,0 +1,79 @@
+{
+  "schema": "canonical_mg_gdp_gate_v1",
+  "composition_cutoff_A": 2.6,
+  "Pi_separation_A": 7.4,
+  "upper_bounds": {
+    "beta_max_A": 2.0040115510890453,
+    "ser17_A": 2.411769598889745,
+    "water_max_A": 2.503506541539152,
+    "angle_rms_deg": 12.59306569699329,
+    "Mg_displacement_A": 1.01131354312545,
+    "GDP_RMSD_A": 0.8188938249503266
+  },
+  "persistence_min_fraction": 0.8,
+  "calibration": {
+    "source": "reference_long_20261003_01 (4OBE x3, 6MBT x3, 100-1000 ps, every 4 ps)",
+    "rule": "99.9th percentile of composition-matching frames + margin",
+    "margins": {
+      "beta_max_A": 0.1,
+      "ser17_A": 0.1,
+      "water_max_A": 0.1,
+      "angle_rms_deg": 2.0,
+      "Mg_displacement_A": 0.1,
+      "GDP_RMSD_A": 0.1
+    },
+    "stats": {
+      "beta_max_A": {
+        "n": 1338,
+        "min": 1.6894996332794077,
+        "median": 1.7858086168076008,
+        "q99_9": 1.9040115510890454,
+        "max": 1.9167781400057247
+      },
+      "ser17_A": {
+        "n": 1338,
+        "min": 1.856357831491765,
+        "median": 2.0237320150799416,
+        "q99_9": 2.311769598889745,
+        "max": 2.3299949847577164
+      },
+      "water_max_A": {
+        "n": 1338,
+        "min": 1.9639361156281805,
+        "median": 2.0936310919021004,
+        "q99_9": 2.403506541539152,
+        "max": 2.414701116864962
+      },
+      "angle_rms_deg": {
+        "n": 1338,
+        "min": 1.9758348468561464,
+        "median": 5.652532034816527,
+        "q99_9": 10.59306569699329,
+        "max": 11.285509862844908
+      },
+      "Mg_displacement_A": {
+        "n": 1338,
+        "min": 0.023285378940827814,
+        "median": 0.3311030690409227,
+        "q99_9": 0.9113135431254501,
+        "max": 0.9400394057518695
+      },
+      "GDP_RMSD_A": {
+        "n": 1338,
+        "min": 0.19160332149467837,
+        "median": 0.4272390312306995,
+        "q99_9": 0.7188938249503266,
+        "max": 0.7341337151703853
+      }
+    },
+    "composition_matching_frames": 1338,
+    "frames_scanned": 1356,
+    "shell_gate_sha256": "f7e2470d56d208778a135aab4088a332e915cce939238fbe5bcff1f34107244f",
+    "calibrate_sha256": "9b0936db862fcb0d19ea99d729212d27337e445f5fc664eb8b8ea247b2fd03cf"
+  },
+  "limitations": [
+    "Calibrated on one prepared model with background backbone restraints",
+    "Two template-guided preparations, three velocity seeds each; frames are correlated",
+    "Defines the canonical state in THIS Hamiltonian, not experimental truth"
+  ]
+}

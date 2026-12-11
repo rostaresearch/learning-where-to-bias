@@ -1,0 +1,8 @@
+criterion,n_satisfying,n_observations,fraction,source,sampling,scope
+Pi_ge_7p4_A,1001,1001,1.0,ras_100ns_rep00.csv,"100-ps coarse export, including time zero",selected contacts only; O1A/O1B unavailable in this time series
+O2B_lt_3_A,914,1001,0.913086913086913,ras_100ns_rep00.csv,"100-ps coarse export, including time zero",selected contacts only; O1A/O1B unavailable in this time series
+O3B_ge_3_A,1001,1001,1.0,ras_100ns_rep00.csv,"100-ps coarse export, including time zero",selected contacts only; O1A/O1B unavailable in this time series
+Ser17_lt_3_A,1001,1001,1.0,ras_100ns_rep00.csv,"100-ps coarse export, including time zero",selected contacts only; O1A/O1B unavailable in this time series
+Thr35_ge_3_A,914,1001,0.913086913086913,ras_100ns_rep00.csv,"100-ps coarse export, including time zero",selected contacts only; O1A/O1B unavailable in this time series
+Thr35_ge_4_A,321,1001,0.3206793206793207,ras_100ns_rep00.csv,"100-ps coarse export, including time zero",selected contacts only; O1A/O1B unavailable in this time series
+reported_integer_waters_ge_4,0,1001,0.0,ras_100ns_rep00.csv,"100-ps coarse export, including time zero",selected contacts only; O1A/O1B unavailable in this time series

@@ -1,0 +1,66 @@
+{
+  "n": 15,
+  "n_reached": 14,
+  "columns": [
+    "cv1_MgP",
+    "cv2_MgO3B",
+    "cn_water",
+    "d_MgThr35",
+    "d_MgO2B",
+    "d_MgSer17"
+  ],
+  "corridor": {
+    "overall_spread_A": 0.271942584840453,
+    "per_coord_std_A": {
+      "cv1_MgP": 0.6141451682924495,
+      "cv2_MgO3B": 0.15950070297142768,
+      "cn_water": 0.16482775341969966,
+      "d_MgThr35": 0.14929671467823524,
+      "d_MgO2B": 0.2336305430499427,
+      "d_MgSer17": 0.045559073653982464
+    }
+  },
+  "ordering": {
+    "canonical_order": [
+      "O3B_release",
+      "Pi_out",
+      "water_in"
+    ],
+    "event_medians": {
+      "Pi_out": {
+        "median_s": 0.5526785714285714,
+        "fired_frac": 1.0
+      },
+      "O3B_release": {
+        "median_s": 0.5238636363636364,
+        "fired_frac": 1.0
+      },
+      "water_in": {
+        "median_s": 0.8404882154882155,
+        "fired_frac": 0.9333333333333333
+      },
+      "Thr35_off": {
+        "median_s": NaN,
+        "fired_frac": 0.0
+      }
+    },
+    "pairwise_consistency": {
+      "Pi_out<O3B_release": 0.14285714285714285,
+      "Pi_out<water_in": 0.5,
+      "O3B_release<Pi_out": 0.7142857142857143,
+      "O3B_release<water_in": 0.5714285714285714,
+      "water_in<Pi_out": 0.35714285714285715,
+      "water_in<O3B_release": 0.2857142857142857
+    }
+  },
+  "success_vs_failure": {
+    "reached": {
+      "cv1_max_mean": 9.018416404724121,
+      "cn_max_mean": 3.0249829292297363
+    },
+    "failed": {
+      "cv1_max_mean": 12.26919937133789,
+      "cn_max_mean": 2.0629589557647705
+    }
+  }
+}

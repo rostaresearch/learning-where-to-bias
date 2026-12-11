@@ -1,0 +1,15 @@
+{
+  "checkpoint": "checkpoints/transformer_mgcv_bc.pt",
+  "selection_criterion": "Mg-P > 10 A at the learned endpoint for long unbiased stability analysis",
+  "n_saved": 1,
+  "endpoints": [
+    {
+      "file": "endpoint_0.pdb",
+      "seed": 30003,
+      "cv1": 11.202018002195366,
+      "cv2": 6.477308735525543,
+      "cn": 2.9646270529867405,
+      "T": 58
+    }
+  ]
+}

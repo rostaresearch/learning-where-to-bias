@@ -1,0 +1,62 @@
+[
+ {
+  "seed": 1000,
+  "reached": true,
+  "T": 36
+ },
+ {
+  "seed": 1001,
+  "reached": true,
+  "T": 36
+ },
+ {
+  "seed": 1002,
+  "reached": true,
+  "T": 37
+ },
+ {
+  "seed": 1003,
+  "reached": true,
+  "T": 36
+ },
+ {
+  "seed": 1004,
+  "reached": false,
+  "T": 80
+ },
+ {
+  "seed": 1005,
+  "reached": true,
+  "T": 37
+ },
+ {
+  "seed": 1006,
+  "reached": true,
+  "T": 42
+ },
+ {
+  "seed": 1007,
+  "reached": true,
+  "T": 37
+ },
+ {
+  "seed": 1008,
+  "reached": true,
+  "T": 39
+ },
+ {
+  "seed": 1009,
+  "reached": true,
+  "T": 40
+ },
+ {
+  "seed": 1010,
+  "reached": false,
+  "T": 80
+ },
+ {
+  "seed": 1011,
+  "reached": true,
+  "T": 41
+ }
+]

@@ -1,0 +1,2 @@
+# keep every file byte-for-byte (MANIFEST.json hashes, environment-hash check)
+* -text

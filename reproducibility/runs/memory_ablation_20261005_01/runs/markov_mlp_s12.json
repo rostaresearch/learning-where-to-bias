@@ -1,0 +1,1 @@
+{"arch": "mlp", "expert": "markov", "seed": 12, "success": 0.9, "amp_rmse": 0.0008231609826907516, "expert_demo_success": 0.7875, "n_params": 18057, "wall_s": 1279.992849111557}
